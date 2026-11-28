@@ -18612,7 +18612,7 @@ app.post('/api/rep/visits/:id/send', repAuth, async (req, res) => {
     const repRes = await pool.query('SELECT first_name, last_name, email, phone FROM staff_accounts WHERE id = $1', [req.rep.id]);
     const rep = repRes.rows[0];
 
-    const storefrontUrl = process.env.STOREFRONT_URL || `http://localhost:3000`;
+    const storefrontUrl = process.env.STOREFRONT_URL || process.env.SITE_URL || `http://localhost:3000`;
     const recapUrl = `${storefrontUrl}/visit/${visit.token}`;
     const expiresAt = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000);
 
@@ -18727,7 +18727,7 @@ app.post('/api/admin/visits/:id/send', staffAuth, requireRole('admin', 'manager'
     const repRes = await pool.query('SELECT first_name, last_name, email, phone FROM staff_accounts WHERE id = $1', [visit.rep_id]);
     const rep = repRes.rows[0] || { first_name: 'Roma', last_name: 'Flooring', email: null, phone: null };
 
-    const storefrontUrl = process.env.STOREFRONT_URL || `http://localhost:3000`;
+    const storefrontUrl = process.env.STOREFRONT_URL || process.env.SITE_URL || `http://localhost:3000`;
     const recapUrl = `${storefrontUrl}/visit/${visit.token}`;
     const expiresAt = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000);
 
