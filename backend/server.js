@@ -16866,7 +16866,7 @@ app.get('/api/trade/visits', tradeAuth, async (req, res) => {
   try {
     const result = await pool.query(`
       SELECT sv.*, (SELECT COUNT(*)::int FROM showroom_visit_items WHERE visit_id = sv.id) as item_count
-      FROM showroom_visits sv WHERE sv.customer_email = $1 AND sv.status = 'sent'
+      FROM showroom_visits sv WHERE LOWER(sv.customer_email) = LOWER($1) AND sv.status <> 'draft'
       ORDER BY sv.created_at DESC
     `, [req.tradeCustomer.email]);
     res.json({ visits: result.rows });
@@ -16877,7 +16877,7 @@ app.get('/api/trade/visits', tradeAuth, async (req, res) => {
 
 app.get('/api/trade/visits/:id', tradeAuth, async (req, res) => {
   try {
-    const visit = await pool.query('SELECT * FROM showroom_visits WHERE id = $1 AND customer_email = $2 AND status = \'sent\'', [req.params.id, req.tradeCustomer.email]);
+    const visit = await pool.query('SELECT * FROM showroom_visits WHERE id = $1 AND LOWER(customer_email) = LOWER($2) AND status <> \'draft\'', [req.params.id, req.tradeCustomer.email]);
     if (!visit.rows.length) return res.status(404).json({ error: 'Visit not found' });
     const items = await pool.query('SELECT *, (SELECT sqft_per_box FROM packaging WHERE sku_id = showroom_visit_items.sku_id LIMIT 1) AS sqft_per_box FROM showroom_visit_items WHERE visit_id = $1 ORDER BY sort_order, id', [req.params.id]);
     res.json({ visit: visit.rows[0], items: items.rows });
