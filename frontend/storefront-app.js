@@ -1688,6 +1688,12 @@
         variant = null;
       } else if (vNorm.length > 2 && (nLower.includes(" " + vNorm + " ") || nLower.endsWith(" " + vNorm) || nLower.startsWith(vNorm + " "))) {
         variant = null;
+      } else if (vNorm.length > 2 && (() => {
+        const norm = (s) => " " + String(s).toLowerCase().replace(/["″”'’]/g, "").replace(/×/g, "x").replace(/[-,./]+/g, " ").replace(/(\d)\s*x\s*(\d)/g, "$1x$2").replace(/\s+/g, " ").trim() + " ";
+        const v = norm(vNorm);
+        return norm(nLower).includes(v) || norm(pLower).includes(v);
+      })()) {
+        variant = null;
       } else {
         variant = formatVariantName(sku.variant_name);
       }

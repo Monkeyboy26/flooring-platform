@@ -1625,6 +1625,25 @@
         } else if (vNorm.length > 2 && (nLower.includes(' ' + vNorm + ' ') || nLower.endsWith(' ' + vNorm) || nLower.startsWith(vNorm + ' '))) {
           // variant_name is a word/phrase already present in product name (e.g. color embedded)
           variant = null;
+        } else if (vNorm.length > 2 && (() => {
+          // Display-formatted echo: a stored line name that is ALREADY a composed
+          // title carries the variant with display punctuation — "24″ × 48″, Corda,
+          // Matte" vs variant "24x48 Corda, Matte", or "Color-Coated Aluminum" vs
+          // the hyphen-normalized "color coated aluminum" — which defeats every raw
+          // comparison above and prints the variant twice on documents. Compare
+          // with inch marks/×/commas/hyphens normalized and digit dimensions
+          // collapsed ("24 x 48" → "24x48"), space-padded so words only match on
+          // boundaries ("Red" never matches inside "Redwood").
+          const norm = (s) => (' ' + String(s).toLowerCase()
+            .replace(/["″”'’]/g, '')
+            .replace(/×/g, 'x')
+            .replace(/[-,./]+/g, ' ')
+            .replace(/(\d)\s*x\s*(\d)/g, '$1x$2')
+            .replace(/\s+/g, ' ').trim() + ' ');
+          const v = norm(vNorm);
+          return norm(nLower).includes(v) || norm(pLower).includes(v);
+        })()) {
+          variant = null;
         } else {
           variant = formatVariantName(sku.variant_name);
         }
