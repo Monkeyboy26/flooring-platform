@@ -32,16 +32,64 @@ function _dedupTok(tok) { return tok.toLowerCase().replace(/[.,]+$/, ''); }
 function collapseAdjacentDupWords(tokens) {
   const out = [];
   for (const t of tokens) {
-    // Only collapse repeated alphabetic words ("Matte Matte"). Numeric tokens
-    // ("Slu 50 50 Bags") are distinct values, not a typo-style repeat.
-    if (out.length && !/\d/.test(t) && _dedupTok(out[out.length - 1]) === _dedupTok(t)) continue;
+    // Collapse repeated words AND repeated alphanumeric codes ("Matte Matte",
+    // EF "SP250 SP250", Shaw "Xv816 XV816"). Purely numeric tokens ("Slu 50 50
+    // Bags") are distinct values, not a typo-style repeat — keep those.
+    if (out.length && !/^[\d.,/]+$/.test(t) && _dedupTok(out[out.length - 1]) === _dedupTok(t)) continue;
     out.push(t);
   }
   return out;
 }
 
+// ---- Seam de-duplication ---------------------------------------------------
+// Composed titles join independent segments (collection + name, base name +
+// accessory label, name + variant). When the earlier segment's trailing words
+// repeat at the start of the later one — collection "TOP BATH (R) Aqua Bath" +
+// name "Aqua Bath Ring", collection "Tarkett VCT Premium Solid" + name "Solid
+// White", base "37\" Vanity Top & Bowl Kit" + label "Vanity Top & Bowl Kit —
+// Boulder" — drop the duplicated run from the later segment. Comparison is
+// case/punctuation-insensitive; a run is only trimmed when it carries a real
+// word or a dimension (never just units/stopwords/numerals), so "9 1/4 in x"
+// style measurement tails are never touched.
+const _seamTok = (t) => t.toLowerCase().replace(/["″”'’]/g, '').replace(/×/g, 'x').replace(/^[.,;:()]+|[.,;:()]+$/g, '');
+function trimSeamOverlap(prev, next, strictSingle = false, maxRun = 6) {
+  if (!prev || !next) return next;
+  const pT = String(prev).trim().split(/\s+/);
+  const nT = String(next).trim().split(/\s+/);
+  for (let k = Math.min(pT.length, nT.length, maxRun); k >= 1; k--) {
+    let hit = true;
+    for (let i = 0; i < k; i++) {
+      if (_seamTok(pT[pT.length - k + i]) !== _seamTok(nT[i])) { hit = false; break; }
+    }
+    if (!hit) continue;
+    const run = nT.slice(0, k).map(_seamTok);
+    if (!run.some(t => /[a-z]{3,}/.test(t) || /\d+x\d+/.test(t))) return next;
+    let rest = nT.slice(k).join(' ').replace(/^[\s—–-]+/, '');
+    // Compound-noun guard for accessory labels (strictSingle): a one-word
+    // overlap may be half of a type name ("East End" + "End Cap") — only trim
+    // it when what remains opens with a non-letter ("Trim (3\"x12\")" → the
+    // size), never when it would decapitate a word phrase ("End Cap" → "Cap").
+    if (strictSingle && k === 1 && /^[a-z]/i.test(rest)) return next;
+    // The trimmed run may have carried an opening paren ("Name (Name 60x120
+    // ...)"), stranding its closer — with no opener left, any ")" is an orphan.
+    if (!rest.includes('(')) rest = rest.replace(/\)/g, '').replace(/\s{2,}/g, ' ').trim();
+    return rest;
+  }
+  return next;
+}
+
 function dedupeStoredName(collection, name) {
   if (!name || typeof name !== 'string') return name;
+  // Parenthetical echo: "(White)" after "Marin Pearl White", "(Multifios
+  // Breton)" after "Multifios Breton" — a parenthetical whose every word
+  // already appears elsewhere in the name adds nothing. "(R)" marks and
+  // genuinely informative parentheticals share no/extra tokens and survive.
+  name = name.replace(/\s*\(([^()]+)\)/g, (m, inner) => {
+    const outside = name.replace(m, ' ').toLowerCase();
+    const outToks = new Set(outside.split(/[^a-z0-9.″"']+/).filter(Boolean));
+    const inToks = inner.toLowerCase().split(/[^a-z0-9.″"']+/).filter(Boolean);
+    return (inToks.length && inToks.every(t => outToks.has(t))) ? '' : m;
+  }).replace(/\s{2,}/g, ' ').trim();
   const col = (collection || '').trim();
   const colToks = col.split(/\s+/).filter(Boolean);
   const nC = colToks.length;
@@ -120,7 +168,9 @@ function formatSizeDim(val) {
   const isFeet = /FT$/i.test(val);
   const isEZ = /EZ$/i.test(val);
   const cleaned = val.replace(/\s*(EZ|FT)\s*$/gi, '').trim();
-  const m = cleaned.match(/^(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?)\s*[xX×]\s*(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?)(.*)$/);
+  // ["″]? after each dimension so inch-mark sizes ("4\" x 4\"", Patricio Tile) render
+  // as "4″ × 4″" instead of falling through to the raw carpet-value fallback.
+  const m = cleaned.match(/^(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?)\s*["″]?\s*[xX×]\s*(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?)\s*["″]?(.*)$/);
   if (!m) return formatCarpetValue(val);
   let d1 = m[1].replace(/\.00$/, ''), d2 = m[2].replace(/\.00$/, '');
   const suffix = (m[3] || '').trim();
@@ -130,8 +180,10 @@ function formatSizeDim(val) {
 
 function formatVariantName(name) {
   if (!name) return '';
-  // If it looks like a clean name already (has uppercase or spaces), return as-is
-  if (/[A-Z]/.test(name) && name.includes(' ')) return name;
+  // Already cased (has a lowercase letter) and multi-word → leave as-is. An
+  // ALL-CAPS multi-word name ("PATH 24x47") is NOT clean — fall through so it
+  // gets title-cased to "Path 24x47".
+  if (/[a-z]/.test(name) && name.includes(' ')) return name;
   // Protect fraction slashes (e.g. "4-1/2") from the "/" split below
   const parts = name.replace(/(\d)\/(\d)/g, '$1⁄$2').split(/\s*\/\s*/);
   return parts.map(part => {
@@ -143,8 +195,9 @@ function formatVariantName(name) {
     formatted = formatted.replace(/(\d+)\s(\d+)\s(\d+)/g, '$1-$2/$3');
     // Restore dimension "x" lowercase
     formatted = formatted.replace(/\bX\b/g, 'x');
-    // Title case each word
-    formatted = formatted.replace(/\b\w/g, c => c.toUpperCase());
+    // Title case each word (uppercase first letter, lowercase the rest so
+    // ALL-CAPS colors like "PATH" become "Path", not "PATH")
+    formatted = formatted.replace(/\b\w+/g, w => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase());
     // Keep "x" lowercase between dimensions
     formatted = formatted.replace(/(\d)\s*X\s*(\d)/g, '$1 x $2');
     return formatted.trim();
@@ -230,7 +283,12 @@ export function fullProductName(sku) {
       const labToks = label.toLowerCase().split(/[^a-z0-9']+/).filter(Boolean);
       if (labToks.length && labToks.every(t => nameToks.has(t))) return name;
     }
-    return label ? baseName + ' — ' + label : baseName;
+    // A label that LEADS with the base name's trailing words re-appends them
+    // ("37\" Vanity Top & Bowl Kit" + "Vanity Top & Bowl Kit — Boulder") —
+    // keep only the part that adds information. strictSingle: see the
+    // compound-noun guard ("East End" + "End Cap" stays intact).
+    const trimmedLabel = label ? trimSeamOverlap(baseName, label, true) : label;
+    return trimmedLabel ? baseName + ' — ' + trimmedLabel : baseName;
   }
 
   // Strip leading size prefix from product name (e.g. "12x24r Marble Onice Supreme Marfil" → "Marble Onice Supreme Marfil")
@@ -400,6 +458,33 @@ export function fullProductName(sku) {
       return norm(nLower).includes(v) || norm(pLower).includes(v);
     })()) {
       variant = null;
+    } else if (vNorm.length > 2 && (() => {
+      // Reordered token echo across name/variant, compared as punctuation-
+      // insensitive content-token sets (words of 3+ letters, plus any token
+      // carrying a digit — sizes/thicknesses are content, so "Matte · 2 cm"
+      // never collapses to just "matte"): a variant whose every token already
+      // lives in the name adds nothing (MSI "White Glossy 2x4" + "2x4 Glossy"
+      // → dropped); a variant carrying every name token AND more sheds the
+      // shared words and keeps only its additions (SA "Platinum Hex unglazed"
+      // + "Platinum Hex 2in unglazed (12.7x11)" → "2in (12.7x11)").
+      const tokSet = (s) => new Set(String(s).toLowerCase()
+        .replace(/["″”'’]/g, '').replace(/×/g, 'x').replace(/[-,./()]+/g, ' ')
+        .replace(/(\d)\s*x\s*(\d)/g, '$1x$2')
+        .split(/\s+/).filter(t => /[a-z]{3,}/.test(t) || /\d/.test(t)));
+      const vT = tokSet(vNorm), nT = tokSet(nLower);
+      if (vT.size && [...vT].every(t => nT.has(t))) { variant = null; return true; }
+      if (nT.size && vT.size > nT.size && [...nT].every(t => vT.has(t))) {
+        const keep = sku.variant_name.split(/\s+/).filter(w => {
+          const wn = w.toLowerCase().replace(/["″”'’]/g, '').replace(/[-,./()·]+/g, '');
+          return !(/[a-z]{3,}/.test(wn) && nT.has(wn));
+        });
+        const rest = keep.join(' ').replace(/^[\s.,;:·—–-]+|[\s.,;:·—–-]+$/g, '');
+        variant = rest ? formatVariantName(rest) : null;
+        return true;
+      }
+      return false;
+    })()) {
+      // variant resolved inside the check above
     } else {
       variant = formatVariantName(sku.variant_name);
     }
@@ -462,6 +547,50 @@ export function fullProductName(sku) {
         }
       }
     }
+    // A comma segment that is a bare prefix of its richer neighbor prints the
+    // value twice (BED "24x48, Matte, Matte - R11" → "24x48, Matte - R11").
+    if (variant && variant.includes(',')) {
+      const segs = variant.split(',').map(p => p.trim()).filter(Boolean);
+      const kept = segs.filter((seg, i) => {
+        const nx = segs[i + 1];
+        return !(nx && (nx.toLowerCase() === seg.toLowerCase() || nx.toLowerCase().startsWith(seg.toLowerCase() + ' ')));
+      });
+      if (kept.length !== segs.length) variant = kept.join(', ') || null;
+    }
+    // Leading-run echo: leading variant words that already appear in the name
+    // or shown collection add nothing ("Calacatta Gold Deep Beveled Subway
+    // Mosaic" + "Deep Beveled · Honed" → "Honed"). Only whole words of 3+
+    // letters are dropped — a dimension or a new word stops the run. A
+    // SINGLE-word drop needs its own evidence of being a list echo (trailing
+    // comma, or a bare separator following): a lone shared word may be half a
+    // compound color ("Top Sail" under "(Glazed Top Edge)") and must survive.
+    if (variant) {
+      const present = new Set((nLower + ' ' + (showCollection || '').toLowerCase())
+        .replace(/["″”'’]/g, '').split(/[^a-z0-9']+/).filter(Boolean));
+      const vToks = variant.split(/\s+/);
+      let drop = 0, dropped = 0, lastDropped = '';
+      while (drop < vToks.length) {
+        const t = vToks[drop].toLowerCase().replace(/^[.,;:·—–-]+|[.,;:·—–-]+$/g, '');
+        if (!t) { drop++; continue; }
+        if (/[a-z]{3,}/.test(t) && present.has(t)) { drop++; dropped++; lastDropped = t; continue; }
+        break;
+      }
+      // A single-word drop needs evidence it's a standalone echo, not half a
+      // compound value: a list comma ("Talc,"), a separator or size following
+      // ("Beak - River Blue", "Cross 2x2 White"), or the word being the ENTIRE
+      // collection/name repeated ("Kadence" under collection "Kadence").
+      const nextTok = vToks[drop] || '';
+      const singleOk = dropped === 1 && (
+        /[,·]$/.test(vToks[0]) ||
+        /^[\/·—–(-]/.test(nextTok) || /^\d/.test(nextTok) ||
+        lastDropped === (showCollection || '').toLowerCase().trim() ||
+        lastDropped === nLower.trim()
+      );
+      if (dropped >= 2 || singleOk) {
+        if (drop >= vToks.length) variant = null;
+        else variant = vToks.slice(drop).join(' ').replace(/^[\s.,;:·—–-]+/, '') || null;
+      }
+    }
     // Drop a size-only variant the product name already carries. Some vendors
     // bake the size into the title (WPT: "Nur Statuario 12\" X 24\""), so the
     // formatted size variant would render the dimension twice
@@ -476,7 +605,12 @@ export function fullProductName(sku) {
     if (variant) {
       const dimMatch = variant.match(/^(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?\s*[xX×]\s*\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?(?:\s*(?:PAVER|EZ|FT))?)(\s*\(.*\))?$/i);
       if (dimMatch) {
-        variant = formatSizeDim(dimMatch[1].trim()) + (dimMatch[2] || '');
+        let dimMod = dimMatch[2] || '';
+        // A parenthetical that merely restates the dim adds nothing ("4x4
+        // (4x4)" → "4″ × 4″"); a real modifier ("(A)") is kept.
+        const normD2 = (s) => String(s).toLowerCase().replace(/["″”'’()\s]/g, '').replace(/×/g, 'x');
+        if (dimMod && normD2(dimMod) === normD2(dimMatch[1])) dimMod = '';
+        variant = formatSizeDim(dimMatch[1].trim()) + dimMod;
       } else {
         // Dimension followed by non-dimension text: "7X75 Glossy" → "7″ × 75″ Glossy"
         const dimPrefixMatch = variant.match(/^(\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?\s*[xX×]\s*\d+(?:[-\s]\d+\/\d+|\.\d+|\/\d+)?)\s+(.+)$/);
@@ -623,6 +757,37 @@ export function fullProductName(sku) {
   // Append sub_line Roman numeral after color (e.g., "Astounding Amberwood III Carpet")
   const subLineAttr = (sku.attributes || []).find(a => a.slug === 'sub_line');
   const subLineNumeral = subLineAttr && /^I{1,3}$/.test(subLineAttr.value) ? subLineAttr.value : null;
+  // Emser stores the finish in the product name and "Color Size" in the
+  // variant, so the default join reads finish-before-color. Insert the color
+  // right before the finish (wherever it sits in the name) and move the size
+  // to the end: "Access II Matte/Satin" + "Path 24x47" → "Access II Path
+  // Matte/Satin 24x47"; "Perenne Matte 9mm" + "Gray 24x47" → "Perenne Gray
+  // Matte 9mm 24x47". Scoped to Emser — other vendors put the color in the
+  // name and finish in the variant, so this must not touch them.
+  if (variant && (sku.vendor_code || '').toUpperCase() === 'EMS') {
+    // First finish token anywhere in the name (matte/satin combos too).
+    const FIN = /(?:^|\s)((?:matte|satin|polished|glossy|gloss|honed|semi-?gloss|flamed|tumbled|brushed|lappato|rectified|leathered|unpolished)(?:\/(?:matte|satin|polished|glossy|gloss))?)(?=\s|$)/i;
+    const fm = name.match(FIN);
+    // Split the variant into color + trailing size dimension.
+    const vm = variant.match(/^(.+?)\s+(\d+(?:\.\d+)?\s*[xX×″].*)$/);
+    const colorPart = (vm ? vm[1] : variant).trim();
+    let sizePart = vm ? vm[2].trim() : '';
+    if (fm && colorPart && /[A-Za-z]/.test(colorPart) && !/^\d/.test(colorPart)) {
+      const finishStart = fm.index + fm[0].length - fm[1].length; // start of the finish word
+      const series = name.slice(0, finishStart).trim();
+      const rest = name.slice(finishStart).trim();               // finish + any modifiers
+      if (series) {
+        // Drop the variant size if the same dimension already appears in the
+        // name (e.g. name "…Mosaic/13x13", variant "Brahmms 13x13").
+        if (sizePart) {
+          const nd = s => { const m = String(s).replace(/["″]/g, '').replace(/×/g, 'x').match(/\d+(?:\.\d+)?x\d+(?:\.\d+)?/i); return m ? m[0].replace(/\s/g, '') : ''; };
+          if (nd(sizePart) && nd(sizePart) === nd(rest)) sizePart = '';
+        }
+        name = series + ' ' + colorPart + ' ' + rest;
+        variant = sizePart || null;
+      }
+    }
+  }
   // When product name contains a size dimension (e.g., "12x24, Matte" or "Arenite 12x24, Matte"),
   // insert the color/variant before the size so it reads "Arenite Ostuni 12x24, Matte"
   // instead of "Arenite 12x24, Matte Ostuni".
@@ -691,7 +856,17 @@ export function fullProductName(sku) {
       shownCollection = shownCollection.replace(new RegExp('\\s*\\(\\s*' + esc + '\\s*\\)', 'ig'), '').replace(/\s{2,}/g, ' ').trim();
     }
   }
-  const result = [brand, shownCollection, productLine, orderedName, orderedVariant, subLineNumeral].filter(Boolean).join(' ');
+  // Join segments with seam de-duplication: a segment that re-leads with the
+  // previous segment's trailing words (collection "TOP BATH (R) Aqua Bath" +
+  // name "Aqua Bath Ring"; "Tarkett VCT Premium Solid" + "Solid White") sheds
+  // the duplicated run at the boundary.
+  const joined = [];
+  for (const segRaw of [brand, shownCollection, productLine, orderedName, orderedVariant, subLineNumeral]) {
+    if (!segRaw) continue;
+    const seg = joined.length ? trimSeamOverlap(joined[joined.length - 1], segRaw) : String(segRaw).trim();
+    if (seg) joined.push(seg);
+  }
+  const result = joined.join(' ');
   return appendTypeSuffix(result, sku.category_name);
 }
 
