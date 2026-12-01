@@ -51,16 +51,20 @@ function galleryFor(collection) {
 }
 
 async function main() {
-  const byColl = new Map();
-  for (const p of picks) if (!byColl.has(p.collection)) byColl.set(p.collection, p);
+  // Key picks by product NAME (portable + unique per product) so same-collection
+  // tile/trim/mosaic/slab products can each get their own representative primary
+  // (e.g. Alchimia field tile vs Alchimia quarter-round trim). Gallery is still
+  // looked up by collection (products in a collection share the site gallery).
+  const byName = new Map();
+  for (const p of picks) if (p.name && !byName.has(p.name)) byName.set(p.name, p);
 
   const { rows: prods } = await pool.query(
-    `SELECT p.id, p.collection FROM products p JOIN vendors v ON v.id=p.vendor_id
+    `SELECT p.id, p.name, p.collection FROM products p JOIN vendors v ON v.id=p.vendor_id
      WHERE v.code='CTC' AND EXISTS (SELECT 1 FROM media_assets m WHERE m.product_id=p.id AND m.source='caltilecenter.com')`);
 
   let changed = 0, same = 0, nopick = 0;
   for (const prod of prods) {
-    const p = byColl.get(prod.collection);
+    const p = byName.get(prod.name);
     const gallery = galleryFor(prod.collection);
     if (!p || !gallery) { nopick++; continue; }
     const bi = Math.min(Math.max(0, p.bestIndex | 0), gallery.length - 1);
@@ -68,25 +72,37 @@ async function main() {
     const sceneUrls = new Set((p.sceneIndices || []).filter(i => i !== bi).map(i => gallery[i]));
     const idxOf = new Map(gallery.map((u, i) => [u, i]));
 
+    // product-level media ONLY (sku_id IS NULL) — the per-color sku-level
+    // primaries (ctc-attach-sku-images) must not be touched by the reorder.
     const { rows } = await pool.query(
-      `SELECT id, url FROM media_assets WHERE product_id=$1 AND source='caltilecenter.com'`, [prod.id]);
-    for (const a of rows) {
+      `SELECT id, url, asset_type, sort_order FROM media_assets
+       WHERE product_id=$1 AND sku_id IS NULL AND source='caltilecenter.com'`, [prod.id]);
+    const targets = rows.map(a => {
       const isPrim = a.url === primaryUrl;
-      const want_type = isPrim ? 'primary' : (sceneUrls.has(a.url) ? 'lifestyle' : 'alternate');
-      const want_sort = isPrim ? -1 : (idxOf.get(a.url) ?? 99);
-      const { rowCount } = APPLY
-        ? await pool.query(`UPDATE media_assets SET asset_type=$1, sort_order=$2 WHERE id=$3 AND (asset_type<>$1 OR sort_order<>$2)`,
-          [want_type, want_sort, a.id])
-        : await pool.query(`SELECT 1 FROM media_assets WHERE id=$1 AND (asset_type<>$2 OR sort_order<>$3)`,
-          [a.id, want_type, want_sort]);
-      if (rowCount) changed++; else same++;
+      return { id: a.id,
+        want_type: isPrim ? 'primary' : (sceneUrls.has(a.url) ? 'lifestyle' : 'alternate'),
+        want_sort: isPrim ? -1 : (idxOf.get(a.url) ?? 99),
+        cur_type: a.asset_type, cur_sort: a.sort_order };
+    });
+    const dirty = targets.filter(t => t.cur_type !== t.want_type || t.cur_sort !== t.want_sort);
+    same += targets.length - dirty.length;
+    changed += dirty.length;
+    if (APPLY && dirty.length) {
+      // two-phase to dodge the (product_id, asset_type, sort_order) unique index:
+      // park every row at a collision-free temp (alternate, 1000+n) first, then
+      // set final values (targets are mutually unique, so no transient clash).
+      let n = 0;
+      for (const t of targets)
+        await pool.query(`UPDATE media_assets SET asset_type='alternate', sort_order=$1 WHERE id=$2`, [1000 + n++, t.id]);
+      for (const t of targets)
+        await pool.query(`UPDATE media_assets SET asset_type=$1, sort_order=$2 WHERE id=$3`, [t.want_type, t.want_sort, t.id]);
     }
   }
   console.log(`${APPLY ? 'Applied' : 'DRY'} reorder: ${changed} assets changed, ${same} already correct, ${nopick} products without pick/gallery, over ${prods.length} imaged products`);
   const { rows: multi } = await pool.query(
     `SELECT p.collection, count(*) FILTER (WHERE m.asset_type='primary') np
      FROM media_assets m JOIN products p ON p.id=m.product_id JOIN vendors v ON v.id=p.vendor_id
-     WHERE v.code='CTC' AND m.source='caltilecenter.com' GROUP BY p.id,p.collection
+     WHERE v.code='CTC' AND m.source='caltilecenter.com' AND m.sku_id IS NULL GROUP BY p.id,p.collection
      HAVING count(*) FILTER (WHERE m.asset_type='primary')<>1`);
   if (multi.length) console.log('WARN products without exactly 1 primary:', multi.map(r => `${r.collection}:${r.np}`).join(', '));
   await pool.end();

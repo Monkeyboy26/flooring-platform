@@ -19,7 +19,10 @@ const pool = new Pool({
   password: process.env.DB_PASSWORD || 'postgres',
 });
 const APPLY = process.argv.includes('--apply');
-const MAXALT = 6;  // primary + up to 6 alternates per product
+// Attach the FULL gallery (galleries are <=15 imgs). The identity-aware reorder
+// picks the representative primary — which is often a flat swatch/chart that sits
+// LATE in the gallery (after the room scenes), so capping would drop it.
+const MAXALT = 99;
 
 const site = JSON.parse(fs.readFileSync(path.join(__dirname, 'ctc-site-images.json'), 'utf8'));
 const slugify = s => String(s).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '')
@@ -60,7 +63,7 @@ function matchGallery(collection) {
 async function main() {
   const { rows: prods } = await pool.query(
     `SELECT p.id, p.name, p.collection, c.slug AS cat,
-            (SELECT count(*) FROM media_assets m WHERE m.product_id = p.id) AS have
+            (SELECT count(*) FROM media_assets m WHERE m.product_id = p.id AND m.sku_id IS NULL) AS have
      FROM products p JOIN vendors v ON v.id = p.vendor_id JOIN categories c ON c.id = p.category_id
      WHERE v.code = 'CTC' ORDER BY p.collection, p.name`);
 

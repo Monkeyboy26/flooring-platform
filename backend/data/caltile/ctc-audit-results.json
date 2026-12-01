@@ -1,0 +1,824 @@
+[
+ {
+  "pid": "55ebfff1-df4b-4c8e-bb0c-32e256efd60c",
+  "collection": "Abadia",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [
+   2
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "e68e4bcc-9d10-4c08-9d96-74669ca5b8de",
+  "collection": "Acquarella",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "f936ee6c-df16-4f60-8764-e066bfee0b5c",
+  "collection": "Alchimia",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   8,
+   9,
+   10
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "766dba01-8610-440c-bc7b-d001e9e08874",
+  "collection": "Alchimia",
+  "bestIndex": 0,
+  "sceneIndices": [
+   8,
+   9,
+   10
+  ],
+  "foreignIndices": [
+   3,
+   4
+  ],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "154bd1af-91ad-40cd-8f1b-e03a2ec2c60b",
+  "collection": "Altea",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1
+  ],
+  "foreignIndices": [
+   1
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "60d43e12-7beb-4920-be98-ea37c574178c",
+  "collection": "Amazon",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "08338ff0-b792-4272-8be9-f9dbaa5019bb",
+  "collection": "Basaltina Negro",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "114998c7-02d4-493b-8c95-a753a011d193",
+  "collection": "Bella Casa",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "c3fc3e1e-a7b9-46d4-bfe2-57bff1cc000e",
+  "collection": "Bibulca",
+  "bestIndex": 10,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "914c0239-3763-4376-b075-b727df8437dc",
+  "collection": "Bibulca",
+  "bestIndex": 9,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "9a774f39-14c8-4b3e-97aa-d598a801b693",
+  "collection": "Blue Roma",
+  "bestIndex": 2,
+  "sceneIndices": [
+   0,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "fa166275-80aa-4459-9557-d2166b1118b3",
+  "collection": "Brickell",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [
+   5,
+   6
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "72c95061-6208-4d7a-9e60-a4a08ffccc32",
+  "collection": "Bricola Chevron",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "fbe96eda-c552-48b5-8bcc-4541ed8fc51f",
+  "collection": "Calacatta",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "4609e53c-521b-4724-87e5-1604ae32f1a1",
+  "collection": "Calacatta Vaglie",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "ac21e816-f4da-49d5-b2be-e46d7e04039e",
+  "collection": "Camargue Limestone Blanco",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "5554cbb0-102e-49f8-bce6-eaf4bf20ffe6",
+  "collection": "Cotton",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "80cad90a-3452-4a04-b78c-95c5438ee577",
+  "collection": "Cotton",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "e4a94b1f-ec77-45ee-a471-2739bd921ef9",
+  "collection": "Country Home",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "foreignIndices": [
+   7
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "cece32ad-9d0c-4506-b18a-86dcc27c12e4",
+  "collection": "Country Home",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "foreignIndices": [
+   7
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "cec78774-ab1f-4610-a950-6dfdb767be19",
+  "collection": "Cromie",
+  "bestIndex": 14,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "7206529c-75f5-4d38-9e01-eb79ebd3feac",
+  "collection": "Cromie",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "83df855b-d75e-4626-9267-196c3911e38d",
+  "collection": "Cuarzo Reno",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "f4c43b35-3cff-411a-bec9-c8243a214f55",
+  "collection": "Eclipse",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   2
+  ],
+  "foreignIndices": [
+   1
+  ],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "02ecb418-df45-41d2-9e69-4b5b95e68576",
+  "collection": "Fiber",
+  "bestIndex": 14,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "91dac3a6-a5f7-46ab-a477-311df622c8a8",
+  "collection": "Fiber",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "9009f516-a239-490a-b3d4-c6f6c3250150",
+  "collection": "Forge",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "6f684673-e0fb-41c9-9c2b-c4791788810a",
+  "collection": "Fusion",
+  "bestIndex": 12,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [
+   11,
+   13
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "b0a06476-e3d8-4185-900d-cfe8fc4b055f",
+  "collection": "Hydraulic Art",
+  "bestIndex": 2,
+  "sceneIndices": [
+   1,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "c9ef6fae-2150-480c-820a-1250c1ffe998",
+  "collection": "Iceberg",
+  "bestIndex": 2,
+  "sceneIndices": [
+   0,
+   1,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "d9f761a2-f2b1-443a-80af-4ec327fc54ae",
+  "collection": "Kalkarea",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "09e9c0fd-4cd8-4078-a569-7c9a63d4751e",
+  "collection": "Kalkarea",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "976c2095-a055-4b9d-858a-4076f5873ec6",
+  "collection": "Kauri",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [
+   4
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "3c27c18c-392c-4d6c-9936-c4551eb2bbe0",
+  "collection": "Kezma",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "909e7e08-c1dd-4455-aa8e-a68337d50c50",
+  "collection": "Kezma",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "ada9257b-56f0-4e35-9711-3709612767ff",
+  "collection": "Le Crete",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "foreignIndices": [
+   2
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "3eb3cb1e-1312-4196-ba51-a40fb5d2bbbf",
+  "collection": "Le Crete",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "eb0ae2d7-0230-450a-a97c-c23baa760bf0",
+  "collection": "Lienzo",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "e951108d-74c0-4d52-994e-0f292531aca7",
+  "collection": "Limestone",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "321a0aa0-80f4-4251-8eaa-3daff4643c1a",
+  "collection": "Lithos",
+  "bestIndex": 2,
+  "sceneIndices": [
+   0,
+   1
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "67456851-1678-48f7-a6da-9ef6ed255398",
+  "collection": "Lithos",
+  "bestIndex": 2,
+  "sceneIndices": [
+   0,
+   1
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "41623d8e-6ce2-4146-b30b-7f7bd2842938",
+  "collection": "Living",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "6966e3ef-a7b5-424e-80a0-e824ee6f0669",
+  "collection": "Marbleous",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "d812a0ba-a684-4a3e-bf6f-808c7d2d0a0b",
+  "collection": "Materia",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1
+  ],
+  "foreignIndices": [
+   3
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "d12e9672-257b-470a-b940-dfb5b5d147dd",
+  "collection": "Minerali / Cementi",
+  "bestIndex": 6,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "4e43efc4-a859-4e60-b191-0efd4aac95b2",
+  "collection": "Navona",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "4b6e9c3e-c885-45de-892c-4f32f00333ed",
+  "collection": "Nero Ardi",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "d6933e6a-b4d9-4cbf-9c39-485b73459ff1",
+  "collection": "Noble Stone",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [
+   1
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "fc1881bf-dc1f-4031-918b-570579522988",
+  "collection": "Ostuni",
+  "bestIndex": 10,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "f784d76d-c57b-4721-82e6-1d00f57fe34c",
+  "collection": "Penny Round",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "82d21141-93af-4e3c-830f-ee0cb11c2619",
+  "collection": "Persia",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "b4a83e10-59f3-478a-9995-963598c9c75c",
+  "collection": "Persia",
+  "bestIndex": 1,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "07e64999-1324-42a3-be5b-c887120fccb2",
+  "collection": "Plant",
+  "bestIndex": 4,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [
+   3,
+   5
+  ],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "e5f011cc-d148-459c-b844-4100c0b5d926",
+  "collection": "Rovere",
+  "bestIndex": 10,
+  "sceneIndices": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   7,
+   9,
+   11,
+   12,
+   14
+  ],
+  "foreignIndices": [
+   0,
+   5,
+   8
+  ],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "8a0db1a0-af1f-4fb2-95f8-36094b53193f",
+  "collection": "Stone Plan",
+  "bestIndex": 7,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "6922e668-d5db-4b36-842c-701cddb88003",
+  "collection": "Swing",
+  "bestIndex": 13,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": true
+ },
+ {
+  "pid": "31e2b801-690d-4ab4-a517-075c86966797",
+  "collection": "Taj Mahal",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "465906f5-7c1c-458f-8e97-4328b6d0ec60",
+  "collection": "Taj Mahal",
+  "bestIndex": 3,
+  "sceneIndices": [
+   0,
+   1,
+   2
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "98b30dc2-4702-4bb6-895a-08df994e8d06",
+  "collection": "Tempo",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "27153ae5-6171-419e-ba5b-c5034355f93d",
+  "collection": "Tineo",
+  "bestIndex": 2,
+  "sceneIndices": [
+   0
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ },
+ {
+  "pid": "69eddb29-5544-419b-8e8e-899bbfbe0ccc",
+  "collection": "Tracks",
+  "bestIndex": 5,
+  "sceneIndices": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "foreignIndices": [],
+  "currentIsWrong": false
+ }
+]
