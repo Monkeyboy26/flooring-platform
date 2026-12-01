@@ -373,5 +373,13 @@
   "_moldings": {
     "images": [],
     "notes": "ark-floors.com molding pages expose per-color wood-finish swatches, not profile diagrams tied to our two base-wood molding sets (Oak/Maple vs Brazilian Cherry). Left empty deliberately so accessory SKUs are not given misleading swatch photos; they render by label in the storefront Matching Accessories section."
+  },
+  "S12A01": {
+    "primary": "https://www.ark-floors.com/wp-content/uploads/2025/11/599fc50e8185b.jpg",
+    "alternate": [
+      "https://www.ark-floors.com/wp-content/uploads/2025/11/SANTOS-MAHOGANY-NATURAL.jpg"
+    ],
+    "lifestyle": [],
+    "description": null
   }
 }

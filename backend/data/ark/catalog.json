@@ -1,7 +1,7 @@
 {
   "vendor": {
     "name": "ARK Floors",
-    "code": "ARK",
+    "code": "353",
     "website": "https://www.ark-floors.com",
     "email": "orders@ark-floors.com",
     "phone": "800-918-6188",
@@ -25,35 +25,35 @@
           "type": "Quarter Round",
           "code": "QR",
           "width": "3/4\"",
-          "cost": 35,
+          "cost": 40,
           "per_box": 25
         },
         {
           "type": "Flush Reducer",
           "code": "RD",
           "width": "2\"",
-          "cost": 64,
+          "cost": 69,
           "per_box": 15
         },
         {
           "type": "T-Molding",
           "code": "TM",
           "width": "2\"",
-          "cost": 64,
+          "cost": 69,
           "per_box": 15
         },
         {
           "type": "End Cap",
           "code": "EC",
           "width": "2\"",
-          "cost": 64,
+          "cost": 69,
           "per_box": 15
         },
         {
           "type": "Flush Stair Nose",
           "code": "SN",
           "width": "3.5\"",
-          "cost": 88,
+          "cost": 93,
           "per_box": 6
         }
       ]
@@ -78,35 +78,35 @@
           "type": "Quarter Round",
           "code": "QR",
           "width": "3/4\"",
-          "cost": 35,
+          "cost": 40,
           "per_box": 25
         },
         {
           "type": "Flush Reducer",
           "code": "RD",
           "width": "2\"",
-          "cost": 72,
+          "cost": 77,
           "per_box": 15
         },
         {
           "type": "T-Molding",
           "code": "TM",
           "width": "2\"",
-          "cost": 72,
+          "cost": 77,
           "per_box": 15
         },
         {
           "type": "End Cap",
           "code": "EC",
           "width": "2\"",
-          "cost": 72,
+          "cost": 77,
           "per_box": 15
         },
         {
           "type": "Flush Stair Nose",
           "code": "SN",
           "width": "3.5\"",
-          "cost": 120,
+          "cost": 125,
           "per_box": 6
         }
       ]
@@ -124,7 +124,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -132,7 +132,7 @@
           "internal_sku": "ARK-EB07A01",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 2.99,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 40,
@@ -157,7 +157,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -165,7 +165,7 @@
           "internal_sku": "ARK-EB07A02",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 2.99,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 40,
@@ -190,7 +190,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -198,7 +198,7 @@
           "internal_sku": "ARK-EB07A03",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 2.99,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 40,
@@ -225,7 +225,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -233,7 +233,7 @@
           "internal_sku": "ARK-EB07A04",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 2.99,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 40,
@@ -268,7 +268,7 @@
           "internal_sku": "ARK-EB44A02",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 4.19,
           "sqft_box": 33.7,
           "lbs_box": 55,
           "box_per_pallet": 40,
@@ -301,7 +301,7 @@
           "internal_sku": "ARK-EB44A08",
           "variant_name": "4-3/4\" · 1.5mm wear layer",
           "size": "1/2\" x 4-3/4\" (1.5mm wear layer)",
-          "cost": 3.49,
+          "cost": 4.19,
           "sqft_box": 33.7,
           "lbs_box": 55,
           "box_per_pallet": 40,
@@ -456,7 +456,7 @@
           "internal_sku": "ARK-EB11A01",
           "variant_name": "4-3/4\" · 2.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (2.0mm wear layer)",
-          "cost": 3.99,
+          "cost": 4.39,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 40,
@@ -557,7 +557,7 @@
           "internal_sku": "ARK-EB10A02",
           "variant_name": "4-3/4\" · 3.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (3.0mm wear layer)",
-          "cost": 3.99,
+          "cost": 4.49,
           "sqft_box": 32.87,
           "lbs_box": 62,
           "box_per_pallet": 40,
@@ -592,7 +592,7 @@
           "internal_sku": "ARK-EB10A03",
           "variant_name": "4-3/4\" · 3.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (3.0mm wear layer)",
-          "cost": 3.99,
+          "cost": 4.49,
           "sqft_box": 32.87,
           "lbs_box": 62,
           "box_per_pallet": 40,
@@ -617,7 +617,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -650,7 +650,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -658,7 +658,7 @@
           "internal_sku": "ARK-S07B03",
           "variant_name": "3-5/8\"",
           "size": "3/4\" x 3-5/8\" solid",
-          "cost": 4.49,
+          "cost": 3.39,
           "sqft_box": 25.2,
           "lbs_box": 62,
           "box_per_pallet": 52,
@@ -684,7 +684,7 @@
           "width": "4-3/4\"",
           "length": "1'-5' RL Avg 2.3'",
           "lwt_mm": "RL(2121)*123*18",
-          "status": "active",
+          "status": "draft",
           "closeout": false
         }
       ],
@@ -702,7 +702,7 @@
       "surface_texture": null,
       "status": "active",
       "closeout": false,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "B",
       "skus": [
         {
@@ -710,7 +710,7 @@
           "internal_sku": "ARK-S07B04",
           "variant_name": "3-5/8\"",
           "size": "3/4\" x 3-5/8\" solid",
-          "cost": 4.49,
+          "cost": 3.39,
           "sqft_box": 25.2,
           "lbs_box": 62,
           "box_per_pallet": 52,
@@ -901,8 +901,8 @@
           "internal_sku": "ARK-S10B01",
           "variant_name": "3-5/8\"",
           "size": "3/4\" x 3-5/8\" solid",
-          "cost": 6.49,
-          "sqft_box": 25.58,
+          "cost": 7.29,
+          "sqft_box": 25.83,
           "lbs_box": 95,
           "box_per_pallet": 44,
           "thickness": "3/4\"",
@@ -936,8 +936,8 @@
           "internal_sku": "ARK-S10B02",
           "variant_name": "3-5/8\"",
           "size": "3/4\" x 3-5/8\" solid",
-          "cost": 6.49,
-          "sqft_box": 25.58,
+          "cost": 7.29,
+          "sqft_box": 25.83,
           "lbs_box": 95,
           "box_per_pallet": 44,
           "thickness": "3/4\"",
@@ -971,7 +971,7 @@
           "internal_sku": "ARK-D02EB02A01",
           "variant_name": "4-3/4\" · 2.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (2.0mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.19,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 48,
@@ -1004,7 +1004,7 @@
           "internal_sku": "ARK-D02EC36K01",
           "variant_name": "6-1/2\" · 1.2mm wear layer",
           "size": "3/8\" x 6-1/2\" (1.2mm wear layer)",
-          "cost": 3.19,
+          "cost": 3.39,
           "sqft_box": 31.97,
           "lbs_box": 44,
           "box_per_pallet": 54,
@@ -1037,7 +1037,7 @@
           "internal_sku": "ARK-D02EC36K20",
           "variant_name": "6-1/2\" · 1.2mm wear layer",
           "size": "3/8\" x 6-1/2\" (1.2mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.39,
           "sqft_box": 31.97,
           "lbs_box": 44,
           "box_per_pallet": 54,
@@ -1070,7 +1070,7 @@
           "internal_sku": "ARK-D02EC36K21",
           "variant_name": "6-1/2\" · 1.2mm wear layer",
           "size": "3/8\" x 6-1/2\" (1.2mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.39,
           "sqft_box": 31.97,
           "lbs_box": 44,
           "box_per_pallet": 54,
@@ -1103,7 +1103,7 @@
           "internal_sku": "ARK-D02EC36K25",
           "variant_name": "6-1/2\" · 1.2mm wear layer",
           "size": "3/8\" x 6-1/2\" (1.2mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.39,
           "sqft_box": 31.97,
           "lbs_box": 44,
           "box_per_pallet": 54,
@@ -1136,7 +1136,7 @@
           "internal_sku": "ARK-D02EC02K27",
           "variant_name": "6-1/2\" · 1.2mm wear layer",
           "size": "3/8\" x 6-1/2\" (1.2mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.39,
           "sqft_box": 31.97,
           "lbs_box": 44,
           "box_per_pallet": 54,
@@ -1169,7 +1169,7 @@
           "internal_sku": "ARK-D03EB02A05",
           "variant_name": "4-3/4\" · 2.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (2.0mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.19,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 48,
@@ -1202,7 +1202,7 @@
           "internal_sku": "ARK-D03EB02A06",
           "variant_name": "4-3/4\" · 2.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (2.0mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.19,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 48,
@@ -1235,7 +1235,7 @@
           "internal_sku": "ARK-D03EB02A13",
           "variant_name": "4-3/4\" · 2.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (2.0mm wear layer)",
-          "cost": 2.99,
+          "cost": 3.19,
           "sqft_box": 33.7,
           "lbs_box": 60,
           "box_per_pallet": 48,
@@ -1466,7 +1466,7 @@
           "internal_sku": "ARK-EA07L08",
           "variant_name": "7-1/2\" · 3.0mm wear layer",
           "size": "9/16\" x 7-1/2\" (3.0mm wear layer)",
-          "cost": 2.49,
+          "cost": 1.99,
           "sqft_box": 23.19,
           "lbs_box": 60,
           "box_per_pallet": 50,
@@ -1555,9 +1555,9 @@
       "color": "Saddle",
       "material": "Engineered Hardwood",
       "surface_texture": null,
-      "status": "active",
+      "status": "draft",
       "closeout": true,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "A",
       "skus": [
         {
@@ -1574,7 +1574,7 @@
           "width": "4-3/4\"",
           "length": "1'-4' RL Avg 2.3'",
           "lwt_mm": "RL(2121)*123*12.7/3.0",
-          "status": "active",
+          "status": "draft",
           "closeout": true
         }
       ]
@@ -1687,9 +1687,9 @@
       "color": "Pearl",
       "material": "Engineered Hardwood",
       "surface_texture": null,
-      "status": "active",
+      "status": "draft",
       "closeout": true,
-      "discontinued": false,
+      "discontinued": true,
       "molding_set": "A",
       "skus": [
         {
@@ -1706,7 +1706,7 @@
           "width": "7-1/2\"",
           "length": "1'-6.3' RL Avg 2.5'",
           "lwt_mm": "RL(1900)*190*12/3.0",
-          "status": "active",
+          "status": "draft",
           "closeout": true
         }
       ]
@@ -1730,7 +1730,7 @@
           "internal_sku": "ARK-EB16A01",
           "variant_name": "4-3/4\" · 3.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (3.0mm wear layer)",
-          "cost": 1.5,
+          "cost": 1.99,
           "sqft_box": 32.9,
           "lbs_box": null,
           "box_per_pallet": null,
@@ -1763,7 +1763,7 @@
           "internal_sku": "ARK-EK02A04",
           "variant_name": "4-3/4\" · 1.2mm wear layer",
           "size": "3/8\" x 4-3/4\" (1.2mm wear layer)",
-          "cost": 1.5,
+          "cost": 1.99,
           "sqft_box": 39.4,
           "lbs_box": null,
           "box_per_pallet": null,
@@ -1796,7 +1796,7 @@
           "internal_sku": "ARK-D03EB02A09",
           "variant_name": "4-3/4\" · 3.0mm wear layer",
           "size": "1/2\" x 4-3/4\" (3.0mm wear layer)",
-          "cost": 1.5,
+          "cost": 1.99,
           "sqft_box": 33.7,
           "lbs_box": null,
           "box_per_pallet": null,
@@ -1829,7 +1829,7 @@
           "internal_sku": "ARK-EH01I03-L",
           "variant_name": "6-1/2\" · 3.0mm wear layer",
           "size": "1/2\" x 6-1/2\" (3.0mm wear layer)",
-          "cost": 1.5,
+          "cost": 1.99,
           "sqft_box": 25.58,
           "lbs_box": null,
           "box_per_pallet": null,
@@ -1862,7 +1862,7 @@
           "internal_sku": "ARK-EH01I12-L",
           "variant_name": "6-1/2\" · 3.0mm wear layer",
           "size": "1/2\" x 6-1/2\" (3.0mm wear layer)",
-          "cost": 1.5,
+          "cost": 1.99,
           "sqft_box": 25.58,
           "lbs_box": null,
           "box_per_pallet": null,
@@ -1905,6 +1905,39 @@
           "length": null,
           "lwt_mm": null,
           "status": "draft",
+          "closeout": false
+        }
+      ]
+    },
+    {
+      "collection": "Elegant Exotic",
+      "construction": "Solid",
+      "category": "solid-hardwood",
+      "name": "Santos Mahogany Natural (Solid)",
+      "species": "Santos Mahogany",
+      "color": "Natural",
+      "material": "Solid Hardwood",
+      "surface_texture": null,
+      "status": "active",
+      "closeout": false,
+      "discontinued": false,
+      "molding_set": "B",
+      "skus": [
+        {
+          "vendor_sku": "ARK-S12A01",
+          "internal_sku": "ARK-S12A01",
+          "variant_name": null,
+          "size": "3/4\" x 4-3/4\"",
+          "cost": 7.49,
+          "sqft_box": 22.77,
+          "lbs_box": 85,
+          "box_per_pallet": 48,
+          "thickness": "3/4\"",
+          "wear_layer": null,
+          "width": "4-3/4\"",
+          "length": "1'-6' RL Avg 2.3'",
+          "lwt_mm": "RL(2121)*123*18",
+          "status": "active",
           "closeout": false
         }
       ]

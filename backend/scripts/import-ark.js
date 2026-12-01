@@ -7,8 +7,9 @@
  * Q2-2026 Preferred + Close-Out price lists) and images.json (scraped from the
  * WooCommerce site, keyed by ARK item number).
  *
- * Pricing: Preferred sheet cost = Roma COST; retail = cost x1.6 nickel keystone
- * (store standard — see [[selling-conventions]], [[garrison-onboarding]]).
+ * Pricing: Preferred sheet cost = Roma COST; retail = max(charm9↓(cost×1.7),
+ * charm9↑(cost+$1.50)) (store standard — see [[selling-conventions]],
+ * [[minimum-margin-150]]).
  * Flooring is sold per sqft, by the box (sell_by 'box'; price_basis per_sqft).
  *
  * Products split by construction: Engineered → engineered-hardwood category,
@@ -41,7 +42,12 @@ try { images = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'images.json'), 'u
 catch { console.warn('! images.json not found — importing without photos'); }
 
 const RETAIL_MARKUP = 1.70;
-const keystone = (cost) => parseFloat((Math.round(cost * RETAIL_MARKUP / 0.05) * 0.05).toFixed(2));
+// House retail rule: max(charm9-down(cost x1.7), charm9-up(cost + $1.50 min margin))
+// — matches the platform-wide $1.50 covering-margin floor and 9-ending charm
+// pricing (same rule as base.js / apply-minmargin-150).
+const down9 = (v) => { let c = Math.round(v * 100); while (c % 10 !== 9) c--; return c / 100; };
+const up9 = (v) => { let c = Math.round(v * 100); while (c % 10 !== 9) c++; return c / 100; };
+const keystone = (cost) => Math.max(down9(cost * RETAIL_MARKUP), up9(cost + 1.50));
 const slugify = (s) => s.toLowerCase().replace(/\([^)]*\)/g, '').replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 const baseColorName = (name) => name.replace(/\s*\(Solid\)\s*$/, '').trim();
 
