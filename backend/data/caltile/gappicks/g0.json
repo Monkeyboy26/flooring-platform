@@ -1,0 +1,107 @@
+{
+ "results": [
+  {
+   "name": "Barcelona Porcelain Tile",
+   "colorSpecs": {
+    "Boreal Hidra Blanco": {
+     "mode": "full",
+     "index": 14
+    }
+   }
+  },
+  {
+   "name": "Bella Casa Porcelain Tile",
+   "colorSpecs": {}
+  },
+  {
+   "name": "Bibulca Mosaic",
+   "colorSpecs": {
+    "Black Mosaic": {
+     "mode": "crop",
+     "index": 9,
+     "box": [
+      0.09,
+      0.13,
+      0.38,
+      0.14
+     ]
+    },
+    "Grey Mosaic": {
+     "mode": "crop",
+     "index": 9,
+     "box": [
+      0.09,
+      0.38,
+      0.38,
+      0.14
+     ]
+    },
+    "Taupe Mosaica": {
+     "mode": "crop",
+     "index": 9,
+     "box": [
+      0.09,
+      0.62,
+      0.38,
+      0.14
+     ]
+    },
+    "White Mosaica": {
+     "mode": "crop",
+     "index": 9,
+     "box": [
+      0.09,
+      0.87,
+      0.38,
+      0.12
+     ]
+    }
+   }
+  },
+  {
+   "name": "Bibulca Porcelain Tile",
+   "colorSpecs": {
+    "Esagona Hex Black Decoro Frame": {
+     "mode": "crop",
+     "index": 10,
+     "box": [
+      0.5,
+      0.075,
+      0.085,
+      0.115
+     ]
+    },
+    "Esagona Hex Grey Decoro Latin": {
+     "mode": "crop",
+     "index": 10,
+     "box": [
+      0.355,
+      0.355,
+      0.075,
+      0.115
+     ]
+    },
+    "Esagona Hex Taupe Decoro Orient": {
+     "mode": "crop",
+     "index": 10,
+     "box": [
+      0.355,
+      0.615,
+      0.075,
+      0.115
+     ]
+    },
+    "Esagona Hex White Decoro Classic": {
+     "mode": "crop",
+     "index": 10,
+     "box": [
+      0.3,
+      0.88,
+      0.09,
+      0.12
+     ]
+    }
+   }
+  }
+ ]
+}

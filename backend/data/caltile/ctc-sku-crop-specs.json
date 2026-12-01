@@ -306,6 +306,10 @@
    "Arc": {
     "mode": "full",
     "index": 7
+   },
+   "Boreal Hidra Blanco": {
+    "mode": "full",
+    "index": 14
    }
   }
  },
@@ -342,7 +346,48 @@
  {
   "name": "Bibulca Mosaic",
   "collection": "Bibulca",
-  "colorSpecs": {}
+  "colorSpecs": {
+   "Black Mosaic": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.09,
+     0.13,
+     0.38,
+     0.14
+    ]
+   },
+   "Grey Mosaic": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.09,
+     0.38,
+     0.38,
+     0.14
+    ]
+   },
+   "Taupe Mosaica": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.09,
+     0.62,
+     0.38,
+     0.14
+    ]
+   },
+   "White Mosaica": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.09,
+     0.87,
+     0.38,
+     0.12
+    ]
+   }
+  }
  },
  {
   "name": "Bibulca Porcelain Tile",
@@ -467,6 +512,46 @@
      0.13,
      0.08
     ]
+   },
+   "Esagona Hex Black Decoro Frame": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.5,
+     0.075,
+     0.085,
+     0.115
+    ]
+   },
+   "Esagona Hex Grey Decoro Latin": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.355,
+     0.355,
+     0.075,
+     0.115
+    ]
+   },
+   "Esagona Hex Taupe Decoro Orient": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.355,
+     0.615,
+     0.075,
+     0.115
+    ]
+   },
+   "Esagona Hex White Decoro Classic": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.3,
+     0.88,
+     0.09,
+     0.12
+    ]
    }
   }
  },
@@ -535,13 +620,22 @@
    "White Glossy": {
     "mode": "full",
     "index": 6
+   },
+   "White Matte": {
+    "mode": "full",
+    "index": 6
    }
   }
  },
  {
   "name": "Cromie Porcelain Tile",
   "collection": "Cromie",
-  "colorSpecs": {}
+  "colorSpecs": {
+   "F03 - Crisp Toupe": {
+    "mode": "full",
+    "index": 12
+   }
+  }
  },
  {
   "name": "Fiber Ceramic Tile",
@@ -576,6 +670,10 @@
      0.3,
      0.12
     ]
+   },
+   "Spaccatella Raphia": {
+    "mode": "full",
+    "index": 14
    }
   }
  },
@@ -657,6 +755,16 @@
      0.62,
      0.3,
      0.35
+    ]
+   },
+   "Tropicana Geo Pattern 13": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.515,
+     0.055,
+     0.25,
+     0.24
     ]
    }
   }
@@ -1237,6 +1345,16 @@
      0.69,
      0.25,
      0.26
+    ]
+   },
+   "07 - Sterling Silver Piuma On Matt White": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.715,
+     0.665,
+     0.27,
+     0.295
     ]
    }
   }
