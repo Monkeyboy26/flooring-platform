@@ -1,7 +1,7 @@
 // Onboard The Flooring Family (TFF, Santa Fe Springs — dba "Woody & Lamy",
 // woodylamyfloor.com) from the 2026 price list (eff. 3/1/26, pdf in this dir).
-// Hidden/white-label vendor (BCS/MMT/CTC pattern — site shows $0.00 without a
-// dealer login, but the dealer sheet itself is unprotected).
+// Onboarded hidden/white-label, then UNHIDDEN per Kian 2026-11-30 — the
+// vendor name shows publicly (site shows $0.00 without a dealer login).
 //
 // Modeling mirrors AFD (same product family — SPC/laminate importer):
 //   - Each color = one product with a single field SKU (sell_by 'box',
@@ -224,7 +224,7 @@ async function main() {
   if (!vendorId) {
     const ins = await pool.query(
       `INSERT INTO vendors (name, code, website, phone, email, address, public_code, is_active, hide_public_name, notes)
-       VALUES ($1,$2,$3,$4,$5,$6,$7,true,true,$8) RETURNING id`,
+       VALUES ($1,$2,$3,$4,$5,$6,$7,true,false,$8) RETURNING id`,
       [VENDOR.name, VENDOR.code, VENDOR.website, VENDOR.phone, VENDOR.email, VENDOR.address, VENDOR.public_code, VENDOR.notes]);
     vendorId = ins.rows[0].id;
     console.log('\nCreated vendor TFF', vendorId);
