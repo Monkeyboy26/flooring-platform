@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- PM POSTCARD CONTACT LABEL — 62 x 29 mm, Brother QL-1110NWB (62mm roll,
+     black-on-white thermal). Sticks over the "Your Roma contact" write-in
+     block on postcard-back (bottom-right parchment panel). Reproduces the
+     block's own eyebrow so it reads native on the card. Pure black only —
+     thermal heads dither grays badly. Content kept inside ~2mm side margins
+     (QL printable width on 62mm tape is ~58.9mm). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  @page { size: 62mm 29mm; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 62mm; height: 29mm; }
+  body { font-family: 'Inter', system-ui, sans-serif; color: #000; background: #fff;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; overflow: hidden; }
+  .label { width: 62mm; height: 29mm; padding: 2.2mm 3mm 2mm; display: flex; flex-direction: column; }
+  .eyebrow { font: 600 5.6pt/1 ui-monospace, 'SF Mono', Menlo, monospace;
+             letter-spacing: 0.22em; text-transform: uppercase; }
+  .name { font: 600 14.5pt/1.05 'Cormorant Garamond', 'Times New Roman', serif;
+          letter-spacing: 0.01em; margin-top: 1.1mm; }
+  .row { display: flex; align-items: baseline; margin-top: 1mm; }
+  .row .k { font: 600 5.2pt/1 ui-monospace, 'SF Mono', Menlo, monospace;
+            letter-spacing: 0.18em; text-transform: uppercase; width: 11.5mm; flex-shrink: 0; }
+  .row .v { font: 500 10pt/1 'Inter', sans-serif; letter-spacing: 0.01em; }
+  .email { font: 500 8pt/1 'Inter', sans-serif; margin-top: 1.4mm; }
+</style>
+</head>
+<body>
+<div class="label">
+  <div class="eyebrow">Your Roma contact</div>
+  <div class="name">Kian Assarpour</div>
+  <div class="row"><span class="k">Direct</span><span class="v">(949) 614-6049</span></div>
+  <div class="row"><span class="k">Office</span><span class="v">(714) 999-0009</span></div>
+  <div class="email">kian@romaflooringdesigns.com</div>
+</div>
+</body>
+</html>
