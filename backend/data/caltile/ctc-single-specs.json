@@ -1,0 +1,222 @@
+[
+ {
+  "name": "Amazon Porcelain Tile",
+  "collection": "Amazon",
+  "colorSpecs": {
+   "Kamba": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Basaltina Negro Porcelain Slab",
+  "collection": "Basaltina Negro",
+  "colorSpecs": {
+   "Basaltina Negro": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Blue Roma Porcelain Slab",
+  "collection": "Blue Roma",
+  "colorSpecs": {
+   "Blue Roma": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Brickell Porcelain Tile",
+  "collection": "Brickell",
+  "colorSpecs": {
+   "3x12 Brickell Beige Glossy Porcelain": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Calacatta Porcelain Slab",
+  "collection": "Calacatta",
+  "colorSpecs": {
+   "Calacatta": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Calacatta Vaglie Porcelain Slab",
+  "collection": "Calacatta Vaglie",
+  "colorSpecs": {
+   "Calacatta Vaglie": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Camargue Limestone Blanco Porcelain Slab",
+  "collection": "Camargue Limestone Blanco",
+  "colorSpecs": {
+   "Camargue Limestone Blanco": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Cromie Mosaic",
+  "collection": "Cromie",
+  "colorSpecs": {
+   "F03 - Crisp Taupe": {
+    "mode": "full",
+    "index": 14
+   }
+  }
+ },
+ {
+  "name": "Cuarzo Reno Porcelain Slab",
+  "collection": "Cuarzo Reno",
+  "colorSpecs": {
+   "Cuarzo Reno": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Eclipse Porcelain Tile",
+  "collection": "Eclipse",
+  "colorSpecs": {
+   "Smoke": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Forge Porcelain Tile",
+  "collection": "Forge",
+  "colorSpecs": {
+   "Black": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Iceberg Porcelain Slab",
+  "collection": "Iceberg",
+  "colorSpecs": {
+   "Iceberg": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Kalkarea Mosaic",
+  "collection": "Kalkarea",
+  "colorSpecs": {
+   "White Mosaic": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Kezma Porcelain Tile",
+  "collection": "Kezma",
+  "colorSpecs": {
+   "Blanco Glossy Wall Subway Tile": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Limestone Porcelain Tile",
+  "collection": "Limestone",
+  "colorSpecs": {
+   "Stone Mix Limestone Brown": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Navona Porcelain Slab",
+  "collection": "Navona",
+  "colorSpecs": {
+   "Panel Niveo Panels 6 Mml 47\" X 106\" X 6 Mm": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Nero Ardi Porcelain Slab",
+  "collection": "Nero Ardi",
+  "colorSpecs": {
+   "Nero Ardi": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Persia Porcelain Slab",
+  "collection": "Persia",
+  "colorSpecs": {
+   "Panel Fern And White 46\" X 107\" X 6 Mm": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Persia Porcelain Tile",
+  "collection": "Persia",
+  "colorSpecs": {
+   "Fern And White": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Plant Porcelain Tile",
+  "collection": "Plant",
+  "colorSpecs": {
+   "Rope": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Stone Plan Porcelain Tile",
+  "collection": "Stone Plan",
+  "colorSpecs": {
+   "Luserna Tortora": {
+    "mode": "full",
+    "index": 7
+   }
+  }
+ },
+ {
+  "name": "Taj Mahal Porcelain Slab",
+  "collection": "Taj Mahal",
+  "colorSpecs": {
+   "Taj Mahal": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ }
+]

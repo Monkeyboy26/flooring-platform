@@ -37,28 +37,27 @@ function galleryFor(c) {
 }
 
 const { rows } = await pool.query(`
-  SELECT p.id pid, p.collection,
+  SELECT p.id pid, p.name, p.collection,
          s.id sku_id, COALESCE(sa.value,'(none)') color
   FROM products p JOIN vendors v ON v.id=p.vendor_id
   JOIN skus s ON s.product_id=p.id
   LEFT JOIN sku_attributes sa ON sa.sku_id=s.id AND sa.attribute_id=(SELECT id FROM attributes WHERE slug='color')
-  WHERE v.code='CTC' AND s.status='active'
+  WHERE v.code='CTC' AND s.status='active' AND COALESCE(s.variant_type,'')<>'accessory'
     AND EXISTS (SELECT 1 FROM media_assets m WHERE m.product_id=p.id AND m.source='caltilecenter.com')
   ORDER BY p.collection`);
 
 const byPid = new Map();
 for (const r of rows) {
-  if (!byPid.has(r.pid)) byPid.set(r.pid, { pid: r.pid, collection: r.collection, colors: {} });
-  const p = byPid.get(r.pid);
-  (p.colors[r.color] ||= []).push(r.sku_id);
+  if (!byPid.has(r.pid)) byPid.set(r.pid, { pid: r.pid, name: r.name, collection: r.collection, colors: {} });
+  (byPid.get(r.pid).colors[r.color] ||= []).push(r.sku_id);
 }
+// ALL imaged products (incl. single-color — the user wants per-sku throughout)
 const tasks = [];
 for (const p of byPid.values()) {
-  const ncolor = Object.keys(p.colors).filter(c => c !== '(none)').length;
-  if (ncolor < 2) continue;                 // single-color -> product-level already serves
   const gallery = galleryFor(p.collection);
   if (!gallery) continue;
-  tasks.push({ ...p, slug: slugify(p.collection), gallery });
+  const ncolor = Object.keys(p.colors).filter(c => c !== '(none)').length;
+  tasks.push({ ...p, slug: slugify(p.collection), gallery, multicolor: ncolor >= 2 });
 }
 await pool.end();
 // --stdout: print JSON only (for envs whose container mount is read-only — pipe

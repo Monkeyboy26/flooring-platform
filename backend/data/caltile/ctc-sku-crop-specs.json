@@ -1,0 +1,1332 @@
+[
+ {
+  "name": "Amazon Porcelain Tile",
+  "collection": "Amazon",
+  "colorSpecs": {
+   "Kamba": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Basaltina Negro Porcelain Slab",
+  "collection": "Basaltina Negro",
+  "colorSpecs": {
+   "Basaltina Negro": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Blue Roma Porcelain Slab",
+  "collection": "Blue Roma",
+  "colorSpecs": {
+   "Blue Roma": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Brickell Porcelain Tile",
+  "collection": "Brickell",
+  "colorSpecs": {
+   "3x12 Brickell Beige Glossy Porcelain": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Calacatta Porcelain Slab",
+  "collection": "Calacatta",
+  "colorSpecs": {
+   "Calacatta": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Calacatta Vaglie Porcelain Slab",
+  "collection": "Calacatta Vaglie",
+  "colorSpecs": {
+   "Calacatta Vaglie": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Camargue Limestone Blanco Porcelain Slab",
+  "collection": "Camargue Limestone Blanco",
+  "colorSpecs": {
+   "Camargue Limestone Blanco": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Cromie Mosaic",
+  "collection": "Cromie",
+  "colorSpecs": {
+   "F03 - Crisp Taupe": {
+    "mode": "full",
+    "index": 14
+   }
+  }
+ },
+ {
+  "name": "Cuarzo Reno Porcelain Slab",
+  "collection": "Cuarzo Reno",
+  "colorSpecs": {
+   "Cuarzo Reno": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Eclipse Porcelain Tile",
+  "collection": "Eclipse",
+  "colorSpecs": {
+   "Smoke": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Forge Porcelain Tile",
+  "collection": "Forge",
+  "colorSpecs": {
+   "Black": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Iceberg Porcelain Slab",
+  "collection": "Iceberg",
+  "colorSpecs": {
+   "Iceberg": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Kalkarea Mosaic",
+  "collection": "Kalkarea",
+  "colorSpecs": {
+   "White Mosaic": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Kezma Porcelain Tile",
+  "collection": "Kezma",
+  "colorSpecs": {
+   "Blanco Glossy Wall Subway Tile": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Limestone Porcelain Tile",
+  "collection": "Limestone",
+  "colorSpecs": {
+   "Stone Mix Limestone Brown": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Navona Porcelain Slab",
+  "collection": "Navona",
+  "colorSpecs": {
+   "Panel Niveo Panels 6 Mml 47\" X 106\" X 6 Mm": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Nero Ardi Porcelain Slab",
+  "collection": "Nero Ardi",
+  "colorSpecs": {
+   "Nero Ardi": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Persia Porcelain Slab",
+  "collection": "Persia",
+  "colorSpecs": {
+   "Panel Fern And White 46\" X 107\" X 6 Mm": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Persia Porcelain Tile",
+  "collection": "Persia",
+  "colorSpecs": {
+   "Fern And White": {
+    "mode": "full",
+    "index": 1
+   }
+  }
+ },
+ {
+  "name": "Plant Porcelain Tile",
+  "collection": "Plant",
+  "colorSpecs": {
+   "Rope": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Stone Plan Porcelain Tile",
+  "collection": "Stone Plan",
+  "colorSpecs": {
+   "Luserna Tortora": {
+    "mode": "full",
+    "index": 7
+   }
+  }
+ },
+ {
+  "name": "Taj Mahal Porcelain Slab",
+  "collection": "Taj Mahal",
+  "colorSpecs": {
+   "Taj Mahal": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Abadia Porcelain Tile",
+  "collection": "Abadia",
+  "colorSpecs": {
+   "Fuego": {
+    "mode": "full",
+    "index": 4
+   },
+   "Rojo": {
+    "mode": "full",
+    "index": 3
+   }
+  }
+ },
+ {
+  "name": "Acquarella Porcelain Tile",
+  "collection": "Acquarella",
+  "colorSpecs": {
+   "Light Green": {
+    "mode": "full",
+    "index": 8
+   },
+   "White": {
+    "mode": "full",
+    "index": 6
+   },
+   "Grey": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Alchimia Ceramic Tile",
+  "collection": "Alchimia",
+  "colorSpecs": {
+   "White": {
+    "mode": "full",
+    "index": 1
+   },
+   "Blue": {
+    "mode": "full",
+    "index": 3
+   },
+   "White D\u00e9cor": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Altea Ceramic Tile",
+  "collection": "Altea",
+  "colorSpecs": {
+   "Sky (BLUE": {
+    "mode": "full",
+    "index": 3
+   },
+   "Sky Edgestick (JOLLY)": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Barcelona Porcelain Tile",
+  "collection": "Barcelona",
+  "colorSpecs": {
+   "Triumph": {
+    "mode": "full",
+    "index": 10
+   },
+   "Classic": {
+    "mode": "full",
+    "index": 9
+   },
+   "Greco": {
+    "mode": "full",
+    "index": 12
+   },
+   "Star": {
+    "mode": "full",
+    "index": 8
+   },
+   "Arc": {
+    "mode": "full",
+    "index": 7
+   }
+  }
+ },
+ {
+  "name": "Bella Casa Porcelain Tile",
+  "collection": "Bella Casa",
+  "colorSpecs": {
+   "Blanco": {
+    "mode": "full",
+    "index": 6
+   },
+   "Circle Acero Wall": {
+    "mode": "full",
+    "index": 10
+   },
+   "Hexagon Blanco": {
+    "mode": "full",
+    "index": 7
+   },
+   "Dice Blanco": {
+    "mode": "full",
+    "index": 5
+   },
+   "Circle Bronze Wall": {
+    "mode": "full",
+    "index": 9
+   },
+   "Hexagon Tinta": {
+    "mode": "full",
+    "index": 8
+   }
+  }
+ },
+ {
+  "name": "Bibulca Mosaic",
+  "collection": "Bibulca",
+  "colorSpecs": {}
+ },
+ {
+  "name": "Bibulca Porcelain Tile",
+  "collection": "Bibulca",
+  "colorSpecs": {
+   "Black Interior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.11,
+     0.145,
+     0.33,
+     0.12
+    ]
+   },
+   "Black Exterior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.54,
+     0.145,
+     0.33,
+     0.12
+    ]
+   },
+   "Gray Interior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.11,
+     0.395,
+     0.33,
+     0.11
+    ]
+   },
+   "Gray Exterior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.54,
+     0.395,
+     0.33,
+     0.11
+    ]
+   },
+   "Taupe Interior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.11,
+     0.64,
+     0.33,
+     0.11
+    ]
+   },
+   "Taupe Exterior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.54,
+     0.64,
+     0.33,
+     0.11
+    ]
+   },
+   "White Interior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.11,
+     0.88,
+     0.33,
+     0.1
+    ]
+   },
+   "White Exterior": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.54,
+     0.88,
+     0.33,
+     0.1
+    ]
+   },
+   "Esagona Hex Black": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.115,
+     0.1,
+     0.11,
+     0.08
+    ]
+   },
+   "Esagona Hex Grey": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.1,
+     0.37,
+     0.13,
+     0.1
+    ]
+   },
+   "Esagona Hex Taupe": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.1,
+     0.64,
+     0.13,
+     0.1
+    ]
+   },
+   "Esagona Hex White": {
+    "mode": "crop",
+    "index": 10,
+    "box": [
+     0.1,
+     0.9,
+     0.13,
+     0.08
+    ]
+   }
+  }
+ },
+ {
+  "name": "Bricola Chevron Porcelain Tile",
+  "collection": "Bricola Chevron",
+  "colorSpecs": {
+   "Spina Miele J86139": {
+    "mode": "full",
+    "index": 5
+   },
+   "Chevrom Spina Ebano": {
+    "mode": "full",
+    "index": 7
+   },
+   "Spina Bianco J86142": {
+    "mode": "full",
+    "index": 6
+   },
+   "Spina Fumo J86141": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Cotton Ceramic Tile",
+  "collection": "Cotton",
+  "colorSpecs": {
+   "Perla Waved Glossy": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.575,
+     0.135,
+     0.35,
+     0.13
+    ]
+   },
+   "Tortora Waved Glossy": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.575,
+     0.46,
+     0.35,
+     0.15
+    ]
+   },
+   "Antracite Waved Glossy": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.03,
+     0.135,
+     0.36,
+     0.13
+    ]
+   }
+  }
+ },
+ {
+  "name": "Country Home Porcelain Tile",
+  "collection": "Country Home",
+  "colorSpecs": {
+   "White Glossy": {
+    "mode": "full",
+    "index": 6
+   }
+  }
+ },
+ {
+  "name": "Cromie Porcelain Tile",
+  "collection": "Cromie",
+  "colorSpecs": {}
+ },
+ {
+  "name": "Fiber Ceramic Tile",
+  "collection": "Fiber",
+  "colorSpecs": {
+   "Yute 3D": {
+    "mode": "crop",
+    "index": 6,
+    "box": [
+     0.16,
+     0.505,
+     0.3,
+     0.115
+    ]
+   },
+   "Spaccatella Yute": {
+    "mode": "crop",
+    "index": 6,
+    "box": [
+     0.518,
+     0.505,
+     0.3,
+     0.11
+    ]
+   },
+   "Spaccatella Yucca": {
+    "mode": "crop",
+    "index": 6,
+    "box": [
+     0.518,
+     0.045,
+     0.3,
+     0.12
+    ]
+   }
+  }
+ },
+ {
+  "name": "Fusion Porcelain Tile",
+  "collection": "Fusion",
+  "colorSpecs": {
+   "Platinum Smooth": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.272,
+     0.718,
+     0.195,
+     0.22
+    ]
+   },
+   "Iridium Structured": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.512,
+     0.275,
+     0.195,
+     0.23
+    ]
+   },
+   "Iridium Smooth": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.772,
+     0.275,
+     0.19,
+     0.23
+    ]
+   }
+  }
+ },
+ {
+  "name": "Hydraulic Art Porcelain Tile",
+  "collection": "Hydraulic Art",
+  "colorSpecs": {
+   "Articsun Flo Pattern 09": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.005,
+     0.15,
+     0.3,
+     0.35
+    ]
+   },
+   "B&W Flo Pattern 12": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.51,
+     0.15,
+     0.3,
+     0.35
+    ]
+   },
+   "B&W Geo Pattern 13": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.03,
+     0.4,
+     0.31,
+     0.275
+    ]
+   },
+   "Articsun Flo Pattern 12": {
+    "mode": "crop",
+    "index": 5,
+    "box": [
+     0.51,
+     0.62,
+     0.3,
+     0.35
+    ]
+   }
+  }
+ },
+ {
+  "name": "Kalkarea Porcelain Tile",
+  "collection": "Kalkarea",
+  "colorSpecs": {
+   "White": {
+    "mode": "full",
+    "index": 5
+   },
+   "Sand": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Kauri Porcelain Tile",
+  "collection": "Kauri",
+  "colorSpecs": {
+   "Victoria Polished": {
+    "mode": "full",
+    "index": 7
+   },
+   "Tasman Polished": {
+    "mode": "full",
+    "index": 8
+   }
+  }
+ },
+ {
+  "name": "Le Crete Porcelain Tile",
+  "collection": "Le Crete",
+  "colorSpecs": {
+   "Le Crete Hexagon Terra Nera": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.7,
+     0.455,
+     0.21,
+     0.185
+    ]
+   },
+   "Le Crete Hexagon Terra Grigio": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.4,
+     0.455,
+     0.21,
+     0.185
+    ]
+   },
+   "Terra Bianca Glossy Hexagon": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.06,
+     0.14,
+     0.22,
+     0.19
+    ]
+   },
+   "Terra Indaco Glossy Hexagon": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.37,
+     0.14,
+     0.22,
+     0.19
+    ]
+   },
+   "Higashi Terra Bianco Hexagon": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.1,
+     0.775,
+     0.21,
+     0.185
+    ]
+   },
+   "Higashi Terra Nera Hexagon": {
+    "mode": "crop",
+    "index": 9,
+    "box": [
+     0.4,
+     0.775,
+     0.21,
+     0.185
+    ]
+   }
+  }
+ },
+ {
+  "name": "Lienzo Porcelain Tile",
+  "collection": "Lienzo",
+  "colorSpecs": {
+   "Grey Lappato Rectified": {
+    "mode": "full",
+    "index": 3
+   },
+   "White Lappato Rectified": {
+    "mode": "full",
+    "index": 4
+   },
+   "Black Lappato Rectified": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Lithos Ceramic Tile",
+  "collection": "Lithos",
+  "colorSpecs": {
+   "Muretto Trani 3D": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.02,
+     0.78,
+     0.38,
+     0.18
+    ]
+   },
+   "Rub Latemar (Scored)": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.58,
+     0.47,
+     0.37,
+     0.18
+    ]
+   },
+   "Latemar": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.58,
+     0.16,
+     0.37,
+     0.19
+    ]
+   },
+   "Rub Trani (Scored)": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.02,
+     0.47,
+     0.38,
+     0.18
+    ]
+   },
+   "Trani": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.02,
+     0.16,
+     0.38,
+     0.19
+    ]
+   },
+   "Muretto Latemar 3D": {
+    "mode": "crop",
+    "index": 2,
+    "box": [
+     0.58,
+     0.78,
+     0.37,
+     0.18
+    ]
+   }
+  }
+ },
+ {
+  "name": "Living Porcelain Tile",
+  "collection": "Living",
+  "colorSpecs": {
+   "Noce": {
+    "mode": "full",
+    "index": 9
+   },
+   "Bianco": {
+    "mode": "full",
+    "index": 11
+   },
+   "Cenere": {
+    "mode": "full",
+    "index": 6
+   },
+   "Marrone": {
+    "mode": "full",
+    "index": 10
+   },
+   "Nero": {
+    "mode": "full",
+    "index": 7
+   },
+   "Tortora": {
+    "mode": "full",
+    "index": 8
+   }
+  }
+ },
+ {
+  "name": "Marbleous Porcelain Tile",
+  "collection": "Marbleous",
+  "colorSpecs": {
+   "Night Glossy": {
+    "mode": "full",
+    "index": 7
+   },
+   "Day Glossy": {
+    "mode": "full",
+    "index": 6
+   }
+  }
+ },
+ {
+  "name": "Materia Porcelain Tile",
+  "collection": "Materia",
+  "colorSpecs": {
+   "Grey Lappato Rectified": {
+    "mode": "full",
+    "index": 5
+   },
+   "Black Lappato Rectified": {
+    "mode": "full",
+    "index": 4
+   }
+  }
+ },
+ {
+  "name": "Minerali / Cementi Porcelain Tile",
+  "collection": "Minerali / Cementi",
+  "colorSpecs": {
+   "Artico": {
+    "mode": "full",
+    "index": 4
+   },
+   "Grigio": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Noble Stone Porcelain Tile",
+  "collection": "Noble Stone",
+  "colorSpecs": {
+   "Beige": {
+    "mode": "full",
+    "index": 4
+   },
+   "Beige 3D Stripes": {
+    "mode": "full",
+    "index": 5
+   }
+  }
+ },
+ {
+  "name": "Ostuni Porcelain Tile",
+  "collection": "Ostuni",
+  "colorSpecs": {
+   "Line Cream": {
+    "mode": "full",
+    "index": 11
+   },
+   "Line White": {
+    "mode": "full",
+    "index": 9
+   },
+   "Flores": {
+    "mode": "full",
+    "index": 12
+   },
+   "Floralia Light": {
+    "mode": "full",
+    "index": 8
+   },
+   "White Silk": {
+    "mode": "full",
+    "index": 10
+   },
+   "Cream Silk": {
+    "mode": "full",
+    "index": 13
+   }
+  }
+ },
+ {
+  "name": "Penny Round Mosaic",
+  "collection": "Penny Round",
+  "colorSpecs": {
+   "Black Glossy": {
+    "mode": "full",
+    "index": 10
+   },
+   "Gray Glossy": {
+    "mode": "full",
+    "index": 12
+   },
+   "Bianco Matte": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.18,
+     0.28,
+     0.62,
+     0.58
+    ]
+   },
+   "White Glossy": {
+    "mode": "full",
+    "index": 5
+   },
+   "Grigio Mix Glossy": {
+    "mode": "full",
+    "index": 9
+   },
+   "Nero Matte": {
+    "mode": "full",
+    "index": 7
+   }
+  }
+ },
+ {
+  "name": "Rovere Porcelain Tile",
+  "collection": "Rovere",
+  "colorSpecs": {
+   "Honey Chevron": {
+    "mode": "full",
+    "index": 10
+   },
+   "Desert Chevron": {
+    "mode": "full",
+    "index": 13
+   }
+  }
+ },
+ {
+  "name": "Swing Porcelain Tile",
+  "collection": "Swing",
+  "colorSpecs": {
+   "01 - Sterling Silver Labirinto On Matt White": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.03,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "03 - Brass Labirinto On Matt White": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.72,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "04 - Black Labirinto On Matt Black": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.03,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "02 - Brass Labirinto On Matt Black": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.38,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "17 - Sterling Silver Geometria On Matt Black": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.38,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "16 - Black Geometria On Matt Black": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.03,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "15 - Brass Geometria On Matt White": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.72,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "14 - Brass Geometria On Matt Black": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.38,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "13 - Sterling Silver Geometria On Matt White": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.03,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "12 - White Piuma On Matt White": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.72,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "11 - Sterling Silver Piuma On Matt Black": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.38,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "10 - Black Piuma On Matt Black": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.03,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "09 - Brass Piuma On Matt White": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.72,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "08 - Brass Piuma On Matt Black": {
+    "mode": "crop",
+    "index": 11,
+    "box": [
+     0.03,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "06 - White Labirinto On Matt White": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.72,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "05 - Sterling Silver Labirinto On Matt Black": {
+    "mode": "crop",
+    "index": 13,
+    "box": [
+     0.38,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "24 - White Pavone On Matt White": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.72,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "23 - Sterling Silver Pavone On Matt Black": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.38,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "22 - Black Pavone On Matt Black": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.03,
+     0.69,
+     0.25,
+     0.26
+    ]
+   },
+   "21 - Brass Pavone On Matt White": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.72,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "20 - Brass Pavone On Matt Black": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.38,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "19 - Sterling Silver Pavone On Matt White": {
+    "mode": "crop",
+    "index": 12,
+    "box": [
+     0.03,
+     0.21,
+     0.25,
+     0.27
+    ]
+   },
+   "18 - White Geometria On Matt White": {
+    "mode": "crop",
+    "index": 14,
+    "box": [
+     0.72,
+     0.69,
+     0.25,
+     0.26
+    ]
+   }
+  }
+ },
+ {
+  "name": "Taj Mahal Porcelain Tile",
+  "collection": "Taj Mahal",
+  "colorSpecs": {
+   "Sand Matte": {
+    "mode": "crop",
+    "index": 4,
+    "box": [
+     0.04,
+     0.16,
+     0.92,
+     0.54
+    ]
+   },
+   "Sand Polished": {
+    "mode": "crop",
+    "index": 3,
+    "box": [
+     0.03,
+     0.03,
+     0.4,
+     0.94
+    ]
+   }
+  }
+ },
+ {
+  "name": "Tempo Ceramic Tile",
+  "collection": "Tempo",
+  "colorSpecs": {
+   "Diamante Branco Ac -": {
+    "mode": "full",
+    "index": 9
+   },
+   "Cubic White": {
+    "mode": "full",
+    "index": 10
+   },
+   "Mar Branco": {
+    "mode": "full",
+    "index": 6
+   },
+   "Cristalo Branco": {
+    "mode": "full",
+    "index": 7
+   }
+  }
+ },
+ {
+  "name": "Tineo Porcelain Tile",
+  "collection": "Tineo",
+  "colorSpecs": {
+   "Fresno": {
+    "mode": "full",
+    "index": 1
+   },
+   "Roble": {
+    "mode": "full",
+    "index": 2
+   }
+  }
+ },
+ {
+  "name": "Tracks Porcelain Tile",
+  "collection": "Tracks",
+  "colorSpecs": {
+   "Grey / Taupe R11": {
+    "mode": "crop",
+    "index": 7,
+    "box": [
+     0.05,
+     0.6,
+     0.85,
+     0.38
+    ]
+   },
+   "Beige R11": {
+    "mode": "crop",
+    "index": 7,
+    "box": [
+     0.04,
+     0.02,
+     0.6,
+     0.24
+    ]
+   }
+  }
+ }
+]
