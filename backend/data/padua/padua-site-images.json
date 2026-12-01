@@ -1,0 +1,214 @@
+{
+ "ace": {
+  "swatches": [
+   "swatch-beige.jpg",
+   "swatch-charcoal.jpg",
+   "swatch-ivory.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "hero.jpg"
+  ]
+ },
+ "berna": {
+  "swatches": [
+   "swatch-camel.jpg",
+   "swatch-sand.jpg",
+   "swatch-umber.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "hero.jpg"
+  ]
+ },
+ "calacatta-borghini": {
+  "swatches": [
+   "swatch-calacatta.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg"
+  ]
+ },
+ "ceppo": {
+  "swatches": [
+   "swatch-dark.jpg",
+   "swatch-light.jpg",
+   "swatch-medium.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "gallery-5.jpg",
+   "hero.jpg"
+  ]
+ },
+ "coastline": {
+  "swatches": [
+   "swatch-malibu.jpg",
+   "swatch-pebble-beach.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "hero.jpg"
+  ]
+ },
+ "dreamy": {
+  "swatches": [
+   "swatch-cream.jpg",
+   "swatch-pearl.jpg",
+   "swatch-white.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "hero.jpg"
+  ]
+ },
+ "italian-marble": {
+  "swatches": [
+   "swatch-italian.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "hero.jpg"
+  ]
+ },
+ "limestone": {
+  "swatches": [
+   "swatch-chalk.jpg",
+   "swatch-coal.jpg",
+   "swatch-cream.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "hero.jpg"
+  ]
+ },
+ "loft": {
+  "swatches": [
+   "swatch-ice.jpg",
+   "swatch-perla.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "hero.jpg"
+  ]
+ },
+ "metal-max": {
+  "swatches": [
+   "swatch-dark-grey.jpg",
+   "swatch-light-grey.jpg",
+   "swatch-medium-grey.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "gallery-5.jpg",
+   "hero.jpg"
+  ]
+ },
+ "miura": {
+  "swatches": [
+   "swatch-beige.jpg",
+   "swatch-white.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "hero.jpg"
+  ]
+ },
+ "monza": {
+  "swatches": [
+   "swatch-coal.jpg",
+   "swatch-spring.jpg",
+   "swatch-storm.jpg",
+   "swatch-wind.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "hero.jpg"
+  ]
+ },
+ "motley": {
+  "swatches": [
+   "swatch-geo.jpg",
+   "swatch-leucos.jpg",
+   "swatch-litos.jpg",
+   "swatch-nero.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "gallery-5.jpg",
+   "gallery-6.jpg"
+  ]
+ },
+ "nova": {
+  "swatches": [
+   "swatch-beige.jpg",
+   "swatch-light.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg"
+  ]
+ },
+ "river-wood": {
+  "swatches": [
+   "swatch-eiger.jpg",
+   "swatch-limed.jpg",
+   "swatch-pure.jpg",
+   "swatch-vintage.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "gallery-4.jpg",
+   "gallery-5.jpg",
+   "hero.jpg"
+  ]
+ },
+ "stage-travertine": {
+  "swatches": [
+   "swatch-beige.jpg",
+   "swatch-white.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2-v2.jpg"
+  ]
+ },
+ "statuario-smart": {
+  "swatches": [
+   "swatch-statuario.jpg"
+  ],
+  "other": [
+   "gallery-1.jpg",
+   "gallery-2.jpg",
+   "gallery-3.jpg",
+   "hero.jpg"
+  ]
+ }
+}
