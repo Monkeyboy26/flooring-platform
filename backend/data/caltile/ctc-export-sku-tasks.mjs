@@ -60,8 +60,13 @@ for (const p of byPid.values()) {
   if (!gallery) continue;
   tasks.push({ ...p, slug: slugify(p.collection), gallery });
 }
-fs.writeFileSync(path.join(__dirname, 'ctc-sku-tasks.json'), JSON.stringify(tasks, null, 1));
-console.log(`exported ${tasks.length} multi-color products -> ctc-sku-tasks.json`);
-console.log('colors/gallery sample:');
-for (const t of tasks.slice(0, 8)) console.log(`  ${t.collection}: ${Object.keys(t.colors).length} colors, ${t.gallery.length} imgs`);
 await pool.end();
+// --stdout: print JSON only (for envs whose container mount is read-only — pipe
+// to the file on the host: `node ctc-export-sku-tasks.mjs --stdout > ctc-sku-tasks.json`)
+if (process.argv.includes('--stdout')) {
+  process.stdout.write(JSON.stringify(tasks, null, 1));
+} else {
+  fs.writeFileSync(path.join(__dirname, 'ctc-sku-tasks.json'), JSON.stringify(tasks, null, 1));
+  console.log(`exported ${tasks.length} multi-color products -> ctc-sku-tasks.json`);
+  for (const t of tasks.slice(0, 8)) console.log(`  ${t.collection}: ${Object.keys(t.colors).length} colors, ${t.gallery.length} imgs`);
+}
