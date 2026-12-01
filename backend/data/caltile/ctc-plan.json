@@ -1,0 +1,6848 @@
+[
+ {
+  "name": "Abadia Porcelain Tile",
+  "collection": "Abadia",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ABADIA-FUEGO-12X12",
+    "variant_name": "Fuego, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.85,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10,
+     "pieces_per_box": 10
+    },
+    "attrs": {
+     "color": "Fuego",
+     "material": "Porcelain",
+     "size": "12\" x 12\""
+    },
+    "page": 3
+   },
+   {
+    "vendor_sku": "ABADIA-ROJO-12X12",
+    "variant_name": "Rojo, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.85,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10,
+     "pieces_per_box": 10
+    },
+    "attrs": {
+     "color": "Rojo",
+     "material": "Porcelain",
+     "size": "12\" x 12\""
+    },
+    "page": 3
+   }
+  ]
+ },
+ {
+  "name": "Acquarella Porcelain Tile",
+  "collection": "Acquarella",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ACQUARELLA-WHITE-3X12",
+    "variant_name": "White, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.19,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 43
+    },
+    "attrs": {
+     "color": "White",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 3
+   },
+   {
+    "vendor_sku": "ACQUARELLA-LIGHT-GREEN-3X12",
+    "variant_name": "Light Green, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.19,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 43
+    },
+    "attrs": {
+     "color": "Light Green",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 3
+   },
+   {
+    "vendor_sku": "ACQUARELLA-GREY-3X12",
+    "variant_name": "Grey, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.19,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 43
+    },
+    "attrs": {
+     "color": "Grey",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 3
+   }
+  ]
+ },
+ {
+  "name": "Alchimia Ceramic Tile",
+  "collection": "Alchimia",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "ALCHIMIA-WHITE-3X12",
+    "variant_name": "White, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 22
+    },
+    "attrs": {
+     "color": "White",
+     "material": "Ceramic",
+     "size": "3\" x 12\""
+    },
+    "page": 4
+   },
+   {
+    "vendor_sku": "ALCHIMIA-BLUE-3X12",
+    "variant_name": "Blue, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 22
+    },
+    "attrs": {
+     "color": "Blue",
+     "material": "Ceramic",
+     "size": "3\" x 12\""
+    },
+    "page": 4
+   },
+   {
+    "vendor_sku": "ALCHIMIA-WHITE-D-COR-3X12",
+    "variant_name": "White Décor, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 22
+    },
+    "attrs": {
+     "color": "White Décor",
+     "material": "Ceramic",
+     "size": "3\" x 12\""
+    },
+    "page": 4
+   }
+  ]
+ },
+ {
+  "name": "Alchimia Trim",
+  "collection": "Alchimia",
+  "category": "trim-accessories",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "ALCHIMIA-QUARTER-ROUND-WHITE-JOLLY-X12",
+    "variant_name": "Quarter Round White (JOLLY), 1/2\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.89,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Quarter Round White (JOLLY)",
+     "material": "Ceramic",
+     "size": "1/2\" x 12\""
+    },
+    "page": 4
+   },
+   {
+    "vendor_sku": "ALCHIMIA-QUARTER-ROUND-BLUE-JOLLY-X12",
+    "variant_name": "Quarter Round Blue (JOLLY), 1/2\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.89,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Quarter Round Blue (JOLLY)",
+     "material": "Ceramic",
+     "size": "1/2\" x 12\""
+    },
+    "page": 4
+   }
+  ]
+ },
+ {
+  "name": "Altea Ceramic Tile",
+  "collection": "Altea",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "ALTEA-SKY-BLUE-3X12",
+    "variant_name": "Sky (BLUE, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 22
+    },
+    "attrs": {
+     "color": "Sky (BLUE",
+     "material": "Ceramic",
+     "size": "3\" x 12\""
+    },
+    "page": 4
+   },
+   {
+    "vendor_sku": "ALTEA-SKY-EDGESTICK-JOLLY-X12",
+    "variant_name": "Sky Edgestick (JOLLY), 1/2\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 129
+    },
+    "attrs": {
+     "color": "Sky Edgestick (JOLLY)",
+     "material": "Ceramic",
+     "size": "1/2\" x 12\""
+    },
+    "page": 4
+   }
+  ]
+ },
+ {
+  "name": "Amazon Porcelain Tile",
+  "collection": "Amazon",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "AMAZON-KAMBA-8X48",
+    "variant_name": "Kamba, 8\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 12.92,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Kamba",
+     "material": "Porcelain",
+     "size": "8\" x 48\""
+    },
+    "page": 5
+   }
+  ]
+ },
+ {
+  "name": "Amira Ceramic Tile",
+  "collection": "Amira",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "AMIRA-BEIGE-12X36",
+    "variant_name": "Beige, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14.53,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Beige",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 5
+   },
+   {
+    "vendor_sku": "AMIRA-FOREST-BEIGE-12X36",
+    "variant_name": "Forest Beige, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14.53,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Forest Beige",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 5
+   }
+  ]
+ },
+ {
+  "name": "Andrea Porcelain Tile",
+  "collection": "Andrea",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ANDREA-WALL-16X48",
+    "variant_name": "Wall, 16\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Wall",
+     "material": "Porcelain",
+     "size": "16\" x 48\""
+    },
+    "page": 6
+   },
+   {
+    "vendor_sku": "ANDREA-LINES-WALL-16X48",
+    "variant_name": "Lines Wall, 16\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Lines Wall",
+     "material": "Porcelain",
+     "size": "16\" x 48\""
+    },
+    "page": 6
+   },
+   {
+    "vendor_sku": "ANDREA-DECO-WALL-16X48",
+    "variant_name": "Deco Wall, 16\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Deco Wall",
+     "material": "Porcelain",
+     "size": "16\" x 48\""
+    },
+    "page": 6
+   },
+   {
+    "vendor_sku": "ANDREA-PORCELAIN-FLOOR-24X48",
+    "variant_name": "Porcelain Floor, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14.96,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Porcelain Floor",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 6
+   }
+  ]
+ },
+ {
+  "name": "Arenite Porcelain Tile",
+  "collection": "Arenite",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ARENITE-MULTI-GRIP-12X24",
+    "variant_name": "Multi Grip, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.49,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Multi Grip",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 6
+   }
+  ]
+ },
+ {
+  "name": "Art-Deco Porcelain Tile",
+  "collection": "Art-Deco",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ART-DECO-WHITE-DAIQUIRI-NATURAL-12X12",
+    "variant_name": "White Daiquiri Natural, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.79,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13,
+     "pieces_per_box": 13
+    },
+    "attrs": {
+     "color": "White Daiquiri Natural",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Natural"
+    },
+    "page": 7
+   },
+   {
+    "vendor_sku": "ART-DECO-WHITE-MANHATTAN-NATURAL-12X12",
+    "variant_name": "White Manhattan Natural, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.79,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13,
+     "pieces_per_box": 13
+    },
+    "attrs": {
+     "color": "White Manhattan Natural",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Natural"
+    },
+    "page": 7
+   },
+   {
+    "vendor_sku": "ART-DECO-WHITE-SPRITZ-NATURAL-12X12",
+    "variant_name": "White Spritz Natural, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.79,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13,
+     "pieces_per_box": 13
+    },
+    "attrs": {
+     "color": "White Spritz Natural",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Natural"
+    },
+    "page": 7
+   },
+   {
+    "vendor_sku": "ART-DECO-BLACK-MANHATTAN-NATURAL-12X12",
+    "variant_name": "Black Manhattan Natural, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.79,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13,
+     "pieces_per_box": 13
+    },
+    "attrs": {
+     "color": "Black Manhattan Natural",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Natural"
+    },
+    "page": 7
+   }
+  ]
+ },
+ {
+  "name": "Barcelona Porcelain Tile",
+  "collection": "Barcelona",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BARCELONA-ARC-10X10",
+    "variant_name": "Arc, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Arc",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-CLASSIC-10X10",
+    "variant_name": "Classic, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Classic",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-GRECO-10X10",
+    "variant_name": "Greco, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Greco",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-STAR-10X10",
+    "variant_name": "Star, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Star",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-TRIUMPH-10X10",
+    "variant_name": "Triumph, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Triumph",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-MALLORCA-PORTALS-10X10",
+    "variant_name": "Mallorca Portals, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Mallorca Portals",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-PARIS-RIVOLI-10X10",
+    "variant_name": "Paris Rivoli, 10\" x 10\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Paris Rivoli",
+     "material": "Porcelain",
+     "size": "10\" x 10\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BARCELONA-BOREAL-HIDRA-BLANCO-9X-11",
+    "variant_name": "Boreal Hidra Blanco, 9\" x 11\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.1,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Boreal Hidra Blanco",
+     "material": "Porcelain",
+     "size": "9\" x 11\""
+    },
+    "page": 8
+   }
+  ]
+ },
+ {
+  "name": "Bella Casa Porcelain Tile",
+  "collection": "Bella Casa",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BELLA-CASA-BLANCO-12-6X40",
+    "variant_name": "Blanco, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.6,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Blanco",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-DICE-BLANCO-12-6X40",
+    "variant_name": "Dice Blanco, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.33,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Dice Blanco",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-HEXAGON-BLANCO-12-6X40",
+    "variant_name": "Hexagon Blanco, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.33,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Hexagon Blanco",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-HEXAGON-TINTA-12-6X40",
+    "variant_name": "Hexagon Tinta, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.33,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Hexagon Tinta",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-CIRCLE-BRONZE-WALL-12-6X40",
+    "variant_name": "Circle Bronze Wall, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Circle Bronze Wall",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-CIRCLE-WHITE-WALL-12-6X40",
+    "variant_name": "Circle White Wall, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Circle White Wall",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   },
+   {
+    "vendor_sku": "BELLA-CASA-CIRCLE-ACERO-WALL-12-6X40",
+    "variant_name": "Circle Acero Wall, 12.6\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Circle Acero Wall",
+     "material": "Porcelain",
+     "size": "12.6\" x 40\""
+    },
+    "page": 8
+   }
+  ]
+ },
+ {
+  "name": "Bibulca Porcelain Tile",
+  "collection": "Bibulca",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BIBULCA-BLACK-INTERIOR-12X24",
+    "variant_name": "Black Interior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Black Interior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-BLACK-EXTERIOR-12X24",
+    "variant_name": "Black Exterior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Black Exterior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GRAY-INTERIOR-12X24",
+    "variant_name": "Gray Interior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Gray Interior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GRAY-EXTERIOR-12X24",
+    "variant_name": "Gray Exterior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Gray Exterior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-INTERIOR-12X24",
+    "variant_name": "Taupe Interior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Taupe Interior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-EXTERIOR-12X24",
+    "variant_name": "Taupe Exterior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Taupe Exterior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-INTERIOR-12X24",
+    "variant_name": "White Interior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "White Interior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-EXTERIOR-12X24",
+    "variant_name": "White Exterior, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "White Exterior",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GRAY-INTERIOR-24X24",
+    "variant_name": "Gray Interior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Gray Interior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GRAY-EXTERIOR-24X24",
+    "variant_name": "Gray Exterior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Gray Exterior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-INTERIOR-24X24",
+    "variant_name": "Taupe Interior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Taupe Interior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-EXTERIOR-24X24",
+    "variant_name": "Taupe Exterior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Taupe Exterior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-INTERIOR-24X24",
+    "variant_name": "White Interior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "White Interior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-EXTERIOR-24X24",
+    "variant_name": "White Exterior, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "White Exterior",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GRAY-INTERIOR-4X12",
+    "variant_name": "Gray Interior, 4\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.7,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10,
+     "pieces_per_box": 20
+    },
+    "attrs": {
+     "color": "Gray Interior",
+     "material": "Porcelain",
+     "size": "4\" x 12\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-INTERIOR-4X12",
+    "variant_name": "Taupe Interior, 4\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10,
+     "pieces_per_box": 20
+    },
+    "attrs": {
+     "color": "Taupe Interior",
+     "material": "Porcelain",
+     "size": "4\" x 12\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-INTERIOR-4X12",
+    "variant_name": "White Interior, 4\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.7,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10,
+     "pieces_per_box": 20
+    },
+    "attrs": {
+     "color": "White Interior",
+     "material": "Porcelain",
+     "size": "4\" x 12\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-BLACK-7X8",
+    "variant_name": "Esagona Hex Black, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.05,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Black",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-GREY-7X8",
+    "variant_name": "Esagona Hex Grey, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.05,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Grey",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-TAUPE-7X8",
+    "variant_name": "Esagona Hex Taupe, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.05,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Taupe",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-WHITE-7X8",
+    "variant_name": "Esagona Hex White, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.05,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex White",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-BLACK-DECORO-FRAME-7X8",
+    "variant_name": "Esagona Hex Black Decoro Frame, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Black Decoro Frame",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-GREY-DECORO-LATIN-7X8",
+    "variant_name": "Esagona Hex Grey Decoro Latin, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Grey Decoro Latin",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-TAUPE-DECORO-ORIENT-7X8",
+    "variant_name": "Esagona Hex Taupe Decoro Orient, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex Taupe Decoro Orient",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-ESAGONA-HEX-WHITE-DECORO-CLASSIC-7X8",
+    "variant_name": "Esagona Hex White Decoro Classic, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.11,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 4.94,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Esagona Hex White Decoro Classic",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 9
+   }
+  ]
+ },
+ {
+  "name": "Bibulca Mosaic",
+  "collection": "Bibulca",
+  "category": "mosaic-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BIBULCA-BLACK-MOSAIC-2X2",
+    "variant_name": "Black Mosaic, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.75,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Black Mosaic",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-GREY-MOSAIC-2X2",
+    "variant_name": "Grey Mosaic, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.75,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Grey Mosaic",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-TAUPE-MOSAICA-2X2",
+    "variant_name": "Taupe Mosaica, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.75,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Taupe Mosaica",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 9
+   },
+   {
+    "vendor_sku": "BIBULCA-WHITE-MOSAICA-2X2",
+    "variant_name": "White Mosaica, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.75,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "White Mosaica",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 9
+   }
+  ]
+ },
+ {
+  "name": "Brickell Porcelain Tile",
+  "collection": "Brickell",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BRICKELL-3X12-BRICKELL-BEIGE-GLOSSY-PORCELAIN-3X",
+    "variant_name": "3x12 Brickell Beige Glossy Porcelain, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.16,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 12,
+     "pieces_per_box": 48
+    },
+    "attrs": {
+     "color": "3x12 Brickell Beige Glossy Porcelain",
+     "material": "Porcelain",
+     "size": "3\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 11
+   }
+  ]
+ },
+ {
+  "name": "Bricola Chevron Porcelain Tile",
+  "collection": "Bricola Chevron",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "BRICOLA-CHEVRON-SPINA-BIANCO-J86142-20-W-X-12-H",
+    "variant_name": "Spina Bianco J86142, 20\"w x 12\"h",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 13.98,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 3.33,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Spina Bianco J86142",
+     "material": "Porcelain",
+     "size": "20\"w x 12\"h"
+    },
+    "page": 11
+   },
+   {
+    "vendor_sku": "BRICOLA-CHEVRON-SPINA-FUMO-J86141-20-W-X-12-H",
+    "variant_name": "Spina Fumo J86141, 20\"w x 12\"h",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 13.98,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 3.33,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Spina Fumo J86141",
+     "material": "Porcelain",
+     "size": "20\"w x 12\"h"
+    },
+    "page": 11
+   },
+   {
+    "vendor_sku": "BRICOLA-CHEVRON-SPINA-MIELE-J86139-20-W-X-12-H",
+    "variant_name": "Spina Miele J86139, 20\"w x 12\"h",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 13.98,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 3.33,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Spina Miele J86139",
+     "material": "Porcelain",
+     "size": "20\"w x 12\"h"
+    },
+    "page": 11
+   },
+   {
+    "vendor_sku": "BRICOLA-CHEVRON-CHEVROM-SPINA-EBANO-20-W-X-12-H",
+    "variant_name": "Chevrom Spina Ebano, 20\"w x 12\"h",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 13.98,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 3.33,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Chevrom Spina Ebano",
+     "material": "Porcelain",
+     "size": "20\"w x 12\"h"
+    },
+    "page": 11
+   }
+  ]
+ },
+ {
+  "name": "Coral Stone Porcelain Tile",
+  "collection": "Coral Stone",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "CORAL-STONE-BLANCO-12X24",
+    "variant_name": "Blanco, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Blanco",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 12
+   },
+   {
+    "vendor_sku": "CORAL-STONE-BLANCO-STICK-12X24",
+    "variant_name": "Blanco Stick, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Blanco Stick",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 12
+   }
+  ]
+ },
+ {
+  "name": "Country Home Porcelain Tile",
+  "collection": "Country Home",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "COUNTRY-HOME-WHITE-MATTE-2-5-X-8",
+    "variant_name": "White Matte, 2.5\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.45,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 40
+    },
+    "attrs": {
+     "color": "White Matte",
+     "material": "Porcelain",
+     "size": "2.5\" x 8\"",
+     "finish": "Matte"
+    },
+    "page": 12
+   },
+   {
+    "vendor_sku": "COUNTRY-HOME-WHITE-GLOSSY-2-5-X-16",
+    "variant_name": "White Glossy, 2.5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.45,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 20
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "2.5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 12
+   },
+   {
+    "vendor_sku": "COUNTRY-HOME-WHITE-MATTE-5-X-16",
+    "variant_name": "White Matte, 5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 10
+    },
+    "attrs": {
+     "color": "White Matte",
+     "material": "Porcelain",
+     "size": "5\" x 16\"",
+     "finish": "Matte"
+    },
+    "page": 12
+   },
+   {
+    "vendor_sku": "COUNTRY-HOME-WHITE-GLOSSY-5-X-16",
+    "variant_name": "White Glossy, 5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 10
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 12
+   }
+  ]
+ },
+ {
+  "name": "Country Home Trim",
+  "collection": "Country Home",
+  "category": "trim-accessories",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "COUNTRY-HOME-JOLLY-MATTE-AND-GLOSSY-X-8",
+    "variant_name": "Jolly Matte And Glossy, 1/2\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.75,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Jolly Matte And Glossy",
+     "material": "Porcelain",
+     "size": "1/2\" x 8\"",
+     "finish": "Matte"
+    },
+    "page": 12
+   }
+  ]
+ },
+ {
+  "name": "Cromie Porcelain Tile",
+  "collection": "Cromie",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "CROMIE-F02-GARDEN-SAGE-12X24",
+    "variant_name": "F02 - Garden Sage, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "F02 - Garden Sage",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 13
+   },
+   {
+    "vendor_sku": "CROMIE-F03-CRISP-TOUPE-12X24",
+    "variant_name": "F03 - Crisp Toupe, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "F03 - Crisp Toupe",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 13
+   }
+  ]
+ },
+ {
+  "name": "Cromie Mosaic",
+  "collection": "Cromie",
+  "category": "mosaic-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "CROMIE-F03-CRISP-TAUPE-2X2",
+    "variant_name": "F03 - Crisp Taupe, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 10,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "F03 - Crisp Taupe",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 13
+   }
+  ]
+ },
+ {
+  "name": "Dakaris Porcelain Tile",
+  "collection": "Dakaris",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "DAKARIS-GOLDEN-SLAT-24X48",
+    "variant_name": "Golden Slat, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Golden Slat",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 13
+   },
+   {
+    "vendor_sku": "DAKARIS-HAYA-SLAT-24X48",
+    "variant_name": "Haya Slat, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Haya Slat",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 13
+   }
+  ]
+ },
+ {
+  "name": "Decorative Porcelain Tile",
+  "collection": "Decorative",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "DECORATIVE-ALQUERIA-8X8",
+    "variant_name": "Alqueria, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.07,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Alqueria",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 14
+   },
+   {
+    "vendor_sku": "DECORATIVE-MASIA-8X8",
+    "variant_name": "Masia, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.07,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Masia",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 14
+   },
+   {
+    "vendor_sku": "DECORATIVE-POBLET-8X8",
+    "variant_name": "Poblet, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.07,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Poblet",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 14
+   },
+   {
+    "vendor_sku": "DECORATIVE-LOZA-3X12",
+    "variant_name": "Loza, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.07,
+     "pieces_per_box": 55
+    },
+    "attrs": {
+     "color": "Loza",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 14
+   }
+  ]
+ },
+ {
+  "name": "Eclipse Porcelain Tile",
+  "collection": "Eclipse",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ECLIPSE-SMOKE-12X24",
+    "variant_name": "Smoke, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.19,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 12,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Smoke",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 15
+   },
+   {
+    "vendor_sku": "ECLIPSE-SMOKE-3X12",
+    "variant_name": "Smoke, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.19,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.84,
+     "pieces_per_box": 46
+    },
+    "attrs": {
+     "color": "Smoke",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 15
+   }
+  ]
+ },
+ {
+  "name": "Fiber Ceramic Tile",
+  "collection": "Fiber",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "FIBER-YUTE-3D-10X24",
+    "variant_name": "Yute 3D, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Yute 3D",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   },
+   {
+    "vendor_sku": "FIBER-SPACCATELLA-YUCCA-10X24",
+    "variant_name": "Spaccatella Yucca, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Spaccatella Yucca",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   },
+   {
+    "vendor_sku": "FIBER-SPACCATELLA-YUTE-10X24",
+    "variant_name": "Spaccatella Yute, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Spaccatella Yute",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   },
+   {
+    "vendor_sku": "FIBER-SPACCATELLA-RAPHIA-10X24",
+    "variant_name": "Spaccatella Raphia, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Spaccatella Raphia",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   }
+  ]
+ },
+ {
+  "name": "Fiber Trim",
+  "collection": "Fiber",
+  "category": "trim-accessories",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "FIBER-RAPHIA-10X24",
+    "variant_name": "Raphia, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 27.78,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Raphia",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   },
+   {
+    "vendor_sku": "FIBER-YUCCA-10X24",
+    "variant_name": "Yucca, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 27.78,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Yucca",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   },
+   {
+    "vendor_sku": "FIBER-YUTE-10X24",
+    "variant_name": "Yute, 10\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 27.78,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Yute",
+     "material": "Ceramic",
+     "size": "10\" x 24\""
+    },
+    "page": 16
+   }
+  ]
+ },
+ {
+  "name": "Forge Porcelain Tile",
+  "collection": "Forge",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "FORGE-BLACK-24X48",
+    "variant_name": "Black, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Black",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 17
+   }
+  ]
+ },
+ {
+  "name": "Fusion Porcelain Tile",
+  "collection": "Fusion",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "FUSION-IRIDIUM-STRUCTURED-24X24",
+    "variant_name": "Iridium Structured, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.33,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Iridium Structured",
+     "material": "Porcelain",
+     "size": "24\" x 24\"",
+     "finish": "Structured"
+    },
+    "page": 17
+   },
+   {
+    "vendor_sku": "FUSION-PLATINUM-SMOOTH-20X20",
+    "variant_name": "Platinum Smooth, 20\" x 20\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.33,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Platinum Smooth",
+     "material": "Porcelain",
+     "size": "20\" x 20\"",
+     "finish": "Smooth"
+    },
+    "page": 17
+   },
+   {
+    "vendor_sku": "FUSION-IRIDIUM-SMOOTH-10X20",
+    "variant_name": "Iridium Smooth, 10\" x 20\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.33,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Iridium Smooth",
+     "material": "Porcelain",
+     "size": "10\" x 20\"",
+     "finish": "Smooth"
+    },
+    "page": 17
+   },
+   {
+    "vendor_sku": "FUSION-PLATINUM-SMOOTH-10X20",
+    "variant_name": "Platinum Smooth, 10\" x 20\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.33,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Platinum Smooth",
+     "material": "Porcelain",
+     "size": "10\" x 20\"",
+     "finish": "Smooth"
+    },
+    "page": 17
+   }
+  ]
+ },
+ {
+  "name": "Kalkarea Porcelain Tile",
+  "collection": "Kalkarea",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "KALKAREA-SAND-24X48",
+    "variant_name": "Sand, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Sand",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 18
+   },
+   {
+    "vendor_sku": "KALKAREA-WHITE-24X48",
+    "variant_name": "White, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "White",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 18
+   }
+  ]
+ },
+ {
+  "name": "Kalkarea Mosaic",
+  "collection": "Kalkarea",
+  "category": "mosaic-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "KALKAREA-WHITE-MOSAIC-2X2",
+    "variant_name": "White Mosaic, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 11.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "White Mosaic",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 18
+   }
+  ]
+ },
+ {
+  "name": "Kauri Porcelain Tile",
+  "collection": "Kauri",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "KAURI-TASMAN-POLISHED-8X48",
+    "variant_name": "Tasman Polished, 8\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Tasman Polished",
+     "material": "Porcelain",
+     "size": "8\" x 48\"",
+     "finish": "Polished"
+    },
+    "page": 18
+   },
+   {
+    "vendor_sku": "KAURI-VICTORIA-POLISHED-8X48",
+    "variant_name": "Victoria Polished, 8\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Victoria Polished",
+     "material": "Porcelain",
+     "size": "8\" x 48\"",
+     "finish": "Polished"
+    },
+    "page": 18
+   }
+  ]
+ },
+ {
+  "name": "Kezma Porcelain Tile",
+  "collection": "Kezma",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "KEZMA-BLANCO-GLOSSY-WALL-SUBWAY-TILE-3X12",
+    "variant_name": "Blanco Glossy Wall Subway Tile, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.25,
+     "pieces_per_box": 25
+    },
+    "attrs": {
+     "color": "Blanco Glossy Wall Subway Tile",
+     "material": "Porcelain",
+     "size": "3\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 19
+   }
+  ]
+ },
+ {
+  "name": "Kezma Trim",
+  "collection": "Kezma",
+  "category": "trim-accessories",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "KEZMA-JOLLY-X12",
+    "variant_name": "Jolly, 1/2\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.08,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Jolly",
+     "material": "Porcelain",
+     "size": "1/2\" x 12\""
+    },
+    "page": 19
+   }
+  ]
+ },
+ {
+  "name": "Kioto Ceramic Tile",
+  "collection": "Kioto",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "KIOTO-MIKADO-BLANCO-DECO-12-4X40",
+    "variant_name": "Mikado Blanco Deco, 12.4\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.53,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Mikado Blanco Deco",
+     "material": "Ceramic",
+     "size": "12.4\" x 40\""
+    },
+    "page": 19
+   }
+  ]
+ },
+ {
+  "name": "Lienzo Porcelain Tile",
+  "collection": "Lienzo",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LIENZO-BLACK-LAPPATO-RECTIFIED-12X24",
+    "variant_name": "Black Lappato Rectified, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Black Lappato Rectified",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Lappato"
+    },
+    "page": 20
+   },
+   {
+    "vendor_sku": "LIENZO-GREY-LAPPATO-RECTIFIED-12X24",
+    "variant_name": "Grey Lappato Rectified, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Grey Lappato Rectified",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Lappato"
+    },
+    "page": 20
+   },
+   {
+    "vendor_sku": "LIENZO-WHITE-LAPPATO-RECTIFIED-12X24",
+    "variant_name": "White Lappato Rectified, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "White Lappato Rectified",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Lappato"
+    },
+    "page": 20
+   }
+  ]
+ },
+ {
+  "name": "Limestone Porcelain Tile",
+  "collection": "Limestone",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LIMESTONE-STONE-MIX-LIMESTONE-BROWN-18X36",
+    "variant_name": "Stone Mix Limestone Brown, 18\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 2.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.08,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Stone Mix Limestone Brown",
+     "material": "Porcelain",
+     "size": "18\" x 36\""
+    },
+    "page": 20
+   }
+  ]
+ },
+ {
+  "name": "Lithos Ceramic Tile",
+  "collection": "Lithos",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "LITHOS-TRANI-12-6X32",
+    "variant_name": "Trani, 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.43,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Trani",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-LATEMAR-12-6X32",
+    "variant_name": "Latemar, 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.43,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Latemar",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-RUB-TRANI-SCORED-12-6X32",
+    "variant_name": "Rub Trani (Scored), 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.67,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Rub Trani (Scored)",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\"",
+     "finish": "Scored"
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-RUB-LATEMAR-SCORED-12-6X32",
+    "variant_name": "Rub Latemar (Scored), 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.67,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Rub Latemar (Scored)",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\"",
+     "finish": "Scored"
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-MURETTO-TRANI-3D-12-6X32",
+    "variant_name": "Muretto Trani 3D, 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.67,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Muretto Trani 3D",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-MURETTO-LATEMAR-3D-12-6X32",
+    "variant_name": "Muretto Latemar 3D, 12.6\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.67,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.85,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Muretto Latemar 3D",
+     "material": "Ceramic",
+     "size": "12.6\" x 32\""
+    },
+    "page": 21
+   }
+  ]
+ },
+ {
+  "name": "Lithos Trim",
+  "collection": "Lithos",
+  "category": "trim-accessories",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "LITHOS-TRANI-BULLNOSE-3X32",
+    "variant_name": "Trani Bullnose, 3\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 4.28,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Trani Bullnose",
+     "material": "Ceramic",
+     "size": "3\" x 32\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LITHOS-LATEMAR-BULLNOSE-3X32",
+    "variant_name": "Latemar Bullnose, 3\" x 32\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 4.28,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Latemar Bullnose",
+     "material": "Ceramic",
+     "size": "3\" x 32\""
+    },
+    "page": 21
+   }
+  ]
+ },
+ {
+  "name": "Living Porcelain Tile",
+  "collection": "Living",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LIVING-BIANCO-3X18",
+    "variant_name": "Bianco, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Bianco",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LIVING-CENERE-3X18",
+    "variant_name": "Cenere, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Cenere",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LIVING-MARRONE-3X18",
+    "variant_name": "Marrone, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Marrone",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LIVING-NERO-3X18",
+    "variant_name": "Nero, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Nero",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LIVING-NOCE-3X18",
+    "variant_name": "Noce, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Noce",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   },
+   {
+    "vendor_sku": "LIVING-TORTORA-3X18",
+    "variant_name": "Tortora, 3\" x 18\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.54,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 9.69,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "Tortora",
+     "material": "Porcelain",
+     "size": "3\" x 18\""
+    },
+    "page": 21
+   }
+  ]
+ },
+ {
+  "name": "Love Porcelain Tile",
+  "collection": "Love",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LOVE-COBALT-12X24",
+    "variant_name": "Cobalt, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Cobalt",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-JADE-12X24",
+    "variant_name": "Jade, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Jade",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-MILK-12X24",
+    "variant_name": "Milk, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Milk",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-POT-12X24",
+    "variant_name": "Pot, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Pot",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-SAGE-12X24",
+    "variant_name": "Sage, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.56,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Sage",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-MILK-24X48",
+    "variant_name": "Milk, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Milk",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 22
+   }
+  ]
+ },
+ {
+  "name": "Love Trim",
+  "collection": "Love",
+  "category": "trim-accessories",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LOVE-COBALT-2X2",
+    "variant_name": "Cobalt, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.99,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Cobalt",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-JADE-2X2",
+    "variant_name": "Jade, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.99,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Jade",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-MILK-2X2",
+    "variant_name": "Milk, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.99,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Milk",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-POT-2X2",
+    "variant_name": "Pot, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.99,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Pot",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 22
+   },
+   {
+    "vendor_sku": "LOVE-SAGE-2X2",
+    "variant_name": "Sage, 2\" x 2\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 11.99,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Sage",
+     "material": "Porcelain",
+     "size": "2\" x 2\""
+    },
+    "page": 22
+   }
+  ]
+ },
+ {
+  "name": "Materia Porcelain Tile",
+  "collection": "Materia",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MATERIA-BLACK-LAPPATO-RECTIFIED-24X24",
+    "variant_name": "Black Lappato Rectified, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.42,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Black Lappato Rectified",
+     "material": "Porcelain",
+     "size": "24\" x 24\"",
+     "finish": "Lappato"
+    },
+    "page": 23
+   },
+   {
+    "vendor_sku": "MATERIA-GREY-LAPPATO-RECTIFIED-24X24",
+    "variant_name": "Grey Lappato Rectified, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.42,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11.63,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Grey Lappato Rectified",
+     "material": "Porcelain",
+     "size": "24\" x 24\"",
+     "finish": "Lappato"
+    },
+    "page": 23
+   }
+  ]
+ },
+ {
+  "name": "Melia Porcelain Tile",
+  "collection": "Melia",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MELIA-WHITE-GLOSSY-2-5X8",
+    "variant_name": "White Glossy, 2.5\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 39
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "2.5\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   },
+   {
+    "vendor_sku": "MELIA-EMERALD-GLOSSY-2-5X8",
+    "variant_name": "Emerald Glossy, 2.5\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 39
+    },
+    "attrs": {
+     "color": "Emerald Glossy",
+     "material": "Porcelain",
+     "size": "2.5\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   },
+   {
+    "vendor_sku": "MELIA-WHITE-GLOSSY-4X4",
+    "variant_name": "White Glossy, 4\" x 4\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 48
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "4\" x 4\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   },
+   {
+    "vendor_sku": "MELIA-EMERALD-GLOSSY-4X4",
+    "variant_name": "Emerald Glossy, 4\" x 4\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.38,
+     "pieces_per_box": 48
+    },
+    "attrs": {
+     "color": "Emerald Glossy",
+     "material": "Porcelain",
+     "size": "4\" x 4\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   }
+  ]
+ },
+ {
+  "name": "Melia Trim",
+  "collection": "Melia",
+  "category": "trim-accessories",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MELIA-WHITE-GLOSSY-JOLLY-X8",
+    "variant_name": "White Glossy Jolly, 1/2\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.89,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "White Glossy Jolly",
+     "material": "Porcelain",
+     "size": "1/2\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   },
+   {
+    "vendor_sku": "MELIA-EMERALD-GLOSSY-JOLLY-X8",
+    "variant_name": "Emerald Glossy Jolly, 1/2\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.89,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Emerald Glossy Jolly",
+     "material": "Porcelain",
+     "size": "1/2\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 23
+   }
+  ]
+ },
+ {
+  "name": "MINERALI/CEMENTI Porcelain Tile",
+  "collection": "MINERALI/CEMENTI",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MINERALI-CEMENTI-ARTICO-3X15",
+    "variant_name": "Artico, 3\" x 15\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.09,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.56,
+     "pieces_per_box": 34
+    },
+    "attrs": {
+     "color": "Artico",
+     "material": "Porcelain",
+     "size": "3\" x 15\""
+    },
+    "page": 24
+   },
+   {
+    "vendor_sku": "MINERALI-CEMENTI-CROMO-3X15",
+    "variant_name": "Cromo, 3\" x 15\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.09,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.56,
+     "pieces_per_box": 34
+    },
+    "attrs": {
+     "color": "Cromo",
+     "material": "Porcelain",
+     "size": "3\" x 15\""
+    },
+    "page": 24
+   },
+   {
+    "vendor_sku": "MINERALI-CEMENTI-ZINCO-3X15",
+    "variant_name": "Zinco, 3\" x 15\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.09,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.56,
+     "pieces_per_box": 34
+    },
+    "attrs": {
+     "color": "Zinco",
+     "material": "Porcelain",
+     "size": "3\" x 15\""
+    },
+    "page": 24
+   },
+   {
+    "vendor_sku": "MINERALI-CEMENTI-GRIGIO-3X15",
+    "variant_name": "Grigio, 3\" x 15\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.09,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.56,
+     "pieces_per_box": 34
+    },
+    "attrs": {
+     "color": "Grigio",
+     "material": "Porcelain",
+     "size": "3\" x 15\""
+    },
+    "page": 24
+   }
+  ]
+ },
+ {
+  "name": "Montano Porcelain Tile",
+  "collection": "Montano",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MONTANO-LIGHT-8X48",
+    "variant_name": "Light, 8\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 18.05,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Light",
+     "material": "Porcelain",
+     "size": "8\" x 48\""
+    },
+    "page": 24
+   },
+   {
+    "vendor_sku": "MONTANO-NATURAL-8X48",
+    "variant_name": "Natural, 8\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 18.05,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Natural",
+     "material": "Porcelain",
+     "size": "8\" x 48\"",
+     "finish": "Natural"
+    },
+    "page": 24
+   }
+  ]
+ },
+ {
+  "name": "Mylos Porcelain Tile",
+  "collection": "Mylos",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MYLOS-BONE-24X48",
+    "variant_name": "Bone, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Bone",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 24
+   },
+   {
+    "vendor_sku": "MYLOS-GRAY-24X48",
+    "variant_name": "Gray, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Gray",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 24
+   }
+  ]
+ },
+ {
+  "name": "Navona Porcelain Slab",
+  "collection": "Navona",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "NAVONA-PANEL-NIVEO-PANELS-6-MML-47-X-106-X-6-MM-",
+    "variant_name": "Panel Niveo Panels 6 Mml 47\" X 106\" X 6 Mm, 47\" x 106\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 500,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Panel Niveo Panels 6 Mml 47\" X 106\" X 6 Mm",
+     "material": "Porcelain",
+     "size": "47\" x 106\""
+    },
+    "page": 25
+   }
+  ]
+ },
+ {
+  "name": "Noble Stone Porcelain Tile",
+  "collection": "Noble Stone",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "NOBLE-STONE-BEIGE-24X48",
+    "variant_name": "Beige, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.45,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Beige",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 25
+   },
+   {
+    "vendor_sku": "NOBLE-STONE-BEIGE-3D-STRIPES-24X48",
+    "variant_name": "Beige 3D Stripes, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Beige 3D Stripes",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 25
+   }
+  ]
+ },
+ {
+  "name": "Ostuni Porcelain Tile",
+  "collection": "Ostuni",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "OSTUNI-CREAM-SILK-16X40",
+    "variant_name": "Cream Silk, 16\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.85,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.22,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Cream Silk",
+     "material": "Porcelain",
+     "size": "16\" x 40\"",
+     "finish": "Silk"
+    },
+    "page": 26
+   },
+   {
+    "vendor_sku": "OSTUNI-WHITE-SILK-16X40",
+    "variant_name": "White Silk, 16\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.85,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.22,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "White Silk",
+     "material": "Porcelain",
+     "size": "16\" x 40\"",
+     "finish": "Silk"
+    },
+    "page": 26
+   },
+   {
+    "vendor_sku": "OSTUNI-LINE-CREAM-16X40",
+    "variant_name": "Line Cream, 16\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.22,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Line Cream",
+     "material": "Porcelain",
+     "size": "16\" x 40\""
+    },
+    "page": 26
+   },
+   {
+    "vendor_sku": "OSTUNI-LINE-WHITE-16X40",
+    "variant_name": "Line White, 16\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.22,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Line White",
+     "material": "Porcelain",
+     "size": "16\" x 40\""
+    },
+    "page": 26
+   },
+   {
+    "vendor_sku": "OSTUNI-FLORES-16X40",
+    "variant_name": "Flores, 16\" x 40\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 6.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.22,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Flores",
+     "material": "Porcelain",
+     "size": "16\" x 40\""
+    },
+    "page": 26
+   },
+   {
+    "vendor_sku": "OSTUNI-FLORALIA-LIGHT-24X48",
+    "variant_name": "Floralia Light, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 8.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 23.25,
+     "pieces_per_box": 3
+    },
+    "attrs": {
+     "color": "Floralia Light",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 26
+   }
+  ]
+ },
+ {
+  "name": "Penny Round Mosaic",
+  "collection": "Penny Round",
+  "category": "mosaic-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "PENNY-ROUND-ALMOND-GLOSSY-12-X12",
+    "variant_name": "Almond Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Almond Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-AZUL-GLOSSY-12-X12",
+    "variant_name": "Azul Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Azul Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-BIANCO-MATTE-12-X12",
+    "variant_name": "Bianco Matte, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Bianco Matte",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Matte"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-WHITE-GLOSSY-12-X12",
+    "variant_name": "White Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-GRAY-GLOSSY-12-X12",
+    "variant_name": "Gray Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Gray Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-GRIGIO-MIX-GLOSSY-12-X12",
+    "variant_name": "Grigio Mix Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Grigio Mix Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-BLACK-GLOSSY-12-X12",
+    "variant_name": "Black Glossy, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Black Glossy",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 27
+   },
+   {
+    "vendor_sku": "PENNY-ROUND-NERO-MATTE-12-X12",
+    "variant_name": "Nero Matte, 12\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 6.99,
+    "accessory": false,
+    "group": "mosaic",
+    "packaging": {
+     "sqft_per_box": 1,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Nero Matte",
+     "material": "Porcelain",
+     "size": "12\" x 12\"",
+     "finish": "Matte"
+    },
+    "page": 27
+   }
+  ]
+ },
+ {
+  "name": "Persia Porcelain Tile",
+  "collection": "Persia",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "PERSIA-FERN-AND-WHITE-24X48",
+    "variant_name": "Fern And White, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Fern And White",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 28
+   }
+  ]
+ },
+ {
+  "name": "Persia Porcelain Slab",
+  "collection": "Persia",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "PERSIA-PANEL-FERN-AND-WHITE-46-X-107-X-6-MM-46X1",
+    "variant_name": "Panel Fern And White 46\" X 107\" X 6 Mm, 46\" x 107\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 575,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Panel Fern And White 46\" X 107\" X 6 Mm",
+     "material": "Porcelain",
+     "size": "46\" x 107\""
+    },
+    "page": 28
+   }
+  ]
+ },
+ {
+  "name": "Plant Porcelain Tile",
+  "collection": "Plant",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "PLANT-ROPE-9X36",
+    "variant_name": "Rope, 9\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.3,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 13.08,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Rope",
+     "material": "Porcelain",
+     "size": "9\" x 36\""
+    },
+    "page": 28
+   }
+  ]
+ },
+ {
+  "name": "Primal Porcelain Tile",
+  "collection": "Primal",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "PRIMAL-COAL-STRUCTURED-R11-ANTI-SLIP-12X24",
+    "variant_name": "Coal Structured R11 Anti-Slip, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.49,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 2,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Coal Structured R11 Anti-Slip",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Structured"
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "PRIMAL-PEARL-STRUCTURED-R11-ANTI-SLIP-12X24",
+    "variant_name": "Pearl Structured R11 Anti-Slip, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 2,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Pearl Structured R11 Anti-Slip",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Structured"
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "PRIMAL-WARM-STRUCTURED-R11-ANTI-SLIP-12X24",
+    "variant_name": "Warm Structured R11 Anti-Slip, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.32,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 2,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Warm Structured R11 Anti-Slip",
+     "material": "Porcelain",
+     "size": "12\" x 24\"",
+     "finish": "Structured"
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "PRIMAL-COAL-MATTE-R10-24X48",
+    "variant_name": "Coal Matte R10, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 8,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Coal Matte R10",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Matte"
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "PRIMAL-PEARL-MATTE-R10-24X48",
+    "variant_name": "Pearl Matte R10, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 8,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Pearl Matte R10",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Matte"
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "PRIMAL-WARM-MATTE-R10-24X48",
+    "variant_name": "Warm Matte R10, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.25,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 8,
+     "pieces_per_box": 1
+    },
+    "attrs": {
+     "color": "Warm Matte R10",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Matte"
+    },
+    "page": 29
+   }
+  ]
+ },
+ {
+  "name": "Rovere Porcelain Tile",
+  "collection": "Rovere",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ROVERE-DESERT-CHEVRON-3X16",
+    "variant_name": "Desert Chevron, 3\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 47
+    },
+    "attrs": {
+     "color": "Desert Chevron",
+     "material": "Porcelain",
+     "size": "3\" x 16\""
+    },
+    "page": 29
+   },
+   {
+    "vendor_sku": "ROVERE-HONEY-CHEVRON-3X16",
+    "variant_name": "Honey Chevron, 3\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 47
+    },
+    "attrs": {
+     "color": "Honey Chevron",
+     "material": "Porcelain",
+     "size": "3\" x 16\""
+    },
+    "page": 29
+   }
+  ]
+ },
+ {
+  "name": "Sagano Porcelain Tile",
+  "collection": "Sagano",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SAGANO-BLUE-R11-12X24",
+    "variant_name": "Blue R11, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Blue R11",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 30
+   },
+   {
+    "vendor_sku": "SAGANO-GREY-R11-12X24",
+    "variant_name": "Grey R11, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Grey R11",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 30
+   },
+   {
+    "vendor_sku": "SAGANO-OCEAN-R11-12X24",
+    "variant_name": "Ocean R11, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14,
+     "pieces_per_box": 7
+    },
+    "attrs": {
+     "color": "Ocean R11",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 30
+   }
+  ]
+ },
+ {
+  "name": "Statale Porcelain Tile",
+  "collection": "Statale",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "STATALE-BLACK-12X24",
+    "variant_name": "Black, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 16,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Black",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-GREIGE-12X24",
+    "variant_name": "Greige, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 16,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Greige",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-PEARL-12X24",
+    "variant_name": "Pearl, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 16,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Pearl",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-SAND-12X24",
+    "variant_name": "Sand, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 16,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Sand",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-BLACK-6X7",
+    "variant_name": "Black, 6\" x 7\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.14,
+     "pieces_per_box": 21
+    },
+    "attrs": {
+     "color": "Black",
+     "material": "Porcelain",
+     "size": "6\" x 7\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-GREIGE-6X7",
+    "variant_name": "Greige, 6\" x 7\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.14,
+     "pieces_per_box": 21
+    },
+    "attrs": {
+     "color": "Greige",
+     "material": "Porcelain",
+     "size": "6\" x 7\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-PEARL-6X7",
+    "variant_name": "Pearl, 6\" x 7\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.14,
+     "pieces_per_box": 21
+    },
+    "attrs": {
+     "color": "Pearl",
+     "material": "Porcelain",
+     "size": "6\" x 7\""
+    },
+    "page": 31
+   },
+   {
+    "vendor_sku": "STATALE-SAND-6X7",
+    "variant_name": "Sand, 6\" x 7\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.75,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.14,
+     "pieces_per_box": 21
+    },
+    "attrs": {
+     "color": "Sand",
+     "material": "Porcelain",
+     "size": "6\" x 7\""
+    },
+    "page": 31
+   }
+  ]
+ },
+ {
+  "name": "Stone Plan Porcelain Tile",
+  "collection": "Stone Plan",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "STONE-PLAN-LUSERNA-TORTORA-12X24",
+    "variant_name": "Luserna Tortora, 12\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.31,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.49,
+     "pieces_per_box": 8
+    },
+    "attrs": {
+     "color": "Luserna Tortora",
+     "material": "Porcelain",
+     "size": "12\" x 24\""
+    },
+    "page": 31
+   }
+  ]
+ },
+ {
+  "name": "Swing Porcelain Tile",
+  "collection": "Swing",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SWING-01-STERLING-SILVER-LABIRINTO-ON-MATT-WHITE",
+    "variant_name": "01 - Sterling Silver Labirinto On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "01 - Sterling Silver Labirinto On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-02-BRASS-LABIRINTO-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "02 - Brass Labirinto On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "02 - Brass Labirinto On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-03-BRASS-LABIRINTO-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "03 - Brass Labirinto On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "03 - Brass Labirinto On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-04-BLACK-LABIRINTO-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "04 - Black Labirinto On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "04 - Black Labirinto On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-05-STERLING-SILVER-LABIRINTO-ON-MATT-BLACK",
+    "variant_name": "05 - Sterling Silver Labirinto On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "05 - Sterling Silver Labirinto On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-06-WHITE-LABIRINTO-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "06 - White Labirinto On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "06 - White Labirinto On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-07-STERLING-SILVER-PIUMA-ON-MATT-WHITE-23-",
+    "variant_name": "07 - Sterling Silver Piuma On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "07 - Sterling Silver Piuma On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-08-BRASS-PIUMA-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "08 - Brass Piuma On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "08 - Brass Piuma On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-09-BRASS-PIUMA-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "09 - Brass Piuma On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "09 - Brass Piuma On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-10-BLACK-PIUMA-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "10 - Black Piuma On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "10 - Black Piuma On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-11-STERLING-SILVER-PIUMA-ON-MATT-BLACK-23-",
+    "variant_name": "11 - Sterling Silver Piuma On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "11 - Sterling Silver Piuma On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-12-WHITE-PIUMA-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "12 - White Piuma On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "12 - White Piuma On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-13-STERLING-SILVER-GEOMETRIA-ON-MATT-WHITE",
+    "variant_name": "13 - Sterling Silver Geometria On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "13 - Sterling Silver Geometria On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-14-BRASS-GEOMETRIA-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "14 - Brass Geometria On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "14 - Brass Geometria On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-15-BRASS-GEOMETRIA-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "15 - Brass Geometria On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "15 - Brass Geometria On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-16-BLACK-GEOMETRIA-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "16 - Black Geometria On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "16 - Black Geometria On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-17-STERLING-SILVER-GEOMETRIA-ON-MATT-BLACK",
+    "variant_name": "17 - Sterling Silver Geometria On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "17 - Sterling Silver Geometria On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-18-WHITE-GEOMETRIA-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "18 - White Geometria On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "18 - White Geometria On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-19-STERLING-SILVER-PAVONE-ON-MATT-WHITE-23",
+    "variant_name": "19 - Sterling Silver Pavone On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "19 - Sterling Silver Pavone On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-20-BRASS-PAVONE-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "20 - Brass Pavone On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "20 - Brass Pavone On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-21-BRASS-PAVONE-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "21 - Brass Pavone On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "21 - Brass Pavone On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-22-BLACK-PAVONE-ON-MATT-BLACK-23-5X23-5",
+    "variant_name": "22 - Black Pavone On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "22 - Black Pavone On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-23-STERLING-SILVER-PAVONE-ON-MATT-BLACK-23",
+    "variant_name": "23 - Sterling Silver Pavone On Matt Black, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "23 - Sterling Silver Pavone On Matt Black",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   },
+   {
+    "vendor_sku": "SWING-24-WHITE-PAVONE-ON-MATT-WHITE-23-5X23-5",
+    "variant_name": "24 - White Pavone On Matt White, 23.5\" x 23.5\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 33.35,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "24 - White Pavone On Matt White",
+     "material": "Porcelain",
+     "size": "23.5\" x 23.5\"",
+     "finish": "Matte"
+    },
+    "page": 32
+   }
+  ]
+ },
+ {
+  "name": "Taj Mahal Porcelain Tile",
+  "collection": "Taj Mahal",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TAJ-MAHAL-SAND-POLISHED-24X48",
+    "variant_name": "Sand Polished, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.13,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.06,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Sand Polished",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Polished"
+    },
+    "page": 33
+   },
+   {
+    "vendor_sku": "TAJ-MAHAL-SAND-MATTE-24X48",
+    "variant_name": "Sand Matte, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.62,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.06,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Sand Matte",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Matte"
+    },
+    "page": 33
+   }
+  ]
+ },
+ {
+  "name": "Taj Shell Porcelain Tile",
+  "collection": "Taj Shell",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TAJ-SHELL-MATTE-24X48",
+    "variant_name": "Matte, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.15,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Matte",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Matte"
+    },
+    "page": 33
+   },
+   {
+    "vendor_sku": "TAJ-SHELL-POLISHED-24X48",
+    "variant_name": "Polished, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.5,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Polished",
+     "material": "Porcelain",
+     "size": "24\" x 48\"",
+     "finish": "Polished"
+    },
+    "page": 33
+   }
+  ]
+ },
+ {
+  "name": "Tempo Ceramic Tile",
+  "collection": "Tempo",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "TEMPO-DIAMANTE-BRANCO-AC-12X36",
+    "variant_name": "Diamante Branco Ac -, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.34,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.49,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Diamante Branco Ac -",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 34
+   },
+   {
+    "vendor_sku": "TEMPO-CRISTALO-BRANCO-12X36",
+    "variant_name": "Cristalo Branco, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.34,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.49,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Cristalo Branco",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 34
+   },
+   {
+    "vendor_sku": "TEMPO-MAR-BRANCO-12X36",
+    "variant_name": "Mar Branco, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.34,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.49,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Mar Branco",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 34
+   },
+   {
+    "vendor_sku": "TEMPO-CUBIC-WHITE-12X36",
+    "variant_name": "Cubic White, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.34,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 17.49,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Cubic White",
+     "material": "Ceramic",
+     "size": "12\" x 36\""
+    },
+    "page": 34
+   }
+  ]
+ },
+ {
+  "name": "Tikal Porcelain Tile",
+  "collection": "Tikal",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TIKAL-GRIS-24X48",
+    "variant_name": "Gris, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.29,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Gris",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 34
+   },
+   {
+    "vendor_sku": "TIKAL-BEIGE-24X48",
+    "variant_name": "Beige, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.29,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Beige",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 34
+   }
+  ]
+ },
+ {
+  "name": "Tineo Porcelain Tile",
+  "collection": "Tineo",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TINEO-FRESNO-12X36",
+    "variant_name": "Fresno, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.45,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14.53,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Fresno",
+     "material": "Porcelain",
+     "size": "12\" x 36\""
+    },
+    "page": 35
+   },
+   {
+    "vendor_sku": "TINEO-ROBLE-12X36",
+    "variant_name": "Roble, 12\" x 36\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.45,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 14.53,
+     "pieces_per_box": 5
+    },
+    "attrs": {
+     "color": "Roble",
+     "material": "Porcelain",
+     "size": "12\" x 36\""
+    },
+    "page": 35
+   }
+  ]
+ },
+ {
+  "name": "Tin Tile Porcelain Tile",
+  "collection": "Tin Tile",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TIN-TILE-IRON-17-X17",
+    "variant_name": "Iron, 17\" x 17\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 12.59,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Iron",
+     "material": "Porcelain",
+     "size": "17\" x 17\""
+    },
+    "page": 35
+   },
+   {
+    "vendor_sku": "TIN-TILE-PEARL-17-X17",
+    "variant_name": "Pearl, 17\" x 17\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.95,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 12.59,
+     "pieces_per_box": 6
+    },
+    "attrs": {
+     "color": "Pearl",
+     "material": "Porcelain",
+     "size": "17\" x 17\""
+    },
+    "page": 35
+   }
+  ]
+ },
+ {
+  "name": "Toledo Porcelain Tile",
+  "collection": "Toledo",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TOLEDO-ANTRACITE-METALLIC-LOOK-PORCELAIN-24X24",
+    "variant_name": "Antracite Metallic Look Porcelain, 24\" x 24\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 4
+    },
+    "attrs": {
+     "color": "Antracite Metallic Look Porcelain",
+     "material": "Porcelain",
+     "size": "24\" x 24\""
+    },
+    "page": 36
+   }
+  ]
+ },
+ {
+  "name": "Tracks Porcelain Tile",
+  "collection": "Tracks",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "TRACKS-BEIGE-R11-24-X48",
+    "variant_name": "Beige R11, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Beige R11",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 36
+   },
+   {
+    "vendor_sku": "TRACKS-GREY-TAUPE-R11-24-X48",
+    "variant_name": "Grey / Taupe R11, 24\" x 48\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 15.5,
+     "pieces_per_box": 2
+    },
+    "attrs": {
+     "color": "Grey / Taupe R11",
+     "material": "Porcelain",
+     "size": "24\" x 48\""
+    },
+    "page": 36
+   }
+  ]
+ },
+ {
+  "name": "Le Crete Porcelain Tile",
+  "collection": "Le Crete",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LE-CRETE-LE-CRETE-HEXAGON-TERRA-GRIGIO-7X8",
+    "variant_name": "Le Crete Hexagon Terra Grigio, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Le Crete Hexagon Terra Grigio",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-LE-CRETE-HEXAGON-TERRA-NERA-7X8",
+    "variant_name": "Le Crete Hexagon Terra Nera, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Le Crete Hexagon Terra Nera",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-TERRA-BIANCA-GLOSSY-HEXAGON-7X8",
+    "variant_name": "Terra Bianca Glossy Hexagon, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Terra Bianca Glossy Hexagon",
+     "material": "Porcelain",
+     "size": "7\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-TERRA-INDACO-GLOSSY-HEXAGON-7X8",
+    "variant_name": "Terra Indaco Glossy Hexagon, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.2,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Terra Indaco Glossy Hexagon",
+     "material": "Porcelain",
+     "size": "7\" x 8\"",
+     "finish": "Glossy"
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-HIGASHI-TERRA-BIANCO-HEXAGON-7X8",
+    "variant_name": "Higashi Terra Bianco Hexagon, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.77,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Higashi Terra Bianco Hexagon",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-HIGASHI-TERRA-NERA-HEXAGON-7X8",
+    "variant_name": "Higashi Terra Nera Hexagon, 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.77,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 35
+    },
+    "attrs": {
+     "color": "Higashi Terra Nera Hexagon",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   }
+  ]
+ },
+ {
+  "name": "Le Crete Trim",
+  "collection": "Le Crete",
+  "category": "trim-accessories",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "LE-CRETE-MYKITHA-D-COR-HEX-PATTERN-4-DECO-7X8",
+    "variant_name": "Mykitha Décor Hex Pattern 4 (DECO), 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 10.5,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Mykitha Décor Hex Pattern 4 (DECO)",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-MYKITHA-D-COR-HEX-PATTERN-10-DECO-7X8",
+    "variant_name": "Mykitha Décor Hex Pattern 10 (DECO), 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 10.5,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Mykitha Décor Hex Pattern 10 (DECO)",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   },
+   {
+    "vendor_sku": "LE-CRETE-MYKITHA-DECOR-HEX-PATTERN-12-DECO-7X8",
+    "variant_name": "Mykitha Decor Hex Pattern 12 (DECO), 7\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 10.5,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Mykitha Decor Hex Pattern 12 (DECO)",
+     "material": "Porcelain",
+     "size": "7\" x 8\""
+    },
+    "page": 37
+   }
+  ]
+ },
+ {
+  "name": "Cotton Ceramic Tile",
+  "collection": "Cotton",
+  "category": "ceramic-tile",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "COTTON-ANTRACITE-WAVED-GLOSSY-3X6",
+    "variant_name": "Antracite Waved Glossy, 3\" x 6\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Antracite Waved Glossy",
+     "material": "Ceramic",
+     "size": "3\" x 6\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-PERLA-WAVED-GLOSSY-3X6",
+    "variant_name": "Perla Waved Glossy, 3\" x 6\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Perla Waved Glossy",
+     "material": "Ceramic",
+     "size": "3\" x 6\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-ANTRACITE-WAVED-GLOSSY-3X12",
+    "variant_name": "Antracite Waved Glossy, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Antracite Waved Glossy",
+     "material": "Ceramic",
+     "size": "3\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-PERLA-WAVED-GLOSSY-3X12",
+    "variant_name": "Perla Waved Glossy, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Perla Waved Glossy",
+     "material": "Ceramic",
+     "size": "3\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-TORTORA-WAVED-GLOSSY-3X12",
+    "variant_name": "Tortora Waved Glossy, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 3.89,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 11,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Tortora Waved Glossy",
+     "material": "Ceramic",
+     "size": "3\" x 12\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-PERLA-WAVED-GLOSSY-2-5X16",
+    "variant_name": "Perla Waved Glossy, 2.5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Perla Waved Glossy",
+     "material": "Ceramic",
+     "size": "2.5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "COTTON-PERLA-WAVED-GLOSSY-5X16",
+    "variant_name": "Perla Waved Glossy, 5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.99,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 5.5,
+     "pieces_per_box": 44
+    },
+    "attrs": {
+     "color": "Perla Waved Glossy",
+     "material": "Ceramic",
+     "size": "5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   }
+  ]
+ },
+ {
+  "name": "Cotton Trim",
+  "collection": "Cotton",
+  "category": "trim-accessories",
+  "material": "Ceramic",
+  "skus": [
+   {
+    "vendor_sku": "COTTON-JOLLY-ANTRACITE-PERLA-X12",
+    "variant_name": "Jolly - ANTRACITE, Perla, 1/2\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 5.08,
+    "accessory": true,
+    "group": "trim",
+    "packaging": null,
+    "attrs": {
+     "color": "Jolly - ANTRACITE, Perla",
+     "material": "Ceramic",
+     "size": "1/2\" x 12\""
+    },
+    "page": 38
+   }
+  ]
+ },
+ {
+  "name": "Marbleous Porcelain Tile",
+  "collection": "Marbleous",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "MARBLEOUS-DAY-GLOSSY-2-5X16",
+    "variant_name": "Day Glossy, 2.5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.08,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 38
+    },
+    "attrs": {
+     "color": "Day Glossy",
+     "material": "Porcelain",
+     "size": "2.5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "MARBLEOUS-NIGHT-GLOSSY-2-5X16",
+    "variant_name": "Night Glossy, 2.5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.08,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 38
+    },
+    "attrs": {
+     "color": "Night Glossy",
+     "material": "Porcelain",
+     "size": "2.5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   },
+   {
+    "vendor_sku": "MARBLEOUS-NIGHT-GLOSSY-5X16",
+    "variant_name": "Night Glossy, 5\" x 16\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.49,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 10.76,
+     "pieces_per_box": 19
+    },
+    "attrs": {
+     "color": "Night Glossy",
+     "material": "Porcelain",
+     "size": "5\" x 16\"",
+     "finish": "Glossy"
+    },
+    "page": 38
+   }
+  ]
+ },
+ {
+  "name": "Hydraulic Art Porcelain Tile",
+  "collection": "Hydraulic Art",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "HYDRAULIC-ART-ARTICSUN-FLO-PATTERN-09-8X8",
+    "variant_name": "Articsun Flo Pattern 09, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.29,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 7.04,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Articsun Flo Pattern 09",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 39
+   },
+   {
+    "vendor_sku": "HYDRAULIC-ART-ARTICSUN-FLO-PATTERN-12-8X8",
+    "variant_name": "Articsun Flo Pattern 12, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.29,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 7.04,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Articsun Flo Pattern 12",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 39
+   },
+   {
+    "vendor_sku": "HYDRAULIC-ART-B-W-FLO-PATTERN-12-8X8",
+    "variant_name": "B&W Flo Pattern 12, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.29,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 7.04,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "B&W Flo Pattern 12",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 39
+   },
+   {
+    "vendor_sku": "HYDRAULIC-ART-B-W-GEO-PATTERN-13-8X8",
+    "variant_name": "B&W Geo Pattern 13, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.29,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 7.04,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "B&W Geo Pattern 13",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 39
+   },
+   {
+    "vendor_sku": "HYDRAULIC-ART-TROPICANA-GEO-PATTERN-13-8X8",
+    "variant_name": "Tropicana Geo Pattern 13, 8\" x 8\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 7.29,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 7.04,
+     "pieces_per_box": 16
+    },
+    "attrs": {
+     "color": "Tropicana Geo Pattern 13",
+     "material": "Porcelain",
+     "size": "8\" x 8\""
+    },
+    "page": 39
+   }
+  ]
+ },
+ {
+  "name": "Zellige Porcelain Tile",
+  "collection": "Zellige",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ZELLIGE-WHITE-GLOSSY-4-X4",
+    "variant_name": "White Glossy, 4\" x 4\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.8,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 8.6,
+     "pieces_per_box": 77
+    },
+    "attrs": {
+     "color": "White Glossy",
+     "material": "Porcelain",
+     "size": "4\" x 4\"",
+     "finish": "Glossy"
+    },
+    "page": 39
+   },
+   {
+    "vendor_sku": "ZELLIGE-GRAPHITE-GLOSSY-4-X4",
+    "variant_name": "Graphite Glossy, 4\" x 4\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 5.8,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 8.6,
+     "pieces_per_box": 77
+    },
+    "attrs": {
+     "color": "Graphite Glossy",
+     "material": "Porcelain",
+     "size": "4\" x 4\"",
+     "finish": "Glossy"
+    },
+    "page": 39
+   }
+  ]
+ },
+ {
+  "name": "Zarati Porcelain Tile",
+  "collection": "Zarati",
+  "category": "porcelain-tile",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "ZARATI-WHITE-3X12",
+    "variant_name": "White, 3\" x 12\"",
+    "sell_by": "unit",
+    "price_basis": "per_sqft",
+    "cost": 4.4,
+    "accessory": false,
+    "group": "tile",
+    "packaging": {
+     "sqft_per_box": 6.35,
+     "pieces_per_box": 26
+    },
+    "attrs": {
+     "color": "White",
+     "material": "Porcelain",
+     "size": "3\" x 12\""
+    },
+    "page": 40
+   }
+  ]
+ },
+ {
+  "name": "Basaltina Negro Porcelain Slab",
+  "collection": "Basaltina Negro",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-BASALTINA-NEGRO-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 955,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Basaltina Negro",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Blue Roma Porcelain Slab",
+  "collection": "Blue Roma",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-BLUE-ROMA-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Blue Roma",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Calacatta Porcelain Slab",
+  "collection": "Calacatta",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-CALACATTA-POLISH",
+    "variant_name": "128\" x 65\", Polished",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Calacatta",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Polished"
+    },
+    "page": "slab"
+   },
+   {
+    "vendor_sku": "SLAB-CALACATTA-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 955,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Calacatta",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Calacatta Vaglie Porcelain Slab",
+  "collection": "Calacatta Vaglie",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-CALACATTA-VAGLIE-SATIN",
+    "variant_name": "128\" x 65\", Satin",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Calacatta Vaglie",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Satin"
+    },
+    "page": "slab"
+   },
+   {
+    "vendor_sku": "SLAB-CALACATA-VAGLIE-COVERLAM-TOP",
+    "variant_name": "Coverlam Top",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 995,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Calacatta Vaglie",
+     "material": "Porcelain",
+     "size": "Coverlam Top"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Camargue Limestone Blanco Porcelain Slab",
+  "collection": "Camargue Limestone Blanco",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-CAMARGUE-LIMESTONE-BLANCO-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 955,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Camargue Limestone Blanco",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Cuarzo Reno Porcelain Slab",
+  "collection": "Cuarzo Reno",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-CUARZO-RENO-POLISH",
+    "variant_name": "128\" x 65\", Polished",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Cuarzo Reno",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Polished"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Estatuario Porcelain Slab",
+  "collection": "Estatuario",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-ESTATUARIO-POLISH-BOOK-MATCH",
+    "variant_name": "128\" x 65\", Polished, Book-Match",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Estatuario",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Polished"
+    },
+    "page": "slab"
+   },
+   {
+    "vendor_sku": "SLAB-ESTATUARIO-SUEDE-BOOK-MATCH",
+    "variant_name": "128\" x 65\", Suede, Book-Match",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 955,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Estatuario",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Iceberg Porcelain Slab",
+  "collection": "Iceberg",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-ICEBERG-POLISH",
+    "variant_name": "128\" x 65\", Polished",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Iceberg",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Polished"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Nero Ardi Porcelain Slab",
+  "collection": "Nero Ardi",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-NERO-ARDI-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Nero Ardi",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Paladio Porcelain Slab",
+  "collection": "Paladio",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-PALADIO-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 955,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Paladio",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Taj Mahal Porcelain Slab",
+  "collection": "Taj Mahal",
+  "category": "porcelain-slabs",
+  "material": "Porcelain",
+  "skus": [
+   {
+    "vendor_sku": "SLAB-TAJ-MAHAL-POLISHED",
+    "variant_name": "128\" x 65\", Polished",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Taj Mahal",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Polished"
+    },
+    "page": "slab"
+   },
+   {
+    "vendor_sku": "SLAB-TAJ-MAHAL-SUEDE",
+    "variant_name": "128\" x 65\", Suede",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 1050,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Taj Mahal",
+     "material": "Porcelain",
+     "size": "128\" x 65\"",
+     "finish": "Suede"
+    },
+    "page": "slab"
+   },
+   {
+    "vendor_sku": "SLAB-TAJ-MAHAL-COVERLAM-TOP",
+    "variant_name": "Coverlam Top",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 995,
+    "accessory": false,
+    "group": "slab",
+    "packaging": null,
+    "attrs": {
+     "color": "Taj Mahal",
+     "material": "Porcelain",
+     "size": "Coverlam Top"
+    },
+    "page": "slab"
+   }
+  ]
+ },
+ {
+  "name": "Kiesel Servoperl Royal Grout (11 lb Bag)",
+  "collection": "Kiesel",
+  "category": "grout",
+  "material": "",
+  "skus": [
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-ANTHRACITE-11",
+    "variant_name": "Anthracite",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Anthracite"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-BAHAMA-11",
+    "variant_name": "Bahama",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bahama"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-BALI-BROWN-11",
+    "variant_name": "Bali Brown",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bali Brown"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-BASALT-11",
+    "variant_name": "Basalt",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Basalt"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-BONE-11",
+    "variant_name": "Bone",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bone"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-CAMEL-11",
+    "variant_name": "Camel",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Camel"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-COCOA-11",
+    "variant_name": "Cocoa",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Cocoa"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-DESERT-SAND-11",
+    "variant_name": "Desert Sand",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Desert Sand"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-FOG-11",
+    "variant_name": "Fog",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Fog"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-JASMIN-11",
+    "variant_name": "Jasmin",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Jasmin"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-KAFFEE-11",
+    "variant_name": "Kaffee",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Kaffee"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-LIGHT-GREY-11",
+    "variant_name": "Light Grey",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Light Grey"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-MANHATTAN-11",
+    "variant_name": "Manhattan",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Manhattan"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-MIDDLE-GREY-11",
+    "variant_name": "Middle Grey",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Middle Grey"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-MOCHACINO-11",
+    "variant_name": "Mochacino",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Mochacino"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-PERGAMON-11",
+    "variant_name": "Pergamon",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Pergamon"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-SAFARI-SAND-11",
+    "variant_name": "Safari Sand",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Safari Sand"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-SHADOW-11",
+    "variant_name": "Shadow",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Shadow"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-SILVER-GREY-11",
+    "variant_name": "Silver Grey",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Silver Grey"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-SLATE-11",
+    "variant_name": "Slate",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Slate"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-SNOW-11",
+    "variant_name": "Snow",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Snow"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-STONE-GREY-11",
+    "variant_name": "Stone Grey",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Stone Grey"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-TOPAS-11",
+    "variant_name": "Topas",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Topas"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-UNIVERSAL-GRAY-11",
+    "variant_name": "Universal Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Universal Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-VELVET-BLACK-11",
+    "variant_name": "Velvet Black",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Velvet Black"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOPERL-ROYAL-GROUT-WHITE-11",
+    "variant_name": "White",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 24.9,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "White"
+    },
+    "page": "kiesel"
+   }
+  ]
+ },
+ {
+  "name": "Kiesel Caulk & Silicone",
+  "collection": "Kiesel",
+  "category": "adhesives-sealants",
+  "material": "",
+  "skus": [
+   {
+    "vendor_sku": "KIESEL-OKA-SILICONE-10-5-OZ",
+    "variant_name": "Oka Silicone 10.5 OZ.",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 15.2,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Oka Silicone 10.5 OZ."
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-ANTHRACITE",
+    "variant_name": "Anthracite",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Anthracite"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-BAHAMA",
+    "variant_name": "Bahama",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bahama"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-BALI-BROWN",
+    "variant_name": "Bali Brown",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bali Brown"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-BASALT",
+    "variant_name": "Basalt",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Basalt"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-BONE",
+    "variant_name": "Bone",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Bone"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-CAMEL",
+    "variant_name": "Camel",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Camel"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-COCOA",
+    "variant_name": "Cocoa",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Cocoa"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-DESERT-SAND",
+    "variant_name": "Desert Sand",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Desert Sand"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-FOG",
+    "variant_name": "Fog",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Fog"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-JASMIN",
+    "variant_name": "Jasmin",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Jasmin"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-KAFFEE",
+    "variant_name": "Kaffee",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Kaffee"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-LIGHT-GRAY",
+    "variant_name": "Light Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Light Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-MANHATTAN",
+    "variant_name": "Manhattan",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Manhattan"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-MIDDLE-GRAY",
+    "variant_name": "Middle Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Middle Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-MOCHACINO",
+    "variant_name": "Mochacino",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Mochacino"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-PERGAMON",
+    "variant_name": "Pergamon",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Pergamon"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-SAFARI-SAND",
+    "variant_name": "Safari Sand",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Safari Sand"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-SHADOW",
+    "variant_name": "Shadow",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Shadow"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-SILVER-GRAY",
+    "variant_name": "Silver Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Silver Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-SLATE",
+    "variant_name": "Slate",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Slate"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-SNOW",
+    "variant_name": "Snow",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Snow"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-STONE-GRAY",
+    "variant_name": "Stone Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Stone Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-TOPAS",
+    "variant_name": "Topas",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Topas"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-UNIVERSAL-GRAY",
+    "variant_name": "Universal Gray",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Universal Gray"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-VELVET-BLACK",
+    "variant_name": "Velvet Black",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Velvet Black"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-CAULK-WHITE",
+    "variant_name": "White",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 8.19,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "White"
+    },
+    "page": "kiesel"
+   }
+  ]
+ },
+ {
+  "name": "Kiesel Setting Materials",
+  "collection": "Kiesel",
+  "category": "adhesives-sealants",
+  "material": "",
+  "skus": [
+   {
+    "vendor_sku": "KIESEL-SERVOFLEX-5-THINSET-27-5",
+    "variant_name": "Servoflex 5 Thinset- 27.5",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 39.2,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Servoflex 5 Thinset- 27.5"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOFLEX-TRIO-SUPER-TEC-GREY-FLOOR-44",
+    "variant_name": "Servoflex-Trio Super Tec- Grey-Floor- 44",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 46.68,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Servoflex-Trio Super Tec- Grey-Floor- 44"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-SERVOLIGHT-THINSET-WALL-CEILING",
+    "variant_name": "Servolight Thinset Wall & Ceiling",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 43.68,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Servolight Thinset Wall & Ceiling"
+    },
+    "page": "kiesel"
+   },
+   {
+    "vendor_sku": "KIESEL-DISPERSION-BASED-MOISTURE-BARRIER-PRIMER-",
+    "variant_name": "Dispersion Based Moisture Barrier Primer 1",
+    "sell_by": "unit",
+    "price_basis": "per_unit",
+    "cost": 32.89,
+    "accessory": true,
+    "group": "kiesel",
+    "packaging": null,
+    "attrs": {
+     "color": "Dispersion Based Moisture Barrier Primer 1"
+    },
+    "page": "kiesel"
+   }
+  ]
+ }
+]

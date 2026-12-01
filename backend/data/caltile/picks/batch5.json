@@ -1,0 +1,9 @@
+[
+{"id":"8a0db1a0-af1f-4fb2-95f8-36094b53193f","collection":"Stone Plan","bestIndex":6,"sceneIndices":[0,1,2,3,4,5],"noSwatch":false},
+{"id":"6922e668-d5db-4b36-842c-701cddb88003","collection":"Swing","bestIndex":1,"sceneIndices":[0,2,3,4,5,6],"noSwatch":true},
+{"id":"31e2b801-690d-4ab4-a517-075c86966797","collection":"Taj Mahal","bestIndex":3,"sceneIndices":[0,1,2],"noSwatch":false},
+{"id":"465906f5-7c1c-458f-8e97-4328b6d0ec60","collection":"Taj Mahal","bestIndex":3,"sceneIndices":[0,1,2],"noSwatch":false},
+{"id":"98b30dc2-4702-4bb6-895a-08df994e8d06","collection":"Tempo","bestIndex":6,"sceneIndices":[0,1,2,3,4],"noSwatch":false},
+{"id":"27153ae5-6171-419e-ba5b-c5034355f93d","collection":"Tineo","bestIndex":2,"sceneIndices":[0],"noSwatch":false},
+{"id":"69eddb29-5544-419b-8e8e-899bbfbe0ccc","collection":"Tracks","bestIndex":5,"sceneIndices":[0,1,2,3,4],"noSwatch":false}
+]

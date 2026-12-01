@@ -1,0 +1,13 @@
+[
+{"id":"d812a0ba-a684-4a3e-bf6f-808c7d2d0a0b","collection":"Materia","bestIndex":5,"sceneIndices":[0,1],"noSwatch":false},
+{"id":"d12e9672-257b-470a-b940-dfb5b5d147dd","collection":"Minerali / Cementi","bestIndex":6,"sceneIndices":[0,1,2],"noSwatch":false},
+{"id":"4e43efc4-a859-4e60-b191-0efd4aac95b2","collection":"Navona","bestIndex":1,"sceneIndices":[0],"noSwatch":false},
+{"id":"4b6e9c3e-c885-45de-892c-4f32f00333ed","collection":"Nero Ardi","bestIndex":3,"sceneIndices":[0,1,2],"noSwatch":false},
+{"id":"d6933e6a-b4d9-4cbf-9c39-485b73459ff1","collection":"Noble Stone","bestIndex":4,"sceneIndices":[0,1,2,3],"noSwatch":false},
+{"id":"fc1881bf-dc1f-4031-918b-570579522988","collection":"Ostuni","bestIndex":0,"sceneIndices":[1,2,3,4,5,6],"noSwatch":true},
+{"id":"f784d76d-c57b-4721-82e6-1d00f57fe34c","collection":"Penny Round","bestIndex":5,"sceneIndices":[0,1,2,3],"noSwatch":false},
+{"id":"82d21141-93af-4e3c-830f-ee0cb11c2619","collection":"Persia","bestIndex":1,"sceneIndices":[0],"noSwatch":false},
+{"id":"b4a83e10-59f3-478a-9995-963598c9c75c","collection":"Persia","bestIndex":1,"sceneIndices":[0],"noSwatch":false},
+{"id":"07e64999-1324-42a3-be5b-c887120fccb2","collection":"Plant","bestIndex":4,"sceneIndices":[0,1,2],"noSwatch":false},
+{"id":"e5f011cc-d148-459c-b844-4100c0b5d926","collection":"Rovere","bestIndex":3,"sceneIndices":[0,1,2,4,5,6],"noSwatch":true}
+]

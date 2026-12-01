@@ -1,0 +1,13 @@
+[
+{"id":"976c2095-a055-4b9d-858a-4076f5873ec6","collection":"Kauri","bestIndex":5,"sceneIndices":[0,1,2,3],"noSwatch":false},
+{"id":"909e7e08-c1dd-4455-aa8e-a68337d50c50","collection":"Kezma","bestIndex":1,"sceneIndices":[0],"noSwatch":false},
+{"id":"3c27c18c-392c-4d6c-9936-c4551eb2bbe0","collection":"Kezma","bestIndex":1,"sceneIndices":[0],"noSwatch":false},
+{"id":"ada9257b-56f0-4e35-9711-3709612767ff","collection":"Le Crete","bestIndex":4,"sceneIndices":[0,2,5,6],"noSwatch":false},
+{"id":"3eb3cb1e-1312-4196-ba51-a40fb5d2bbbf","collection":"Le Crete","bestIndex":4,"sceneIndices":[0,2,5,6],"noSwatch":false},
+{"id":"eb0ae2d7-0230-450a-a97c-c23baa760bf0","collection":"Lienzo","bestIndex":3,"sceneIndices":[0],"noSwatch":false},
+{"id":"e951108d-74c0-4d52-994e-0f292531aca7","collection":"Limestone","bestIndex":3,"sceneIndices":[0,1],"noSwatch":false},
+{"id":"321a0aa0-80f4-4251-8eaa-3daff4643c1a","collection":"Lithos","bestIndex":1,"sceneIndices":[0],"noSwatch":true},
+{"id":"67456851-1678-48f7-a6da-9ef6ed255398","collection":"Lithos","bestIndex":1,"sceneIndices":[0],"noSwatch":true},
+{"id":"41623d8e-6ce2-4146-b30b-7f7bd2842938","collection":"Living","bestIndex":6,"sceneIndices":[0,1,2,3,4],"noSwatch":false},
+{"id":"6966e3ef-a7b5-424e-80a0-e824ee6f0669","collection":"Marbleous","bestIndex":6,"sceneIndices":[0,1,2,3,4],"noSwatch":false}
+]
