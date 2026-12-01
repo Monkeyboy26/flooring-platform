@@ -8,8 +8,8 @@
 // internally only: in the vendor notes and ctc-maker-map.json.
 //
 // Modeling (CTC rows carry NO vendor item codes -> we synthesize stable ones):
-//   - Field tile  "$ x S/F"       -> sell_by=unit, per_sqft, sqft_per_box from
-//                                     the block's packaging text (size-aware).
+//   - Field tile  "$ x S/F"       -> sell_by=box (unit if single-piece), per_sqft,
+//                                     sqft_per_box from the block's packaging text.
 //   - Mosaics     "$ x sheet"/"S/F + MOSAIC" -> per_unit (sheet) / per_sqft,
 //                                     coverage from the sheet size (1 sf default).
 //   - Trim pieces "$ x EA|PC|X PIECE" -> per_unit, variant_type=accessory,
@@ -194,9 +194,14 @@ function catOf(group, material) {
   if (group === 'trim') return 'trim-accessories';
   return material === 'Ceramic' ? 'ceramic-tile' : 'porcelain-tile';
 }
+// edge-trim pieces are always sold per piece, whatever unit the vendor sheet
+// prints — CTC labeled Altea's "Sky Edgestick (JOLLY)" as S/F, which otherwise
+// mis-classifies it as a per-sqft field tile.
+const TRIM_NAME_RE = /\b(jolly|edgestick|quarter\s*round|bullnose|pencil|liner|listello|chair\s*rail|cove\s*base)\b/i;
 function groupOf(unit, name, size) {
   const u = unit.toLowerCase();
   if (/slab/.test(u)) return 'slab';
+  if (TRIM_NAME_RE.test(name)) return 'trim';
   if (/sheet/.test(u)) return 'mosaic';
   if (/\bea\b|\bea\.|\bpc\b|piece/.test(u)) return 'trim';
   if (/\bmosaic\b/i.test(name)) return 'mosaic';
@@ -288,7 +293,12 @@ function addRow(block, row, colorOverride) {
   const vendor_sku = codeBits.toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 48);
 
   p.skus.push({
-    vendor_sku, variant_name: variant, sell_by: 'unit', price_basis: basis, cost: price,
+    // Carton-packed per-sqft tile sells by the box; sell_by=unit + per_sqft is
+    // reserved for true per-piece stone (sqft_per_box = ONE piece's area) —
+    // otherwise the rep/storefront per-piece display shows the carton price as "/pc".
+    vendor_sku, variant_name: variant,
+    sell_by: (basis === 'per_sqft' && (pieces || 1) > 1) ? 'box' : 'unit',
+    price_basis: basis, cost: price,
     accessory, group,
     packaging: sqft ? { sqft_per_box: +sqft, pieces_per_box: pieces || 1 } : null,
     attrs: {
