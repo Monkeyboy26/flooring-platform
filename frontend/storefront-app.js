@@ -7322,8 +7322,11 @@
       });
       const _sizeFollowsSubLine = _subLineSizes.size > 1 && [..._subLineSizes.values()].every((set) => set.size === 1);
       const _attrlessOwnVariants = !(sku.attributes || []).length && mainSiblings.length > 0 && mainSiblings.every((s) => !(s.attributes || []).length);
+      const _hasSizeAttrAxis = new Set(
+        [sku, ...mainSiblings].map((s) => (s.attributes || []).find((a) => a.slug === "size")).filter(Boolean).map((a) => a.value)
+      ).size > 1;
       let sibSizeItems = [];
-      if (mainSiblings.length > 0 && !showSizePills && !_isSlabVariant && !_sizeFollowsSubLine && !_attrlessOwnVariants) {
+      if (mainSiblings.length > 0 && !showSizePills && !_isSlabVariant && !_sizeFollowsSubLine && !_attrlessOwnVariants && !_hasSizeAttrAxis) {
         const _getWidthRaw = (attrs) => {
           const ol = (attrs || []).find((a) => a.slug === "overall_length");
           if (ol) return ol.value;

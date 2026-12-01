@@ -1,10 +1,10 @@
-const CACHE_NAME = 'roma-v553';
+const CACHE_NAME = 'roma-v554';
 const IMAGE_CACHE = 'roma-images-v9';
 const IMAGE_CACHE_LIMIT = 2000;
 const SHELL_ASSETS = [
   '/storefront.html',
   '/storefront.css?v=213',
-  '/storefront-app.js?v=707',
+  '/storefront-app.js?v=708',
   // Self-hosted React — precached so the SPA boots offline-first and never
   // depends on a third-party CDN being reachable (see storefront.html).
   '/vendor/react-18.3.1.production.min.js',

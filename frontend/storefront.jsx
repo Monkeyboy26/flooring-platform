@@ -10002,8 +10002,22 @@
                 const _attrlessOwnVariants = !(sku.attributes || []).length
                   && mainSiblings.length > 0
                   && mainSiblings.every(s => !(s.attributes || []).length);
+                // When the product already carries a real multi-value `size` attribute
+                // axis (tile sold in several WxH formats — CTC Bibulca 12x24/24x24/4x12/
+                // 7x8), the Size pills come from attrSizeItems below and the Color row
+                // from colorItems above. The width heuristic must NOT run: it reads the
+                // first tile dimension ("12" of 12x24) as a bogus width axis and, because
+                // tile variant_names are "Color, WxH", its _extractColor grabs the SIZE
+                // after the last comma instead of the color — emptying and clearing the
+                // whole Color row. Mirrors/bath accessories (the heuristic's real target)
+                // encode size in a width attr / bare variant_name, not a size attribute.
+                const _hasSizeAttrAxis = new Set(
+                  [sku, ...mainSiblings]
+                    .map(s => (s.attributes || []).find(a => a.slug === 'size'))
+                    .filter(Boolean).map(a => a.value)
+                ).size > 1;
                 let sibSizeItems = [];
-                if (mainSiblings.length > 0 && !showSizePills && !_isSlabVariant && !_sizeFollowsSubLine && !_attrlessOwnVariants) {
+                if (mainSiblings.length > 0 && !showSizePills && !_isSlabVariant && !_sizeFollowsSubLine && !_attrlessOwnVariants && !_hasSizeAttrAxis) {
                   const _getWidthRaw = (attrs) => { const ol = (attrs || []).find(a => a.slug === 'overall_length'); if (ol) return ol.value; const wa = (attrs || []).find(a => a.slug === 'width'); return wa ? wa.value : null; };
                   const _getWidthNum = (attrs, vn) => { const raw = _getWidthRaw(attrs); if (raw) return parseFractionalInches(raw); const m = (vn || '').match(/\b(\d+(?:[-\s]\d+\/\d+)?\.?\d*)\s*["″]/); return m ? parseFractionalInches(m[1]) : null; };
                   const _getSize = (attrs) => { const sa = (attrs || []).find(a => a.slug === 'size'); return sa ? sa.value : null; };
