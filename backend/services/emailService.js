@@ -569,6 +569,49 @@ export async function sendNewOrderStaffAlert(order) {
 }
 
 /**
+ * Staff alert for a new (or re-opened) trade application — fires on all three
+ * application paths (register, register/enhanced, retail trade-upgrade) so a
+ * pending application never sits unseen in the rep decide queue.
+ */
+export async function sendNewTradeApplicationAlert(app) {
+  if (!transporter) {
+    console.log(`[Email] Skipping trade-application alert for ${app.email} — SMTP not configured`);
+    return;
+  }
+  try {
+    const toAddress = process.env.TRADE_NOTIFY_EMAIL || 'Sales@romaflooringdesigns.com';
+    const row = (label, val) => val ? `<tr><td style="padding:4px 12px 4px 0;color:#78716c;white-space:nowrap;">${label}</td><td style="padding:4px 0;color:#44403c;">${val}</td></tr>` : '';
+    const html = `
+      <div style="font-family:Inter,Arial,sans-serif;max-width:560px;">
+        <h2 style="color:#1c1917;margin:0 0 4px;">New trade application</h2>
+        <p style="font-size:20px;margin:0 0 16px;color:#1c1917;"><strong>${app.company_name || 'Unknown company'}</strong></p>
+        <table style="border-collapse:collapse;font-size:14px;">
+          ${row('Contact', app.contact_name)}
+          ${row('Email', app.email)}
+          ${row('Phone', app.phone)}
+          ${row('Type', app.business_type)}
+          ${row('License', app.contractor_license)}
+          ${row('City', [app.city, app.state].filter(Boolean).join(', '))}
+          ${row('Via', app.created_via)}
+        </table>
+        <p style="margin:20px 0 0;">
+          <a href="https://romaflooringdesigns.com/rep" style="color:#8a6d3b;">Review in rep dashboard</a>
+        </p>
+      </div>`;
+    await deliver({
+      from: `"${BRAND_NAME}" <${SMTP_FROM}>`,
+      to: toAddress,
+      replyTo: app.email || undefined,
+      subject: `New trade application — ${app.company_name || app.email}`,
+      html
+    });
+    console.log(`[Email] Trade-application alert sent to ${toAddress} for ${app.email}`);
+  } catch (err) {
+    console.error(`[Email] Failed to send trade-application alert for ${app.email}:`, err.message);
+  }
+}
+
+/**
  * Fulfillment watchdog digest — one email listing every order whose
  * tracking/fulfillment step is overdue (see lib/fulfillmentWatchdog.js).
  * Sent by the daily cron only when something is actually overdue, so an

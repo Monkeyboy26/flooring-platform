@@ -9,7 +9,7 @@ import cron from 'node-cron';
 import fs from 'fs';
 import path from 'path';
 import dns from 'dns';
-import { sendOrderConfirmation, sendQuoteSent, sendCreditMemoIssued, sendOrderStatusUpdate, sendTradeApproval, sendTradeDenial, sendTierPromotion, send2FACode, sendInstallationInquiryNotification, sendInstallationInquiryConfirmation, sendProductInquiryNotification, sendProductInquiryConfirmation, sendNewProductInquiryRepAlert, sendPasswordReset, sendStaffPasswordReset, sendStaffInvite, sendPurchaseOrderToVendor, sendPaymentRequest, sendPaymentReceived, sendVisitRecap, sendSampleRequestShipped, sendSampleRequestReady, sendScraperFailure, sendStockAlert, sendInvoiceSent, sendInvoiceReminder, sendSampleRequestToVendor, sendSampleShippingPayment, sendWelcomeSetPassword, sendOrderInvoiceEmail, sendEstimateSent, sendEstimateAccepted, sendProductShare, sendScraperHealthCheck, sendWeeklyTrafficReport, sendBankTransferAwaitingEmail, sendNewOrderStaffAlert, sendNewOrderRepAlert, sendNewSampleRequestRepAlert, sendNewInstallInquiryRepAlert, sendMaterialRelease, sendInstallScheduled, sendInstallComplete, sendEmailChangeConfirm, sendEmailChangeNotice, sendWelcomeCustomer, sendQualityDiffAlert, sendFulfillmentDigest, SCRAPER_ALERT_ADDR } from './services/emailService.js';
+import { sendOrderConfirmation, sendQuoteSent, sendCreditMemoIssued, sendOrderStatusUpdate, sendTradeApproval, sendTradeDenial, sendTierPromotion, send2FACode, sendInstallationInquiryNotification, sendInstallationInquiryConfirmation, sendProductInquiryNotification, sendProductInquiryConfirmation, sendNewProductInquiryRepAlert, sendPasswordReset, sendStaffPasswordReset, sendStaffInvite, sendPurchaseOrderToVendor, sendPaymentRequest, sendPaymentReceived, sendVisitRecap, sendSampleRequestShipped, sendSampleRequestReady, sendScraperFailure, sendStockAlert, sendInvoiceSent, sendInvoiceReminder, sendSampleRequestToVendor, sendSampleShippingPayment, sendWelcomeSetPassword, sendOrderInvoiceEmail, sendEstimateSent, sendEstimateAccepted, sendProductShare, sendScraperHealthCheck, sendWeeklyTrafficReport, sendBankTransferAwaitingEmail, sendNewOrderStaffAlert, sendNewTradeApplicationAlert, sendNewOrderRepAlert, sendNewSampleRequestRepAlert, sendNewInstallInquiryRepAlert, sendMaterialRelease, sendInstallScheduled, sendInstallComplete, sendEmailChangeConfirm, sendEmailChangeNotice, sendWelcomeCustomer, sendQualityDiffAlert, sendFulfillmentDigest, SCRAPER_ALERT_ADDR } from './services/emailService.js';
 import { sendOrderStatusSms } from './services/orderSmsService.js';
 import { queueReviewRequest, processDueReviewRequests, recordRating, saveFeedback, recordPublicClick, getByToken as getReviewByToken, reviewsEnabled, autoReviewEnabled, sendTestReviewRequest, saveFirstPartyReview, listFirstPartyReviews, setReviewPublished, MIN_PUBLIC_RATING } from './services/reviewService.js';
 import { queueTradeInvite, processDueTradeInvites, tradeInvitesEnabled, autoTradeInviteEnabled, computeOrderTradeSavings } from './services/tradeInviteService.js';
@@ -14479,6 +14479,7 @@ app.post('/api/trade/register', registrationLimiter, async (req, res) => {
     // the retail-exists guard above means there's no retail rep to inherit).
     await assignRepForStorefront(pool, { trade_customer_id: ins.rows[0].id, customer_email: email, reason: 'Auto-assigned on trade registration' });
 
+    setImmediate(() => sendNewTradeApplicationAlert({ email, company_name, contact_name, phone, created_via: 'trade_register' }));
     res.json({ success: true, message: 'Registration submitted. Your account is pending approval.' });
   } catch (err) {
     if (err.code === '23505') {
@@ -14736,6 +14737,7 @@ app.post('/api/trade/register/enhanced', registrationLimiter, async (req, res) =
     await assignRepForStorefront(client, { trade_customer_id: customerId, customer_email: email, reason: 'Auto-assigned on trade registration' });
 
     await client.query('COMMIT');
+    setImmediate(() => sendNewTradeApplicationAlert({ email, company_name, contact_name, phone, business_type, contractor_license, city, state, created_via: 'trade_register_enhanced' }));
     res.json({ success: true, message: 'Registration submitted. Your account is pending approval.' });
   } catch (err) {
     await client.query('ROLLBACK');
@@ -14832,6 +14834,7 @@ app.post('/api/customer/trade-upgrade', customerAuth, async (req, res) => {
 
     await client.query('COMMIT');
     await logAudit(null, 'trade.upgrade_requested', 'trade_customers', tradeId, { customer_id: cust.id, email: cust.email }, req.ip);
+    setImmediate(() => sendNewTradeApplicationAlert({ email: cust.email, company_name, contact_name: contactName, phone: usePhone, business_type, contractor_license, city, state, created_via: 'retail_upgrade' }));
     res.json({ success: true, status: 'pending', message: 'Your trade application has been submitted for review.' });
   } catch (err) {
     await client.query('ROLLBACK');
