@@ -30050,7 +30050,7 @@ async function settleDeferredCheckout(session) {
       if (ord.rows.length) {
         const items = await pool.query('SELECT * FROM order_items WHERE order_id = $1', [orderId]);
         await enrichItemsForNaming(items.rows);
-        const eo = { ...ord.rows[0], items: items.rows };
+        const eo = { ...ord.rows[0], items: items.rows, show_payment_summary: true };
         await attachRep(eo);
         setImmediate(() => sendOrderConfirmation(eo).catch(err => console.error('[Checkout] order confirmation error:', err.message)));
         setImmediate(() => sendNewOrderStaffAlert(eo));
@@ -30131,7 +30131,9 @@ app.post('/api/rep/estimates/:id/convert-to-order', repAuth, async (req, res) =>
 
     // Fire-and-forget: order confirmation email to the customer, same as the
     // storefront/rep order-create paths (the convert path previously skipped it).
-    const emailOrder = { ...order, items: orderItems.rows };
+    // show_payment_summary: conversions collect a deposit (or start on terms), so
+    // the email shows amount paid + balance due.
+    const emailOrder = { ...order, items: orderItems.rows, show_payment_summary: true };
     setImmediate(async () => { await attachRep(emailOrder); sendOrderConfirmation(emailOrder).catch(err => console.error('[Email] convert order confirmation error:', err.message)); });
   } catch (err) {
     await client.query('ROLLBACK');
@@ -30412,7 +30414,7 @@ app.post('/api/estimate-view/:token/approve', async (req, res) => {
         AND sa_sz.attribute_id = (SELECT id FROM attributes WHERE slug = 'size' LIMIT 1)
       WHERE oi.order_id = $1`, [order.id]);
     await enrichItemsForNaming(orderItems.rows);
-    const emailOrder = { ...order, items: orderItems.rows };
+    const emailOrder = { ...order, items: orderItems.rows, show_payment_summary: true };
     setImmediate(async () => { await attachRep(emailOrder); sendOrderConfirmation(emailOrder).catch(err => console.error('[Email] estimate approve confirmation error:', err.message)); });
 
     res.json({ status: 'approved', order_number: order.order_number });

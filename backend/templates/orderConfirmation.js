@@ -66,6 +66,29 @@ export function generateOrderConfirmationHTML(orderData) {
   // Product freight is not charged at order time — a rep quotes it after the order
   // and bills it separately. Only pickup ($0) and sample shipping affect the paid total.
   const freightValue = isPickup ? 'Free' : 'Quoted separately';
+
+  // Payment summary — estimate/quote conversion paths pass show_payment_summary
+  // so the customer sees the deposit collected and the balance still due.
+  // Storefront orders (paid in full at checkout) don't set it and are unchanged.
+  const paid = parseFloat(orderData.amount_paid || 0);
+  const balanceDue = Math.max(0, parseFloat((parseFloat(total || 0) - paid).toFixed(2)));
+  const paymentRows = !orderData.show_payment_summary ? '' : (balanceDue > 0.01 ? `
+      ${paid > 0.01 ? `<tr>
+        <td style="padding:10px 0 0;font-family:${SANS};font-size:14px;color:${T.body};">Paid</td>
+        <td align="right" style="padding:10px 0 0;font-family:${SANS};font-size:14px;color:${T.ink};">&minus;${money(paid)}</td>
+      </tr>` : ''}
+      <tr>
+        <td style="padding:8px 0 0;font-family:${MONO};font-size:11px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:${T.ink};">Balance due</td>
+        <td align="right" style="padding:8px 0 0;font-family:${SERIF};font-size:20px;font-weight:300;letter-spacing:-0.01em;color:${T.ink};white-space:nowrap;">${money(balanceDue)}</td>
+      </tr>
+      <tr>
+        <td colspan="2" style="padding:6px 0 0;font-family:${SANS};font-size:12px;line-height:1.4;color:${T.muted};">Nothing to do right now &mdash; we&rsquo;ll send a secure payment link when the balance is due.</td>
+      </tr>` : `
+      <tr>
+        <td style="padding:10px 0 0;font-family:${MONO};font-size:11px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:${T.ink};">Paid in full</td>
+        <td align="right" style="padding:10px 0 0;font-family:${SANS};font-size:14px;color:${T.ink};">${money(paid)}</td>
+      </tr>`);
+
   const totalsSection = `
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
       <tr>
@@ -88,6 +111,7 @@ export function generateOrderConfirmationHTML(orderData) {
         <td style="padding:12px 0 0;border-top:2px solid ${T.ink};font-family:${MONO};font-size:11px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:${T.ink};">Total</td>
         <td align="right" style="padding:12px 0 0;border-top:2px solid ${T.ink};font-family:${SERIF};font-size:24px;font-weight:300;letter-spacing:-0.01em;color:${T.ink};">${money(total)}</td>
       </tr>
+      ${paymentRows}
     </table>`;
 
   const nextSteps = isPickup
