@@ -33,10 +33,18 @@ export function generateOrderConfirmationHTML(orderData) {
       ? ` <span style="display:inline-block;padding:2px 7px;background:${T.warm};border:1px solid ${T.border};font-family:${MONO};font-size:9px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:${T.ink};vertical-align:2px;">Sample</span>`
       : '';
 
+    // Labor lines carry the scope of work in description (multi-line) — show it
+    // so the customer sees what the installation covers, with <br> line breaks
+    // (email clients don't reliably honor white-space:pre-line).
+    const laborScope = isLabor && (item.description || '').trim()
+      ? `<p style="margin:5px 0 0;font-family:${SANS};font-size:12px;line-height:1.5;color:${T.muted};">${esc(item.description.trim()).replace(/\r?\n/g, '<br>')}</p>`
+      : '';
+
     return `<tr>
       <td style="padding:14px 14px 14px 0;${i < items.length - 1 ? `border-bottom:1px solid ${T.border};` : ''}">
         ${brand ? `<p style="margin:0 0 3px;font-family:${MONO};font-size:10px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:${T.muted};">${brand}</p>` : ''}
         <p style="margin:0;font-family:${SERIF};font-size:17px;line-height:1.2;letter-spacing:-0.01em;color:${T.ink};">${name}${sampleBadge}</p>
+        ${laborScope}
         ${skuText ? `<p style="margin:3px 0 0;font-family:${MONO};font-size:10px;font-weight:500;letter-spacing:0.16em;text-transform:uppercase;color:${T.muted};">${skuText}</p>` : ''}
         <p style="margin:4px 0 0;font-family:${MONO};font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:${T.ink};">${qty}</p>
       </td>
