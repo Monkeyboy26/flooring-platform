@@ -12,6 +12,13 @@
  * returns the full LVT quantity (and empty AvailableItems for soft surface),
  * so SF-basis quantities are re-queried there.
  *
+ * UPDATE (confirmed live 2026-12-03): EF removed availability from PriceInquiry
+ * around late Aug 2026 — SY items return prices with no AvailableQuantity at
+ * all, and SF/hard-surface items return a completely empty body. InventoryInquiry
+ * is unchanged (full-precision SF quantities, empty for soft surface). Box goods
+ * (sell_by='box') therefore ALWAYS get an InventoryInquiry call now, regardless
+ * of what PriceInquiry returns.
+ *
  * Actual XML response format (from live testing):
  *   <AvailableItem>
  *     <AvailableQuantity>145.75</AvailableQuantity>  (or "NA" or empty)
@@ -406,17 +413,21 @@ export async function run(pool, job, source) {
           if (errCount <= 20) {
             await addJobError(pool, job.id, { message: `Error for ${vendorSku}: ${result.error}` });
           }
-        } else if (!result.available || result.items.length === 0) {
-          noDataCount++;
         } else {
+          if (!result.available || result.items.length === 0) {
+            noDataCount++;
+          }
+
           // ── Process inventory ──
           // Find the best inventory entry (prefer Roll over Cut for broadloom).
           // SY quantities are trusted as-is; SF quantities are single-character
           // truncated garbage, so any SF entry triggers an InventoryInquiry
-          // follow-up for the real number.
+          // follow-up for the real number. Since ~Aug 2026 PriceInquiry returns
+          // no quantities at all (and an empty body for hard surface), so box
+          // goods always re-query InventoryInquiry — the only remaining source.
           let bestQty = null;
           let rollMinSqft = null;
-          let needsInventoryInquiry = false;
+          let needsInventoryInquiry = sku.sell_by === 'box';
 
           for (const item of result.items) {
             if (item.qty !== null && item.qty > 0) {
@@ -441,6 +452,7 @@ export async function run(pool, job, source) {
             const inv = await inventoryInquiry(baseUrl, cfg, vendorSku, agent);
             for (const item of inv.items) {
               if (item.qty !== null && item.qty > 0) {
+                inventoryDataFound++;
                 const qtySqft = item.uom === 'SY' ? Math.round(item.qty * 9) : Math.round(item.qty);
                 if (bestQty === null || qtySqft > bestQty) bestQty = qtySqft;
               }
