@@ -9,9 +9,9 @@
 //                                  from "(1 Sheet = X Sq. Ft.)" when stated else 1.0
 //   - Moldings/Borders "In.Ft." -> sell_by=unit, per_unit, variant_type=accessory
 //                                  (12" pieces: price/ln.ft == price/piece)
-//   - Checkers "Box N PC each (X Sq.ft.)" -> per_sqft, sqft_per_box=X,
+//   - Checkers "Box N PC each (X Sq.ft.)" -> sell_by=box, per_sqft, sqft_per_box=X,
 //                                  pieces_per_box=2N (N pieces of EACH color)
-//   - Porcelain "Box (X SF)"    -> per_sqft, sqft_per_box=X
+//   - Porcelain "Box (X SF)"    -> sell_by=box, per_sqft, sqft_per_box=X
 //   - "Piece(s)"                -> per_unit (+ sqft coverage when stated)
 //   Retail routes through base.js upsertPricing (retail=2x in -> 1.70x keystone
 //   + charm + margin floors), same as BCS/Tarkett/Icon onboards.
@@ -250,12 +250,25 @@ for (const r of rows) {
     if (r.size && r.size !== '-') bits.push(r.size);
     if (r.finish) bits.push(r.finish);
   }
-  const variant = bits.join(', ') || r.item_code;
+  // Scrub PDF-parser artifacts: wrapped finish cells glue the NEXT row's
+  // fragment onto this one ("Straight-EdgedUnfilled,"), tokens keep trailing
+  // commas ("Polished Thassos,"), and the Description column's leading dash
+  // survives the join (", - (Vein-cut…)"). See quality rule name-artifacts,
+  // swept 2026-12-04.
+  const scrub = (v) => v
+    .replace(/Straight-EdgedUnfilled,/g, 'Straight-Edged')
+    .replace(/,\s*,/g, ',')
+    .replace(/, - \(/g, ' (')
+    .replace(/[,\s]+$/, '');
+  const variant = scrub(bits.join(', ')) || r.item_code;
 
   p.skus.push({
     vendor_sku: r.item_code,
     variant_name: variant,
-    sell_by: 'unit',
+    // Carton-packed per-sqft rows (Checkers/Porcelain "Box" lines) sell by the
+    // box; sell_by=unit + per_sqft stays reserved for per-piece stone where
+    // sqft_per_box = ONE piece's area (else the UI shows carton price as "/pc").
+    sell_by: (com.basis === 'per_sqft' && (com.pieces_per_box || 1) > 1) ? 'box' : 'unit',
     price_basis: com.basis,
     cost: r.price,
     accessory: !!com.accessory || group === 'trim',

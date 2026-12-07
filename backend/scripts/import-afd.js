@@ -2,8 +2,12 @@
 /**
  * Import American Flooring Distributor (AFD) — SPC rigid vinyl, glue-down LVT,
  * water-resistant laminate, acoustic wall panels, generic SPC trim, and
- * underlayment, from the "Metro Los Angeles Price List" (eff. 05/05/2025).
+ * underlayment, from the "Metro Los Angeles Price List" (eff. 07/01/2026;
+ * originally onboarded from the 05/05/2025 list — see
+ * data/afd/afd-apply-pricelist-2026-07.mjs for the delta that applied it).
  * MDF baseboard / casing / crown are intentionally EXCLUDED per the store owner.
+ * Items dropped from the current list carry status 'inactive' in catalog.json
+ * (the upsert propagates it); media only syncs under --with-media.
  *
  * AFD (3847 Capitol Ave, City of Industry, CA 90601 — orders@afdfloor.com) is
  * onboarded as its OWN vendor (code AFD).
@@ -40,18 +44,34 @@ let images = {};
 try { images = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'images.json'), 'utf8')); }
 catch { console.warn('! images.json not found — importing without photos'); }
 
-const RETAIL_MARKUP = 1.70;
-const keystone = (cost) => parseFloat((Math.round(cost * RETAIL_MARKUP / 0.05) * 0.05).toFixed(2));
+// Canonical covering retail: keystone 1.70 charm-rounded DOWN to a .x9 ending,
+// floored at (cost + $1.50 min margin) charm-rounded UP to a .x9 ending.
+// (The original nickel-round keystone predates the 2026-11 $1.50-floor sweep;
+// this formula reproduces every post-sweep AFD retail exactly.)
+const down9 = (c) => Math.floor((c + 1e-6 - 9) / 10) * 10 + 9;
+const up9 = (c) => Math.ceil((c - 1e-6 - 9) / 10) * 10 + 9;
+const keystone = (cost) => Math.max(down9(cost * 170), up9(cost * 100 + 150)) / 100;
+
+// Media is skipped by default: AFD product media now lives as locally-mirrored
+// files (/uploads/mirror/...) and afdfloor.com's collection pages have been
+// emptied, so a wipe + re-add from images.json would orphan the catalog photos.
+const WITH_MEDIA = process.argv.includes('--with-media');
 
 // ==================== Helpers (mirror import-pdi.js) ====================
 async function upsertVendor(v) {
+  // Resolve BY NAME: the DB vendor code was changed after onboarding
+  // ('AFD' → '628'), so an ON CONFLICT (code) upsert would mint a duplicate
+  // vendor and re-import the whole catalog under it.
+  const found = await pool.query('SELECT id FROM vendors WHERE name=$1 OR website=$2 LIMIT 1',
+    [v.name, v.website]);
+  if (found.rows.length) {
+    await pool.query('UPDATE vendors SET notes=$2, updated_at=CURRENT_TIMESTAMP WHERE id=$1',
+      [found.rows[0].id, v.notes]);
+    return found.rows[0].id;
+  }
   const res = await pool.query(`
     INSERT INTO vendors (name, code, website, email, phone, address, notes)
     VALUES ($1,$2,$3,$4,$5,$6,$7)
-    ON CONFLICT (code) DO UPDATE SET
-      name=EXCLUDED.name, website=EXCLUDED.website, email=COALESCE(EXCLUDED.email, vendors.email),
-      phone=COALESCE(EXCLUDED.phone, vendors.phone), address=COALESCE(EXCLUDED.address, vendors.address),
-      notes=EXCLUDED.notes, updated_at=CURRENT_TIMESTAMP
     RETURNING id
   `, [v.name, v.code, v.website, v.email, v.phone, v.address, v.notes]);
   return res.rows[0].id;
@@ -94,7 +114,9 @@ async function upsertPricing(skuId, cost, retail, basis) {
   await pool.query(`
     INSERT INTO pricing (sku_id, cost, retail_price, price_basis)
     VALUES ($1,$2,$3,$4)
-    ON CONFLICT (sku_id) DO UPDATE SET cost=EXCLUDED.cost, retail_price=EXCLUDED.retail_price, price_basis=EXCLUDED.price_basis
+    ON CONFLICT (sku_id) DO UPDATE SET cost=EXCLUDED.cost,
+      retail_price=CASE WHEN pricing.retail_locked THEN pricing.retail_price ELSE EXCLUDED.retail_price END,
+      price_basis=EXCLUDED.price_basis
   `, [skuId, cost, retail, basis]);
 }
 
@@ -147,10 +169,15 @@ function buildDescriptions(p) {
   const s = p.specs;
   const size = s.size;
   if (p.family === 'spc') {
+    // Texture / edge / pad / certification are optional — the 2026 Sierra
+    // collection has no published pad or finish specs.
     const short = `SPC rigid-core waterproof vinyl plank — ${size}, ${s.wear_layer} wear layer.`;
+    const finish = s.surface_texture && s.edge_type
+      ? `, ${s.surface_texture.toLowerCase()} and ${s.edge_type.toLowerCase()} edges` : '';
     const long = `AFD ${p.collection} ${p.name} — ${s.thickness} SPC rigid-core waterproof vinyl plank, ${size}, ` +
-      `with a ${s.wear_layer} wear layer, ${s.surface_texture.toLowerCase()} and ${s.edge_type.toLowerCase()} edges. ` +
-      `${s.underlayer}. ${s.installation_method} installation. 100% waterproof, FloorScore certified. ${p.sqft_box} sq ft per box.`;
+      `with a ${s.wear_layer} wear layer${finish}. ` +
+      `${s.underlayer ? s.underlayer + '. ' : ''}${s.installation_method} installation. ` +
+      `100% waterproof${s.certification ? ', FloorScore certified' : ''}. ${p.sqft_box} sq ft per box.`;
     return { short, long };
   }
   if (p.family === 'lvt') {
@@ -197,10 +224,12 @@ async function main() {
 
   // Re-run hygiene: wipe AFD product media so the primary/alternate relabel and
   // any swapped images take effect cleanly (media upsert keys on asset_type).
-  await pool.query(`
+  // Only under --with-media — the DB media URLs are locally-mirrored files now,
+  // not the images.json vendor URLs (see WITH_MEDIA note above).
+  if (WITH_MEDIA) await pool.query(`
     DELETE FROM media_assets WHERE product_id IN (
-      SELECT p.id FROM products p JOIN vendors v ON v.id=p.vendor_id WHERE v.code=$1)
-  `, [catalog.vendor.code]);
+      SELECT p.id FROM products p WHERE p.vendor_id=$1)
+  `, [vendorId]);
 
   // Helper: import one "item = product + single field SKU" record.
   async function importItem(p, { variantSuffix, withImages }) {
@@ -220,7 +249,7 @@ async function main() {
       sell_by: p.sell_by, status: p.status,
     });
     sku.is_new ? sNew++ : sUpd++;
-    if (['spc', 'lvt', 'laminate'].includes(p.family)) plankSkuIds.push(sku.id);
+    if (['spc', 'lvt', 'laminate'].includes(p.family) && p.status !== 'inactive') plankSkuIds.push(sku.id);
 
     await upsertPricing(sku.id, p.cost, keystone(p.cost), p.price_basis);
     if (p.sqft_box != null) await upsertPackaging(sku.id, p.sqft_box);
@@ -230,7 +259,7 @@ async function main() {
     await setAttr(sku.id, 'collection', p.collection);
     for (const [slug, val] of Object.entries(s)) await setAttr(sku.id, slug, val);
 
-    if (withImages) {
+    if (withImages && WITH_MEDIA) {
       const img = images[p.internal_sku];
       if (img && img.primary) {
         await upsertMedia(prod.id, img.primary, 'primary', 0);
@@ -269,7 +298,10 @@ async function main() {
       prod.is_new ? pNew++ : pUpd++;
       const sku = await upsertSku(prod.id, {
         vendor_sku: it.code, internal_sku: it.code,
-        variant_name: it.name, sell_by: 'unit',
+        // Single-SKU product: variant_name must stay NULL — echoing the product
+        // name doubles it everywhere it renders (quality rule variant-echoes-product).
+        // accessory_label carries the display name.
+        variant_name: null, sell_by: 'unit',
         variant_type: 'accessory', accessory_label: it.name,
       });
       sku.is_new ? sNew++ : sUpd++;
@@ -279,7 +311,7 @@ async function main() {
       accSkuIds.push(sku.id);
       // Accessory product photo (T-mould/reducer/etc. from the site's accessory
       // strip). The 2 foam underlayments have no site photo.
-      const aimg = images[it.code];
+      const aimg = WITH_MEDIA ? images[it.code] : null;
       if (aimg && aimg.primary) { await upsertMedia(prod.id, aimg.primary, 'primary', 0); mediaN++; }
       console.log(`  ${prod.is_new ? '+' : '~'} ${it.name} (${it.code}) — $${it.cost} → $${keystone(it.cost)}/ea${aimg && aimg.primary ? '' : '  [no photo]'}`);
     }
@@ -292,9 +324,9 @@ async function main() {
   // links first so re-runs prune cleanly.
   await pool.query(`
     DELETE FROM sku_accessories WHERE accessory_sku_id IN (
-      SELECT s.id FROM skus s JOIN products p ON p.id=s.product_id JOIN vendors v ON v.id=p.vendor_id
-      WHERE v.code=$1 AND COALESCE(s.variant_type,'')='accessory')
-  `, [catalog.vendor.code]);
+      SELECT s.id FROM skus s JOIN products p ON p.id=s.product_id
+      WHERE p.vendor_id=$1 AND COALESCE(s.variant_type,'')='accessory')
+  `, [vendorId]);
   let links = 0;
   for (const parentId of plankSkuIds) {
     let so = 0;

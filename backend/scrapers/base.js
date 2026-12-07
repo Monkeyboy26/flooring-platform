@@ -879,7 +879,14 @@ export async function upsertPricing(pool, sku_id, rawData, opts = {}) {
       -- EXCEPT they may never sit under the covering floor: GREATEST() lifts a
       -- locked price to cost+$1.50 (as a 9-ending) when a cost increase would put
       -- it under. $11 is null for non-covering/cost-less upserts (price preserved).
-      retail_price = CASE WHEN pricing.retail_locked THEN GREATEST(pricing.retail_price, COALESCE($11, 0::numeric)) ELSE COALESCE($3, pricing.retail_price) END,
+      -- Unlocked rows get the same floor lift: a COST-ONLY update (retail $3 null,
+      -- e.g. a vendor EDI price refresh) used to keep the stale retail untouched,
+      -- which is how 493 Daltile tiles ended up retailing below the 2026-11-13
+      -- cost increase. Incoming retail is already floored by priceRetail(), so
+      -- the GREATEST only bites on cost-only updates. Raise-only, never lowers.
+      retail_price = CASE WHEN pricing.retail_locked
+        THEN GREATEST(pricing.retail_price, COALESCE($11, 0::numeric))
+        ELSE GREATEST(COALESCE($3, pricing.retail_price), COALESCE($11, 0::numeric)) END,
       -- Basis only moves when the caller EXPLICITLY sends one — the old
       -- unconditional 'per_sqft' default re-clobbered manual basis fixes on every
       -- rescrape (e.g. per-piece accessories retagged per_unit). New rows default

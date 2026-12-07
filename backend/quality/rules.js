@@ -363,6 +363,13 @@ export const RULES = [
           -- area) is also legitimate here: piece price = rate × area at runtime
           AND NOT (s.sell_by = 'unit' AND pr.price_basis = 'per_sqft'
                    AND COALESCE(pk.pieces_per_box, 0) = 1 AND COALESCE(pk.sqft_per_box, 0) > 0)
+          -- loose small-format pieces in a real multi-piece carton (per-piece
+          -- area < 0.5 sqft) are NOT mesh sheets — they sell per box at the SF
+          -- price like field tile (owner 2026-09-05, Urbano Navy Mix; mirrors
+          -- base.js _looseSmallPiece in msi-unified)
+          AND NOT (s.sell_by = 'box' AND pr.price_basis = 'per_sqft'
+                   AND COALESCE(pk.pieces_per_box, 0) > 1 AND COALESCE(pk.sqft_per_box, 0) > 0
+                   AND pk.sqft_per_box / pk.pieces_per_box < 0.5)
       `, [vendorId, SHEET_SLUGS, TRIM_NAME_RE, VENEER_NAME_RE]);
       return rows.map(r => ({
         sku_id: r.sku_id, product_id: r.product_id, vendor_id: r.vendor_id,
