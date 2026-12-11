@@ -719,7 +719,11 @@ export async function run(pool, job, source) {
         skuMap.set(internalSku, { id: sku.id, internal_sku: internalSku, product_id: product.id });
 
         // ── Always: pricing + inventory ──
-        if (detail.pricing.price) {
+        // $1.00/sqft is Elysium's "price on request" sentinel, not a price — no
+        // tile costs exactly $1.00/sqft (quality rule placeholder-price). Skip it
+        // so the SKU stays call-for-pricing instead of a fake ~$2 retail.
+        const isPlaceholderPrice = detail.pricing.price === 1 && detail.pricing.per === 'sqft';
+        if (detail.pricing.price && !isPlaceholderPrice) {
           await upsertPricing(pool, sku.id, {
             cost: sheet.converted ? sheet.cost : detail.pricing.price,
             retail_price: sheet.converted ? sheet.retail_price : Math.round(detail.pricing.price * 2 * 100) / 100,

@@ -604,7 +604,11 @@ async function processShopifyProduct(pool, product, vendorId, priceMap, fuzzyMap
       ? normalizeSize(rawSizeOpt) : null;
     const { color, finish, pattern } = resolveAttrs(vendorSku, rawColor, rawFinish);
     const isOverride = !!ATTR_OVERRIDES[vendorSku];
-    const variantName = composeVariantName(color, finish, sizeNorm, pattern);
+    // Drop a color that just repeats the product title ("Calacatta — Calacatta,
+    // Matte, 24x24" displays doubled; quality rule variant-echoes-product). The
+    // color attr itself still stores it below.
+    const variantColor = color && color.trim().toLowerCase() === title.trim().toLowerCase() ? null : color;
+    const variantName = composeVariantName(variantColor, finish, sizeNorm, pattern);
 
     let sellBy = plData?.sellBy || (isMosaic ? 'unit' : 'box');
     let priceBasis = plData?.priceBasis || (isMosaic ? 'per_unit' : 'per_sqft');

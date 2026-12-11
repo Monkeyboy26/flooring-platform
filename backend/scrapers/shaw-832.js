@@ -972,7 +972,14 @@ async function findRemote832Files(sftp, log) {
 
 function makeInternalSku(vendorSku, productName) {
   if (vendorSku) {
-    return vendorSku.toUpperCase().startsWith('SHAW-') ? vendorSku : `SHAW-${vendorSku}`;
+    // Strip whitespace from the key: the feed drifted from "5534V00769" to
+    // "5534V 00769" (style + space + color), and the spaced key stopped matching
+    // the existing internal_sku rows — the 2026-11-10 run minted 6,259 duplicate
+    // SKUs with no pricing while the discontinue pass deactivated the priced
+    // originals (swapped back 2026-12-10). Keying on the compact form matches
+    // both eras of the feed.
+    const compact = vendorSku.replace(/\s+/g, '');
+    return compact.toUpperCase().startsWith('SHAW-') ? compact : `SHAW-${compact}`;
   }
   const slug = (productName || 'UNKNOWN').toUpperCase().replace(/[^A-Z0-9]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 30);
   return `SHAW-${slug}`;

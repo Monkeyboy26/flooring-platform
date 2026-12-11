@@ -19,11 +19,22 @@ const require = createRequire(import.meta.url);
 const { Client: FtpClient } = require('basic-ftp');
 
 import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
 import {
   appendLog, addJobError,
   upsertProduct, upsertSku,
   upsertSkuAttribute, upsertPackaging, upsertPricing,
 } from './base.js';
+
+// Authoritative carton packaging per vendor SKU (same ref msi-unified uses).
+// The 832's MEA SU + PO4 fallback can leave a per-PIECE area in sqft_per_box —
+// the carton-coverage-per-piece class (376 SKUs on prod, swept 2026-12-10).
+const __832dirname = path.dirname(fileURLToPath(import.meta.url));
+let PACKAGING_REF = {};
+try {
+  PACKAGING_REF = JSON.parse(fs.readFileSync(path.join(__832dirname, '../data/msi/carton-packaging.json'), 'utf-8')).items || {};
+} catch { /* ref file optional — corrections simply don't apply */ }
 
 // ---------------------------------------------------------------------------
 // Constants
@@ -560,34 +571,44 @@ function finalizeItem(item) {
     }
   }
 
-  // MEA SU (surface area per unit) → sqft_per_box
+  // MEA SU → per-piece surface area (NOT per-box; mirrors msi-unified) —
+  // storing SU directly as sqft_per_box is the carton-coverage-per-piece leak
+  let sqftPerPiece = null;
   const surfMea = item.measurements.find(m => m.qualifier === 'SU');
   if (surfMea && surfMea.value) {
     const suUom = (surfMea.unit_of_measure || '').toUpperCase();
     if (suUom === 'SF' || suUom === 'FT2') {
-      item.sqft_per_box = surfMea.value;
+      sqftPerPiece = surfMea.value;
       if (!item.sell_by) item.sell_by = 'box';
     } else if (suUom === 'SY') {
-      item.sqft_per_box = surfMea.value * 9;
+      sqftPerPiece = surfMea.value * 9;
       if (!item.sell_by) item.sell_by = 'box';
     } else if (suUom === 'EA') {
       if (!item.sell_by) item.sell_by = 'unit';
     }
   }
 
-  // Packaging (PO4)
+  // Packaging (PO4) — size_per_pack is the authoritative per-box sqft
   if (item.packaging) {
     const uom = (item.packaging.unit_of_measure || '').toUpperCase();
-    if (!item.sqft_per_box) {
-      if (uom === 'SF' || uom === 'FT2') { item.sqft_per_box = item.packaging.size_per_pack; if (!item.sell_by) item.sell_by = 'box'; }
-      else if (uom === 'SY') { item.sqft_per_box = item.packaging.size_per_pack * 9; if (!item.sell_by) item.sell_by = 'box'; }
-      else if (uom === 'EA' || uom === 'PC') { if (!item.sell_by) item.sell_by = 'unit'; }
-      else if (uom === 'LF') { if (!item.sell_by) item.sell_by = 'unit'; }
-      else if (item.packaging.size_per_pack) { item.sqft_per_box = item.packaging.size_per_pack; if (!item.sell_by) item.sell_by = 'box'; }
-    }
+    if (uom === 'SF' || uom === 'FT2') { item.sqft_per_box = item.packaging.size_per_pack; if (!item.sell_by) item.sell_by = 'box'; }
+    else if (uom === 'SY') { item.sqft_per_box = item.packaging.size_per_pack * 9; if (!item.sell_by) item.sell_by = 'box'; }
+    else if (uom === 'EA' || uom === 'PC') { if (!item.sell_by) item.sell_by = 'unit'; }
+    else if (uom === 'LF') { if (!item.sell_by) item.sell_by = 'unit'; }
+    else if (item.packaging.size_per_pack) { item.sqft_per_box = item.packaging.size_per_pack; if (!item.sell_by) item.sell_by = 'box'; }
     item.pieces_per_box = item.packaging.pieces_per_pack || null;
     item.weight_per_box_lbs = item.packaging.gross_weight || null;
   }
+
+  // Compute sqft_per_box from per-piece area × pieces when PO4 didn't provide it
+  if (!item.sqft_per_box && sqftPerPiece) {
+    if (item.pieces_per_box && item.pieces_per_box > 1) {
+      item.sqft_per_box = Math.round(sqftPerPiece * item.pieces_per_box * 10000) / 10000;
+    } else {
+      item.sqft_per_box = sqftPerPiece;
+    }
+  }
+  item.sqft_per_piece = sqftPerPiece;
 
   // Pricing — LPR (list price) or NET/MSR fallback
   const lprPrices = item.pricing.filter(p => p.price_type === 'LPR');
@@ -990,6 +1011,17 @@ export async function run(pool, job, source) {
           map_price: item.map_price || null,
         });
         pricingUpserted++;
+      }
+
+      // Correct plainly-wrong carton coverage on box-sold SKUs from the
+      // packaging ref — the PO4/SU fallback can store per-PIECE area in
+      // sqft_per_box when pieces-per-pack is missing (mirrors msi-unified)
+      const _ref = PACKAGING_REF[vendorSku.toUpperCase()] || null;
+      const _refCarton = !!(_ref && _ref.pieces_per_box > 0 && _ref.sqft_per_box > 0);
+      if (sellBy === 'box' && _refCarton && item.sqft_per_box
+          && Math.abs(item.sqft_per_box - _ref.sqft_per_box) > 0.05 * _ref.sqft_per_box) {
+        item.sqft_per_box = _ref.sqft_per_box;
+        if (!item.pieces_per_box) item.pieces_per_box = _ref.pieces_per_box;
       }
 
       // Packaging
