@@ -1106,12 +1106,29 @@ function renderInstallationPage() {
   // Every city name links to its /flooring-installation/{city} hub — this page is the
   // only sitewide parent for the 32 city pages, so without these links they're orphans.
   const areaHtml = SERVICE_AREAS.map(a => `<h3>${escapeHtml(a.county)}</h3><p>${a.cities.map(c => `<a href="/flooring-installation/${citySlug(c)}">${escapeHtml(c)}</a>`).join(', ')}</p>`).join('');
+  // Cost guides are the pages AI assistants (ChatGPT/Perplexity) actually cite for
+  // install queries — linking them from the install hub keeps them discoverable and
+  // ties the service pages to the pricing content. Keep in sync with COST_GUIDES in
+  // frontend/storefront.jsx (InstallationPage) and the guides mega-menu.
+  const costGuidesHtml = `
+    <h2>What Does Flooring Installation Cost?</h2>
+    <p>Every project gets a free, measured in-home estimate — but if you're budgeting first, our Orange County cost guides cover typical local pricing, project examples, and what moves a bid:</p>
+    <ul>
+      <li><a href="/guides/flooring-installation-cost-orange-county">Flooring installation cost in Orange County</a> — every material, side by side</li>
+      <li><a href="/guides/whole-house-flooring-cost-orange-county">Whole-house flooring replacement cost</a> — by home size, with stairs and timelines</li>
+      <li><a href="/guides/lvp-installation-cost-orange-county">LVP (vinyl plank) installation cost</a></li>
+      <li><a href="/guides/tile-installation-cost-orange-county">Tile installation cost</a></li>
+      <li><a href="/guides/cost-to-install-hardwood-floors-orange-county">Hardwood installation cost</a></li>
+      <li><a href="/guides/countertop-installation-cost-orange-county">Countertop installation cost</a></li>
+      <li><a href="/guides/kitchen-remodel-cost-anaheim-orange-county">Kitchen remodel cost</a> &middot; <a href="/guides/bathroom-remodel-cost-anaheim-orange-county">Bathroom remodel cost</a></li>
+    </ul>`;
   const bodyContent = `
     <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li>Flooring Installation</li></ol></nav>
     <h1>Flooring Installation in Anaheim &amp; Orange County</h1>
     <p>Roma Flooring Designs provides professional, licensed flooring installation across Anaheim and all of Orange County, plus neighboring Los Angeles and Riverside counties. Our installers bring decades of combined experience to hardwood, tile, luxury vinyl, natural stone, carpet, and laminate — with a clean, meticulous finish and a workmanship warranty on every project. Visit our showroom at 1440 S. State College Blvd #6M, Anaheim, CA 92806, or call (714) 999-0009. California Contractor License #830966.</p>
     <h2>What We Install</h2>
     <ul>${typesHtml}</ul>
+    ${costGuidesHtml}
     <h2>Our Southern California Service Area</h2>
     <p>We install across Orange County and neighboring Los Angeles and Riverside counties, including:</p>
     ${areaHtml}

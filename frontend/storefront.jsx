@@ -5509,8 +5509,11 @@
             { name: 'Quartz vs. Natural Stone', route: '/guides/quartz-vs-natural-stone-countertops' },
           ]},
           { title: 'Cost Guides — Orange County', route: '/guides', items: [
+            { name: 'Flooring Installation Cost', route: '/guides/flooring-installation-cost-orange-county' },
+            { name: 'Whole-House Flooring Cost', route: '/guides/whole-house-flooring-cost-orange-county' },
             { name: 'Kitchen Remodel Cost', route: '/guides/kitchen-remodel-cost-anaheim-orange-county' },
             { name: 'Bathroom Remodel Cost', route: '/guides/bathroom-remodel-cost-anaheim-orange-county' },
+            { name: 'LVP Installation Cost', route: '/guides/lvp-installation-cost-orange-county' },
             { name: 'Tile Installation Cost', route: '/guides/tile-installation-cost-orange-county' },
             { name: 'Hardwood Installation Cost', route: '/guides/cost-to-install-hardwood-floors-orange-county' },
             { name: 'Countertop Installation Cost', route: '/guides/countertop-installation-cost-orange-county' },
@@ -18734,6 +18737,15 @@
           <div className="install-faq-section">
             <h2>Flooring Installation FAQ</h2>
             <InstallFAQ />
+          </div>
+
+          {/* Keep in sync with costGuidesHtml in backend/services/seoRenderer.js (renderInstallationPage) */}
+          <div className="install-area">
+            <h2>Plan Your Budget</h2>
+            <p>Typical Orange County pricing, real project examples, and what moves a bid — in our local cost guides:</p>
+            <p className="install-area-cities">
+              <a href="/guides/flooring-installation-cost-orange-county">Flooring Installation Cost</a> · <a href="/guides/whole-house-flooring-cost-orange-county">Whole-House Flooring Cost</a> · <a href="/guides/lvp-installation-cost-orange-county">LVP Installation Cost</a> · <a href="/guides/tile-installation-cost-orange-county">Tile Installation Cost</a> · <a href="/guides/cost-to-install-hardwood-floors-orange-county">Hardwood Installation Cost</a> · <a href="/guides/countertop-installation-cost-orange-county">Countertop Installation Cost</a> · <a href="/guides/kitchen-remodel-cost-anaheim-orange-county">Kitchen Remodel Cost</a> · <a href="/guides/bathroom-remodel-cost-anaheim-orange-county">Bathroom Remodel Cost</a>
+            </p>
           </div>
 
           <div className="install-cta-band">
