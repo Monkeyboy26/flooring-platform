@@ -3056,7 +3056,7 @@
           f.notes ? 'Notes: ' + f.notes : null,
         ].filter(Boolean).join('\n');
         try {
-          const body = { customer_name: f.name, customer_email: f.email, phone: f.phone, company_name: f.company, zip_code: '', estimated_sqft: null, message, source: 'property-managers' };
+          const body = { customer_name: f.name, customer_email: f.email, phone: f.phone, company_name: f.company, zip_code: '', estimated_sqft: null, message, source: 'property-managers', attribution: getOrderAttribution(), session_id: getSessionId() };
           const res = await fetch(API + '/api/installation-inquiries', {
             method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
           });
@@ -18258,7 +18258,7 @@
         setError('');
         if (name.trim().split(/\s+/).length < 2) { setError('Please enter a first and last name.'); return; }
         try {
-          const body = { customer_name: name, customer_email: email, phone, company_name: companyName, zip_code: zipCode, estimated_sqft: sqft || null, message };
+          const body = { customer_name: name, customer_email: email, phone, company_name: companyName, zip_code: zipCode, estimated_sqft: sqft || null, message, attribution: getOrderAttribution(), session_id: getSessionId() };
           if (product) { body.product_id = product.product_id; body.sku_id = product.sku_id; body.product_name = product.product_name; body.collection = product.collection; }
           const res = await fetch(API + '/api/installation-inquiries', {
             method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)

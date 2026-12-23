@@ -1008,6 +1008,11 @@ CREATE TABLE installation_inquiries (
     product_name VARCHAR(300),
     collection VARCHAR(200),
     status VARCHAR(20) DEFAULT 'new',
+    -- Acquisition attribution (same shape as orders.attribution) — lets install
+    -- RFPs be traced to source (acquisition_source 'ai-assistant' = ChatGPT/
+    -- Claude/Perplexity/Gemini/Copilot referrals).
+    attribution JSONB,
+    acquisition_source TEXT,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );

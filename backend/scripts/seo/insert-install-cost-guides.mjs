@@ -20,16 +20,16 @@ const DRY = process.argv.includes('--dry-run');
 const GUIDES = [
   {
     slug: 'flooring-installation-cost-orange-county',
-    title: 'Flooring Installation Cost in Orange County (2026)',
+    title: 'Flooring Installation Cost in Orange County (2027)',
     h1: 'How Much Does Flooring Installation Cost in Orange County?',
-    meta_title: 'Flooring Installation Cost in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What flooring installation costs in Orange County in 2026 — installed price per square foot for LVP, laminate, hardwood, tile, stone, and carpet, labor vs. material, and real project examples. Free local estimates.',
-    intro_html: `<p><strong>In Orange County, professionally installed flooring typically runs $5–$25 per square foot in 2026</strong>, materials and labor combined, depending on what you put down: luxury vinyl plank is usually <strong>$5–$12/sq ft</strong> installed, laminate $4.50–$10, engineered hardwood $9–$18, solid hardwood $12–$25, porcelain tile $10–$25, and carpet $4–$9. A 1,000-square-foot main floor can therefore land anywhere from about <strong>$5,000 in vinyl plank to $20,000+ in tile or solid hardwood</strong>.</p>
+    meta_title: 'Flooring Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What flooring installation costs in Orange County in 2027 — installed price per square foot for LVP, laminate, hardwood, tile, stone, and carpet, labor vs. material, and real project examples. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, professionally installed flooring typically runs $5–$25 per square foot in 2027</strong>, materials and labor combined, depending on what you put down: luxury vinyl plank is usually <strong>$5–$12/sq ft</strong> installed, laminate $4.50–$10, engineered hardwood $9–$18, solid hardwood $12–$25, porcelain tile $10–$25, and carpet $4–$9. A 1,000-square-foot main floor can therefore land anywhere from about <strong>$5,000 in vinyl plank to $20,000+ in tile or solid hardwood</strong>.</p>
 <p>Those are typical local ranges, not quotes — the real number depends on the material, your subfloor, and what has to come out first. Below is how each material prices in the Orange County market, what's labor versus material, and what moves a bid up or down. For an exact figure, <a href="/installation">request a free in-home estimate</a> — we measure, check the subfloor, and price the whole job upfront.</p>`,
     content_html: `
 <h2>Installed cost per square foot, by flooring type</h2>
 <table>
-  <caption>Typical installed cost per square foot — Orange County, 2026</caption>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
   <thead><tr><th>Flooring</th><th>Material</th><th>Labor</th><th>Installed (all-in)</th></tr></thead>
   <tbody>
     <tr><td>Luxury vinyl plank (LVP)</td><td>$2–$8</td><td>$2–$6</td><td><strong>$5–$12</strong></td></tr>
@@ -58,7 +58,7 @@ const GUIDES = [
 
 <h2>Real project examples</h2>
 <table>
-  <caption>Estimated installed cost by project — Orange County, 2026</caption>
+  <caption>Estimated installed cost by project — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Area</th><th>LVP</th><th>Engineered hardwood</th><th>Porcelain tile</th></tr></thead>
   <tbody>
     <tr><td>Bedroom</td><td>~200 sq ft</td><td>$1,000–$2,400</td><td>$1,800–$3,600</td><td>$2,000–$3,600</td></tr>
@@ -86,9 +86,9 @@ const GUIDES = [
 </ul>
 <p>Ready to look at options? Browse <a href="/shop?category=lvp-plank">luxury vinyl plank</a>, <a href="/shop?category=porcelain-tile">porcelain tile</a>, <a href="/shop?category=engineered-hardwood">engineered hardwood</a>, and <a href="/shop?category=broadloom-carpet">carpet</a>, or visit our Anaheim showroom at 1440 S. State College Blvd #6M.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does flooring installation cost per square foot in Orange County?', 'In 2026, installed flooring in Orange County typically runs $5–$25 per square foot depending on material: about $5–$12 for luxury vinyl plank, $4.50–$10 for laminate, $9–$18 for engineered hardwood, $12–$25 for solid hardwood, $10–$25 for porcelain tile, and $4–$9 for carpet, materials and labor combined.'],
+      ['How much does flooring installation cost per square foot in Orange County?', 'In 2027, installed flooring in Orange County typically runs $5–$25 per square foot depending on material: about $5–$12 for luxury vinyl plank, $4.50–$10 for laminate, $9–$18 for engineered hardwood, $12–$25 for solid hardwood, $10–$25 for porcelain tile, and $4–$9 for carpet, materials and labor combined.'],
       ['What is the cheapest flooring to have professionally installed?', 'Carpet and click-together floors — laminate and luxury vinyl plank — are the least expensive to install, typically $4–$12 per square foot all-in. They go down quickly without mortar or nails, which keeps the labor share low.'],
       ['How much is flooring installation labor only?', 'In Orange County, labor alone typically runs $2–$6 per square foot for LVP and laminate, $3–$10 for hardwood, and $6–$16 for tile, plus prep. Tear-out of the old floor is usually a separate $1–$5 per square foot depending on what is coming out.'],
       ['Does new flooring include removing the old floor?', 'Tear-out and disposal is usually a separate line item — roughly $1–$2 per square foot for carpet or vinyl and $2–$5 for glued or mortar-set tile. A good estimate itemizes it clearly; ours always do.'],
@@ -98,16 +98,16 @@ const GUIDES = [
   },
   {
     slug: 'whole-house-flooring-cost-orange-county',
-    title: 'Whole-House Flooring Replacement Cost in Orange County (2026)',
+    title: 'Whole-House Flooring Replacement Cost in Orange County (2027)',
     h1: 'How Much Does It Cost to Replace the Flooring in an Entire House?',
-    meta_title: 'Whole-House Flooring Replacement Cost in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What it costs to replace all the flooring in a house in Orange County in 2026 — by home size and material, stairs, furniture, phasing vs. one project, and timelines. Free in-home estimates.',
-    intro_html: `<p><strong>Replacing the flooring in an entire Orange County home typically costs $10,000–$40,000 in 2026</strong>, depending on the size of the house and the material. For a 2,000-square-foot home, continuous luxury vinyl plank throughout usually lands around <strong>$10,000–$22,000 installed</strong>; engineered hardwood around <strong>$18,000–$36,000</strong>; and porcelain tile throughout around <strong>$20,000–$37,000</strong>. Mixing materials — tile in baths and laundry, wood or LVP everywhere else — lands in between.</p>
+    meta_title: 'Whole-House Flooring Replacement Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What it costs to replace all the flooring in a house in Orange County in 2027 — by home size and material, stairs, furniture, phasing vs. one project, and timelines. Free in-home estimates.',
+    intro_html: `<p><strong>Replacing the flooring in an entire Orange County home typically costs $10,000–$40,000 in 2027</strong>, depending on the size of the house and the material. For a 2,000-square-foot home, continuous luxury vinyl plank throughout usually lands around <strong>$10,000–$22,000 installed</strong>; engineered hardwood around <strong>$18,000–$36,000</strong>; and porcelain tile throughout around <strong>$20,000–$37,000</strong>. Mixing materials — tile in baths and laundry, wood or LVP everywhere else — lands in between.</p>
 <p>Whole-house projects price differently than single rooms: one crew mobilization, one tear-out, continuous runs with fewer transitions — the per-square-foot number comes down as the project grows. Below is how to budget by home size and material, what stairs and furniture add, and how long you'll live with the work. For a firm number, <a href="/installation">request a free in-home estimate</a> — we measure every room and price the whole project upfront.</p>`,
     content_html: `
 <h2>Whole-house flooring cost by home size</h2>
 <table>
-  <caption>Estimated installed cost, flooring throughout — Orange County, 2026</caption>
+  <caption>Estimated installed cost, flooring throughout — Orange County, 2027</caption>
   <thead><tr><th>Home size</th><th>Luxury vinyl plank</th><th>Engineered hardwood</th><th>Porcelain tile</th></tr></thead>
   <tbody>
     <tr><td>~1,000 sq ft condo</td><td>$5,500–$12,000</td><td>$9,000–$18,000</td><td>$10,000–$19,000</td></tr>
@@ -138,7 +138,7 @@ const GUIDES = [
 
 <h2>How long does a whole-house flooring project take?</h2>
 <table>
-  <caption>Typical active installation time, ~2,000 sq ft home — Orange County, 2026</caption>
+  <caption>Typical active installation time, ~2,000 sq ft home — Orange County, 2027</caption>
   <thead><tr><th>Material</th><th>Typical duration</th><th>Notes</th></tr></thead>
   <tbody>
     <tr><td>Luxury vinyl plank / laminate</td><td>3–5 days</td><td>Click-float goes fast; walk on it same day</td></tr>
@@ -161,9 +161,9 @@ const GUIDES = [
 </ul>
 <p>Start with the material: browse <a href="/shop?category=lvp-plank">luxury vinyl plank</a>, <a href="/shop?category=engineered-hardwood">engineered hardwood</a>, and <a href="/shop?category=porcelain-tile">porcelain tile</a>, or bring your floor plan to our Anaheim showroom at 1440 S. State College Blvd #6M and we'll scope the whole project in one visit.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, stairs, and site specifics. For exact pricing on your home, <a href="/installation">request a free in-home estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, stairs, and site specifics. For exact pricing on your home, <a href="/installation">request a free in-home estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does it cost to replace all the flooring in a 2,000 sq ft house?', 'In Orange County in 2026, replacing the flooring in a 2,000 sq ft home typically costs $10,000–$22,000 in luxury vinyl plank, $18,000–$36,000 in engineered hardwood, and $20,000–$37,000 in porcelain tile, installed. Tear-out, stairs, and subfloor leveling are the usual additions.'],
+      ['How much does it cost to replace all the flooring in a 2,000 sq ft house?', 'In Orange County in 2027, replacing the flooring in a 2,000 sq ft home typically costs $10,000–$22,000 in luxury vinyl plank, $18,000–$36,000 in engineered hardwood, and $20,000–$37,000 in porcelain tile, installed. Tear-out, stairs, and subfloor leveling are the usual additions.'],
       ['What is the cheapest way to replace flooring in a whole house?', 'Continuous click-together luxury vinyl plank or laminate throughout is the least expensive professionally installed option — typically $5–$11 per square foot all-in. Doing the entire house in one project rather than room by room also lowers the per-square-foot cost.'],
       ['Is it cheaper to do all the flooring at once?', 'Yes. One crew mobilization, one tear-out, one single-lot material order, and long continuous runs make a whole-house project meaningfully cheaper per square foot than the same rooms done separately — and it is the only way to guarantee seamless color across rooms.'],
       ['How long does it take to replace flooring in an entire house?', 'For a typical 2,000 sq ft Orange County home: 3–5 days for luxury vinyl plank or laminate, 5–10 days for hardwood, and 2–3 weeks for tile throughout, plus tear-out and material lead time. Work is sequenced room by room so the home stays livable.'],
@@ -174,16 +174,16 @@ const GUIDES = [
   },
   {
     slug: 'lvp-installation-cost-orange-county',
-    title: 'LVP Flooring Installation Cost in Orange County (2026)',
+    title: 'LVP Flooring Installation Cost in Orange County (2027)',
     h1: 'How Much Does LVP (Vinyl Plank) Installation Cost in Orange County?',
-    meta_title: 'LVP Flooring Installation Cost in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What luxury vinyl plank installation costs in Orange County in 2026 — material and labor per square foot, click vs. glue-down, whole-home pricing, and what drives the bid. Free local estimates.',
-    intro_html: `<p><strong>In Orange County, installed luxury vinyl plank (LVP) typically runs $5–$12 per square foot in 2026</strong> — roughly $2–$8/sq ft for the plank itself plus $2–$6/sq ft for professional labor. A straightforward 1,000-square-foot main floor in a quality rigid-core plank usually lands between <strong>$5,000 and $9,000</strong>, and a whole 2,000-square-foot home between <strong>$10,000 and $22,000</strong>. That makes LVP the least expensive way to get durable, fully waterproof floors professionally installed.</p>
+    meta_title: 'LVP Flooring Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What luxury vinyl plank installation costs in Orange County in 2027 — material and labor per square foot, click vs. glue-down, whole-home pricing, and what drives the bid. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, installed luxury vinyl plank (LVP) typically runs $5–$12 per square foot in 2027</strong> — roughly $2–$8/sq ft for the plank itself plus $2–$6/sq ft for professional labor. A straightforward 1,000-square-foot main floor in a quality rigid-core plank usually lands between <strong>$5,000 and $9,000</strong>, and a whole 2,000-square-foot home between <strong>$10,000 and $22,000</strong>. That makes LVP the least expensive way to get durable, fully waterproof floors professionally installed.</p>
 <p>The spread comes down to the plank you choose, click-float versus glue-down, and how much prep your slab needs. Below is how each piece prices in the local market. For an exact figure, <a href="/installation">request a free, no-obligation estimate</a> — we measure, check slab flatness, and price the whole job upfront.</p>`,
     content_html: `
 <h2>LVP cost breakdown (per square foot, installed)</h2>
 <table>
-  <caption>Typical installed cost per square foot — Orange County, 2026</caption>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
   <thead><tr><th>Component</th><th>Budget</th><th>Mid-range</th><th>Premium</th></tr></thead>
   <tbody>
     <tr><td>LVP material (plank)</td><td>$2–$3.50</td><td>$3.50–$5.50</td><td>$5.50–$8+</td></tr>
@@ -211,7 +211,7 @@ const GUIDES = [
 
 <h2>Real project examples</h2>
 <table>
-  <caption>Estimated installed cost by project size — Orange County, 2026</caption>
+  <caption>Estimated installed cost by project size — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Area</th><th>Standard plank</th><th>Premium / glue-down</th></tr></thead>
   <tbody>
     <tr><td>Bedroom</td><td>~200 sq ft</td><td>$1,000–$1,800</td><td>$1,800–$2,400</td></tr>
@@ -241,9 +241,9 @@ const GUIDES = [
 </ul>
 <p>Ready to look at real planks? <a href="/shop?category=lvp-plank">Browse luxury vinyl plank</a> in our catalog, or visit our Anaheim showroom at 1440 S. State College Blvd #6M.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on the plank you choose, slab condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on the plank you choose, slab condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does LVP installation cost per square foot in Orange County?', 'In 2026, installed luxury vinyl plank in Orange County typically runs $5–$12 per square foot — about $2–$8 for the plank plus $2–$6 for professional labor. A quality rigid-core click plank over a flat slab usually lands at $5–$9 all-in.'],
+      ['How much does LVP installation cost per square foot in Orange County?', 'In 2027, installed luxury vinyl plank in Orange County typically runs $5–$12 per square foot — about $2–$8 for the plank plus $2–$6 for professional labor. A quality rigid-core click plank over a flat slab usually lands at $5–$9 all-in.'],
       ['How much does it cost to install LVP in a 1,000 sq ft house?', 'A 1,000 sq ft LVP installation in Orange County typically costs $5,000–$9,000 in a standard rigid-core plank, or up to $12,000 with premium plank, glue-down installation, or significant slab prep. Tear-out of the old floor is usually an additional $1–$4 per square foot.'],
       ['Is LVP cheaper to install than laminate?', 'They are close. Laminate material can run slightly cheaper, and labor is similar — both are click-together floating floors at roughly $2–$5 per square foot to install. LVP\'s advantage is being fully waterproof, which is why it has largely replaced laminate in kitchens, baths, and whole-home installs.'],
       ['Is glue-down or click LVP better?', 'Click-float is the residential standard — faster, cheaper, and forgiving over minor slab imperfections. Glue-down costs $1–$2 more per square foot but sits quieter, handles rolling loads and large open runs better, and is the usual commercial spec.'],

@@ -768,6 +768,7 @@ export async function sendNewInstallInquiryRepAlert(inquiry) {
     const sqft = parseFloat(inquiry.estimated_sqft);
     if (!isNaN(sqft) && sqft > 0) facts.push(sqft.toFixed(0) + ' sqft');
     if (inquiry.zip_code) facts.push('zip ' + escapeHtml(inquiry.zip_code));
+    if (inquiry.acquisition_source) facts.push('via ' + escapeHtml(inquiry.acquisition_source));
     const html = `
       <div style="font-family:Inter,Arial,sans-serif;max-width:560px;">
         <p style="margin:0 0 12px;color:#44403c;">Hi ${escapeHtml(inquiry.rep_first_name || 'there')},</p>

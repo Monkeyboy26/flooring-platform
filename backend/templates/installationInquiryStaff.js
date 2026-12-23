@@ -48,6 +48,10 @@ export function generateInstallationInquiryStaffHTML(inquiry) {
         <td style="padding:8px 0;color:#78716c;vertical-align:top;">Estimated Sq Ft</td>
         <td style="padding:8px 0;color:#1c1917;">${esc(inquiry.estimated_sqft)}</td>
       </tr>` : ''}
+      ${inquiry.acquisition_source ? `<tr>
+        <td style="padding:8px 0;color:#78716c;vertical-align:top;">Source</td>
+        <td style="padding:8px 0;color:#1c1917;">${esc(inquiry.acquisition_source)}</td>
+      </tr>` : ''}
     </table>
 
     ${productSection}

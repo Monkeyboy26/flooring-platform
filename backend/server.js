@@ -36467,13 +36467,19 @@ async function computeWeeklyTrafficData(endDate) {
   const labelSource = (host) => {
     if (!host) return 'Direct';
     const h = host.toLowerCase();
+    // AI assistants before the google/bing tests — gemini.google.com and
+    // copilot/edgeservices would otherwise be swallowed by those buckets.
+    if (h.includes('chatgpt') || h.includes('openai')) return 'ChatGPT';
+    if (h.includes('perplexity')) return 'Perplexity';
+    if (h.includes('claude') || h.includes('anthropic')) return 'Claude';
+    if (h.includes('gemini')) return 'Gemini';
+    if (h.includes('copilot') || h.includes('edgeservices')) return 'Copilot';
     if (h.includes('google')) return 'Google';
     if (h.includes('bing')) return 'Bing';
     if (h.includes('duckduckgo')) return 'DuckDuckGo';
     if (h.includes('facebook') || h === 'm.facebook.com' || h.includes('fb.')) return 'Facebook';
     if (h.includes('instagram')) return 'Instagram';
     if (h.includes('yelp')) return 'Yelp';
-    if (h.includes('chatgpt') || h.includes('openai')) return 'ChatGPT';
     if (h.includes('romaflooringdesigns')) return 'Internal';
     if (h.includes('stripe')) return 'Internal';
     return host;
@@ -36587,7 +36593,25 @@ app.use(createCustomerRoutes({
 
 app.post('/api/installation-inquiries', async (req, res) => {
   try {
-    const { customer_name, customer_email, phone, company_name, zip_code, estimated_sqft, message, product_id } = req.body;
+    const { customer_name, customer_email, phone, company_name, zip_code, estimated_sqft, message, product_id, session_id } = req.body;
+
+    // Acquisition attribution — same shape/classification as place-order, so
+    // install RFPs are traceable to their source (acquisition_source
+    // 'ai-assistant' = ChatGPT/Claude/Perplexity/Gemini/Copilot referrals).
+    let attribution = null;
+    if (req.body.attribution && typeof req.body.attribution === 'object') {
+      const attrFirst = sanitizeAttributionTouch(req.body.attribution.first);
+      const attrLast = sanitizeAttributionTouch(req.body.attribution.last);
+      if (attrFirst || attrLast) attribution = { first: attrFirst, last: attrLast };
+    }
+    if (!attribution && session_id) {
+      try {
+        const s = await pool.query('SELECT referrer, utm_source, utm_medium, utm_campaign FROM analytics_sessions WHERE session_id = $1', [session_id]);
+        const t = s.rows[0] ? sanitizeAttributionTouch(s.rows[0]) : null;
+        if (t) attribution = { first: null, last: t };
+      } catch (e) { /* analytics table optional */ }
+    }
+    const acquisitionSource = classifyAcquisition(attribution);
 
     if (!customer_name || customer_name.trim().split(/\s+/).length < 2 || !customer_email) {
       return res.status(400).json({ error: 'A first and last name, and email, are required' });
@@ -36624,10 +36648,11 @@ app.post('/api/installation-inquiries', async (req, res) => {
     }
 
     const result = await pool.query(
-      `INSERT INTO installation_inquiries (customer_name, customer_email, phone, company_name, zip_code, estimated_sqft, message, product_id, product_name, collection)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)
+      `INSERT INTO installation_inquiries (customer_name, customer_email, phone, company_name, zip_code, estimated_sqft, message, product_id, product_name, collection, attribution, acquisition_source)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
        RETURNING id`,
-      [customer_name, customer_email, phone || null, (company_name || '').trim() || null, zip_code || null, estimated_sqft || null, message || null, product_id || null, product_name, collection]
+      [customer_name, customer_email, phone || null, (company_name || '').trim() || null, zip_code || null, estimated_sqft || null, message || null, product_id || null, product_name, collection,
+       attribution ? JSON.stringify(attribution) : null, acquisitionSource || null]
     );
 
     const inquiry = {
@@ -36641,7 +36666,8 @@ app.post('/api/installation-inquiries', async (req, res) => {
       product_id,
       product_name,
       collection,
-      product_display
+      product_display,
+      acquisition_source: acquisitionSource || null
     };
 
     // Fire-and-forget emails
@@ -37760,6 +37786,8 @@ async function runMigrations() {
     await pool.query(`
       ALTER TABLE installation_inquiries ADD COLUMN IF NOT EXISTS staff_notes TEXT;
       ALTER TABLE installation_inquiries ADD COLUMN IF NOT EXISTS assigned_to UUID REFERENCES staff_accounts(id);
+      ALTER TABLE installation_inquiries ADD COLUMN IF NOT EXISTS attribution JSONB;
+      ALTER TABLE installation_inquiries ADD COLUMN IF NOT EXISTS acquisition_source TEXT;
     `);
     console.log('Migrations: Installation inquiries management columns applied');
   } catch (err) {

@@ -17,17 +17,17 @@ const DRY = process.argv.includes('--dry-run');
 const GUIDES = [
   {
     slug: 'cost-to-install-hardwood-floors-orange-county',
-    title: 'Cost to Install Hardwood Floors in Orange County (2026)',
+    title: 'Cost to Install Hardwood Floors in Orange County (2027)',
     h1: 'How Much Does Hardwood Flooring Cost in Orange County?',
-    meta_title: 'Cost to Install Hardwood Floors in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What hardwood flooring costs installed in Orange County in 2026 — material and labor per square foot, engineered vs. solid, subfloor prep, and real project examples. Free local estimates.',
-    intro_html: `<p><strong>In Orange County, installed hardwood flooring typically runs $9–$25 per square foot in 2026</strong> — roughly $9–$18/sq ft for engineered hardwood and $12–$25/sq ft for solid hardwood, materials and labor combined. A 500-square-foot living room usually lands between <strong>$4,500 and $12,500</strong> depending on the species, plank width, and how much subfloor prep the job needs.</p>
+    meta_title: 'Cost to Install Hardwood Floors in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What hardwood flooring costs installed in Orange County in 2027 — material and labor per square foot, engineered vs. solid, subfloor prep, and real project examples. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, installed hardwood flooring typically runs $9–$25 per square foot in 2027</strong> — roughly $9–$18/sq ft for engineered hardwood and $12–$25/sq ft for solid hardwood, materials and labor combined. A 500-square-foot living room usually lands between <strong>$4,500 and $12,500</strong> depending on the species, plank width, and how much subfloor prep the job needs.</p>
 <p>Those are typical local ranges — the real number depends on the wood you choose, your subfloor, and site conditions. Below we break the cost down piece by piece so you can budget with confidence, and you can always <a href="/installation">request a free, no-obligation estimate</a> for exact pricing on your home.</p>`,
     content_html: `
 <h2>Hardwood flooring cost breakdown (per square foot, installed)</h2>
 <p>Most of your budget is split between the wood itself and the labor to install it. Here's what each part typically costs in the Orange County market:</p>
 <table>
-  <caption>Typical installed cost per square foot — Orange County, 2026</caption>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
   <thead><tr><th>Component</th><th>Budget</th><th>Mid-range</th><th>Premium</th></tr></thead>
   <tbody>
     <tr><td>Engineered hardwood (material)</td><td>$4–$6</td><td>$6–$9</td><td>$9–$15+</td></tr>
@@ -55,7 +55,7 @@ const GUIDES = [
 
 <h2>Real project examples</h2>
 <table>
-  <caption>Estimated installed cost by project size — Orange County, 2026</caption>
+  <caption>Estimated installed cost by project size — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Area</th><th>Engineered</th><th>Solid</th></tr></thead>
   <tbody>
     <tr><td>Bedroom</td><td>~200 sq ft</td><td>$1,800–$3,600</td><td>$2,400–$5,000</td></tr>
@@ -78,9 +78,9 @@ const GUIDES = [
 </ul>
 <p>Ready to see options? <a href="/shop?category=hardwood">Browse hardwood flooring</a> in our catalog, or visit our Anaheim showroom at 1440 S. State College Blvd #6M.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on material selection, subfloor condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does it cost to install hardwood floors in Orange County?', 'In 2026, installed hardwood flooring in Orange County typically runs $9–$25 per square foot — about $9–$18/sq ft for engineered and $12–$25/sq ft for solid hardwood, materials and labor combined. A 500 sq ft room usually falls between $4,500 and $12,500.'],
+      ['How much does it cost to install hardwood floors in Orange County?', 'In 2027, installed hardwood flooring in Orange County typically runs $9–$25 per square foot — about $9–$18/sq ft for engineered and $12–$25/sq ft for solid hardwood, materials and labor combined. A 500 sq ft room usually falls between $4,500 and $12,500.'],
       ['Is engineered or solid hardwood cheaper to install?', 'Engineered hardwood is usually cheaper to buy and install. It can float or glue down over concrete slabs (common in SoCal), while solid hardwood must be nailed to a wood subfloor, which adds labor. Solid costs more up front but can be refinished more times over its life.'],
       ['What adds the most to hardwood installation cost?', 'The biggest cost drivers are the wood species and grade, subfloor prep (leveling and moisture mitigation on concrete slabs), removal of old flooring, and layout complexity such as stairs or herringbone patterns.'],
       ['Does the price include removing my old floor?', 'Tear-out and disposal of existing flooring is usually a separate line item, roughly $1–$4 per square foot depending on what\'s being removed. We itemize it clearly in every estimate.'],
@@ -90,16 +90,16 @@ const GUIDES = [
   },
   {
     slug: 'bathroom-remodel-cost-anaheim-orange-county',
-    title: 'Bathroom Remodel Cost in Anaheim & Orange County (2026)',
+    title: 'Bathroom Remodel Cost in Anaheim & Orange County (2027)',
     h1: 'How Much Does a Bathroom Remodel Cost in Anaheim & Orange County?',
-    meta_title: 'Bathroom Remodel Cost in Anaheim & Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What a bathroom remodel costs in Anaheim and Orange County in 2026 — full cost breakdown by component, budget vs. luxury tiers, cost by bathroom size, permit requirements, and timeline. Free estimates.',
-    intro_html: `<p><strong>A bathroom remodel in Anaheim and Orange County typically costs $12,000–$35,000 in 2026</strong>, with most mid-range projects landing around <strong>$18,000–$28,000</strong>. A small guest bath with standard finishes can start near $8,000–$15,000, while a large primary suite with high-end tile, stone, and custom cabinetry can run $40,000 or more.</p>
+    meta_title: 'Bathroom Remodel Cost in Anaheim & Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What a bathroom remodel costs in Anaheim and Orange County in 2027 — full cost breakdown by component, budget vs. luxury tiers, cost by bathroom size, permit requirements, and timeline. Free estimates.',
+    intro_html: `<p><strong>A bathroom remodel in Anaheim and Orange County typically costs $12,000–$35,000 in 2027</strong>, with most mid-range projects landing around <strong>$18,000–$28,000</strong>. A small guest bath with standard finishes can start near $8,000–$15,000, while a large primary suite with high-end tile, stone, and custom cabinetry can run $40,000 or more.</p>
 <p>Where you land depends on the size of the room, the finishes you choose, and how much plumbing, electrical, and layout change is involved. Below is a component-by-component breakdown for the local market, plus what to know about Anaheim permits. For an exact figure, <a href="/installation">request a free estimate</a> — we design, supply, and install with one licensed crew.</p>`,
     content_html: `
 <h2>Bathroom remodel cost by budget tier</h2>
 <table>
-  <caption>Typical full-bathroom remodel cost — Anaheim &amp; Orange County, 2026</caption>
+  <caption>Typical full-bathroom remodel cost — Anaheim &amp; Orange County, 2027</caption>
   <thead><tr><th>Tier</th><th>Typical cost</th><th>What it includes</th></tr></thead>
   <tbody>
     <tr><td>Budget / refresh</td><td>$8,000–$15,000</td><td>New tile floor, tub/shower surround, vanity, toilet, fixtures — standard finishes, same layout.</td></tr>
@@ -111,7 +111,7 @@ const GUIDES = [
 <h2>Cost breakdown by component</h2>
 <p>A remodel is the sum of its parts. Here's roughly how the budget splits on a typical mid-range Orange County bathroom:</p>
 <table>
-  <caption>Component cost ranges — mid-range bathroom, 2026</caption>
+  <caption>Component cost ranges — mid-range bathroom, 2027</caption>
   <thead><tr><th>Component</th><th>Typical cost</th></tr></thead>
   <tbody>
     <tr><td>Demolition &amp; disposal</td><td>$500–$2,000</td></tr>
@@ -130,7 +130,7 @@ const GUIDES = [
 
 <h2>Cost by bathroom size</h2>
 <table>
-  <caption>Estimated remodel cost by bathroom size — Orange County, 2026</caption>
+  <caption>Estimated remodel cost by bathroom size — Orange County, 2027</caption>
   <thead><tr><th>Bathroom</th><th>Approx. size</th><th>Standard finishes</th><th>Premium finishes</th></tr></thead>
   <tbody>
     <tr><td>Powder room / half bath</td><td>~20 sq ft</td><td>$5,000–$10,000</td><td>$10,000–$18,000</td></tr>
@@ -162,9 +162,9 @@ const GUIDES = [
 <h2>How long does a bathroom remodel take?</h2>
 <p>A standard bathroom remodel usually takes <strong>2–4 weeks</strong> of active work once materials are on hand, plus lead time for ordering finishes and, when required, permit approval. Larger primary-suite remodels with custom cabinetry or moved plumbing can run 5–8 weeks. We give you a firm timeline with your quote.</p>
 `,
-    footer_html: `<p><em>Figures are typical Anaheim / Orange County market ranges for 2026 and are for planning only — they are not a quote, and permit requirements and fees are set by your city and can change. Always confirm permit needs with the City of Anaheim Building Division (or your local building department) before starting. For exact pricing on your bathroom, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Anaheim / Orange County market ranges for 2027 and are for planning only — they are not a quote, and permit requirements and fees are set by your city and can change. Always confirm permit needs with the City of Anaheim Building Division (or your local building department) before starting. For exact pricing on your bathroom, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does a bathroom remodel cost in Anaheim?', 'In 2026, a bathroom remodel in Anaheim and Orange County typically costs $12,000–$35,000, with most mid-range projects around $18,000–$28,000. Small guest baths can start near $8,000–$15,000, and large primary suites with high-end finishes can exceed $40,000.'],
+      ['How much does a bathroom remodel cost in Anaheim?', 'In 2027, a bathroom remodel in Anaheim and Orange County typically costs $12,000–$35,000, with most mid-range projects around $18,000–$28,000. Small guest baths can start near $8,000–$15,000, and large primary suites with high-end finishes can exceed $40,000.'],
       ['What is the most expensive part of a bathroom remodel?', 'Labor is the largest share (about 40–65% of the total), and among materials the shower/tub and tiling, then cabinetry and countertops, tend to cost the most. Moving plumbing is the single biggest cost multiplier.'],
       ['Do I need a permit to remodel a bathroom in Anaheim?', 'Usually yes if the work involves plumbing, electrical, or structural changes — which most full remodels do. Cosmetic swaps like paint or a like-for-like faucet often don\'t. Confirm your project with the City of Anaheim Building Division; a licensed contractor typically pulls permits for you.'],
       ['How long does a bathroom remodel take?', 'A standard bathroom remodel takes about 2–4 weeks of active work once materials arrive, plus ordering and permit lead time. Larger primary-suite remodels can take 5–8 weeks.'],
@@ -174,17 +174,17 @@ const GUIDES = [
   },
   {
     slug: 'tile-installation-cost-orange-county',
-    title: 'Tile Installation Cost in Orange County (2026)',
+    title: 'Tile Installation Cost in Orange County (2027)',
     h1: 'How Much Does Tile Installation Cost in Orange County?',
-    meta_title: 'Tile Installation Cost in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What tile installation costs in Orange County in 2026 — labor and material per square foot, floors vs. showers and backsplashes, what drives the price, and real project examples. Free local estimates.',
-    intro_html: `<p><strong>In Orange County, installed floor tile typically runs $10–$25 per square foot in 2026</strong> — roughly $6–$14/sq ft for professional labor plus $2–$10/sq ft for the tile itself and another $1.50–$3 for setting materials. A straightforward 250-square-foot kitchen floor in standard porcelain usually lands between <strong>$2,500 and $4,500</strong>, while large-format tile, natural stone, or heavy prep can push a project toward the top of the range.</p>
+    meta_title: 'Tile Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What tile installation costs in Orange County in 2027 — labor and material per square foot, floors vs. showers and backsplashes, what drives the price, and real project examples. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, installed floor tile typically runs $10–$25 per square foot in 2027</strong> — roughly $6–$14/sq ft for professional labor plus $2–$10/sq ft for the tile itself and another $1.50–$3 for setting materials. A straightforward 250-square-foot kitchen floor in standard porcelain usually lands between <strong>$2,500 and $4,500</strong>, while large-format tile, natural stone, or heavy prep can push a project toward the top of the range.</p>
 <p>Showers and backsplashes price differently than floors — they're waterproofing and detail work, quoted by the project more than the square foot. Below we break down both for the local market so you can budget with confidence, and you can always <a href="/installation">request a free, no-obligation estimate</a> for exact pricing on your home.</p>`,
     content_html: `
 <h2>Floor tile cost breakdown (per square foot, installed)</h2>
 <p>Tile has more line items than most flooring because the installation is built up in layers — substrate, mortar, tile, grout. Here's what each part typically costs in the Orange County market:</p>
 <table>
-  <caption>Typical installed cost per square foot — Orange County, 2026</caption>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
   <thead><tr><th>Component</th><th>Budget</th><th>Mid-range</th><th>Premium</th></tr></thead>
   <tbody>
     <tr><td>Tile (porcelain/ceramic material)</td><td>$2–$4</td><td>$4–$8</td><td>$8–$15+</td></tr>
@@ -200,7 +200,7 @@ const GUIDES = [
 <h2>Showers, tub surrounds &amp; backsplashes</h2>
 <p>Vertical and wet-area tile is detail work: waterproofing, slopes, cuts around valves and niches, and small-format setting. That's why it's priced per project rather than per square foot:</p>
 <table>
-  <caption>Typical tiled wet-area project costs — Orange County, 2026</caption>
+  <caption>Typical tiled wet-area project costs — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Typical cost (labor + materials)</th><th>Notes</th></tr></thead>
   <tbody>
     <tr><td>Kitchen backsplash</td><td>$900–$2,500</td><td>30–60 sq ft; mosaics and intricate patterns at the high end</td></tr>
@@ -223,7 +223,7 @@ const GUIDES = [
 
 <h2>Real project examples</h2>
 <table>
-  <caption>Estimated installed cost by project size — Orange County, 2026</caption>
+  <caption>Estimated installed cost by project size — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Area</th><th>Standard porcelain</th><th>Large-format / stone</th></tr></thead>
   <tbody>
     <tr><td>Entry / laundry</td><td>~100 sq ft</td><td>$1,200–$1,800</td><td>$1,800–$2,800</td></tr>
@@ -253,28 +253,28 @@ const GUIDES = [
 <h2>How long does tile installation take?</h2>
 <p>A typical 250-square-foot floor takes <strong>3–5 working days</strong>: tear-out and prep, setting, then grouting after the mortar cures overnight — plan on staying off the floor until the grout has cured. A full shower rebuild runs <strong>1–2 weeks</strong> including waterproofing cure time and, when permitted, inspection. We give you a firm timeline with your quote.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on the tile you choose, substrate condition, and site specifics, and permit requirements are set by your city and can change. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on the tile you choose, substrate condition, and site specifics, and permit requirements are set by your city and can change. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does tile installation cost per square foot in Orange County?', 'In 2026, installed floor tile in Orange County typically runs $10–$25 per square foot all-in — about $6–$14/sq ft for labor plus the tile and setting materials. Standard porcelain over a level slab sits near $10–$16; large-format tile, patterns, and natural stone run $15–$28.'],
+      ['How much does tile installation cost per square foot in Orange County?', 'In 2027, installed floor tile in Orange County typically runs $10–$25 per square foot all-in — about $6–$14/sq ft for labor plus the tile and setting materials. Standard porcelain over a level slab sits near $10–$16; large-format tile, patterns, and natural stone run $15–$28.'],
       ['Why does tile cost more to install than vinyl plank?', 'Tile is skilled masonry work — substrate prep, mortar, layout, cutting, and grouting built up in layers on site — while vinyl plank clicks together quickly. Tile costs more up front but lasts decades, is fully waterproof and UV-proof, and typically reads as an upgrade at resale.'],
       ['Does large-format tile cost more to install?', 'Yes. Any tile with an edge 15 inches or longer requires a flatter substrate (often self-leveling underlayment) and tile-leveling systems to prevent lippage, which adds prep and labor — commonly a few dollars more per square foot than standard formats.'],
-      ['How much does it cost to retile a shower in Orange County?', 'A full walk-in shower retile — tear-out, new pan and waterproofing, wall tile, niche, and a mosaic floor — typically runs $4,500–$9,000+ in 2026 depending on size and tile selection. A three-wall tub surround usually lands around $2,000–$4,500.'],
+      ['How much does it cost to retile a shower in Orange County?', 'A full walk-in shower retile — tear-out, new pan and waterproofing, wall tile, niche, and a mosaic floor — typically runs $4,500–$9,000+ in 2027 depending on size and tile selection. A three-wall tub surround usually lands around $2,000–$4,500.'],
       ['How long does tile installation take?', 'A typical 250 sq ft floor takes about 3–5 working days including prep, setting, and grouting after overnight mortar cure. A full shower rebuild takes 1–2 weeks including waterproofing cure time and inspection when a permit is involved.'],
     ],
     related: ['tile', 'porcelain-tile', 'mosaic-tile', 'natural-stone'],
   },
   {
     slug: 'countertop-installation-cost-orange-county',
-    title: 'Countertop Installation Cost in Orange County (2026)',
+    title: 'Countertop Installation Cost in Orange County (2027)',
     h1: 'How Much Do New Countertops Cost in Orange County?',
-    meta_title: 'Countertop Installation Cost in Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What new countertops cost installed in Orange County in 2026 — quartz, granite, marble, quartzite, and porcelain slab per square foot, prefab vs. custom slab, and real kitchen examples. Free estimates.',
-    intro_html: `<p><strong>In Orange County, new countertops typically cost $50–$120 per square foot installed in 2026</strong> — material, fabrication, and installation combined. For a standard kitchen with 45–55 square feet of counter space, that's roughly <strong>$2,500–$6,500</strong> for popular quartz or granite, and more for premium marble, quartzite, or waterfall details. Prefabricated countertops can bring a straightforward kitchen in for meaningfully less.</p>
+    meta_title: 'Countertop Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What new countertops cost installed in Orange County in 2027 — quartz, granite, marble, quartzite, and porcelain slab per square foot, prefab vs. custom slab, and real kitchen examples. Free estimates.',
+    intro_html: `<p><strong>In Orange County, new countertops typically cost $50–$120 per square foot installed in 2027</strong> — material, fabrication, and installation combined. For a standard kitchen with 45–55 square feet of counter space, that's roughly <strong>$2,500–$6,500</strong> for popular quartz or granite, and more for premium marble, quartzite, or waterfall details. Prefabricated countertops can bring a straightforward kitchen in for meaningfully less.</p>
 <p>Countertops are quoted as one number, but the price is really three jobs — the slab, the fabrication, and the install — and each has its own levers. Below is how the local market prices them, material by material, so you can budget with confidence. For an exact figure, <a href="/installation">request a free estimate</a>, or bring your kitchen dimensions to our Anaheim showroom and we'll quote it from real slabs.</p>`,
     content_html: `
 <h2>Countertop cost by material (per square foot, installed)</h2>
 <table>
-  <caption>Typical installed cost per square foot — Orange County, 2026</caption>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
   <thead><tr><th>Material</th><th>Typical installed range</th><th>Care &amp; character</th></tr></thead>
   <tbody>
     <tr><td>Quartz (engineered)</td><td>$50–$100</td><td>No sealing, consistent patterns, the most popular choice; avoid direct hot pans</td></tr>
@@ -303,7 +303,7 @@ const GUIDES = [
 
 <h2>Real project examples</h2>
 <table>
-  <caption>Estimated installed cost by project — Orange County, 2026</caption>
+  <caption>Estimated installed cost by project — Orange County, 2027</caption>
   <thead><tr><th>Project</th><th>Counter area</th><th>Mid-range quartz/granite</th><th>Premium stone / details</th></tr></thead>
   <tbody>
     <tr><td>Bathroom vanity top</td><td>~10–15 sq ft</td><td>$600–$1,500</td><td>$1,500–$3,000</td></tr>
@@ -340,9 +340,9 @@ const GUIDES = [
 <h2>How long does countertop replacement take?</h2>
 <p>The install itself is usually <strong>one day</strong>. The full sequence — template after cabinets are final, fabrication, then install — typically runs <strong>1–3 weeks</strong> depending on the fabricator's queue and slab availability; prefab can move faster. Plan to be without a kitchen sink only between tear-out and install day, usually 24–48 hours when scheduling is tight. We give you a firm timeline with your quote.</p>
 `,
-    footer_html: `<p><em>Figures are typical Orange County market ranges for 2026 and are provided for planning only — they are not a quote. Actual cost depends on the slab you choose, layout, edge and backsplash details, and site specifics, and permit requirements are set by your city and can change. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on the slab you choose, layout, edge and backsplash details, and site specifics, and permit requirements are set by your city and can change. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much do new countertops cost in Orange County?', 'In 2026, installed countertops in Orange County typically run $50–$120 per square foot depending on material — about $2,500–$6,500 for a standard kitchen in mid-range quartz or granite. Premium marble, quartzite, waterfall edges, and full-height slab backsplashes push totals higher.'],
+      ['How much do new countertops cost in Orange County?', 'In 2027, installed countertops in Orange County typically run $50–$120 per square foot depending on material — about $2,500–$6,500 for a standard kitchen in mid-range quartz or granite. Premium marble, quartzite, waterfall edges, and full-height slab backsplashes push totals higher.'],
       ['Is quartz or granite cheaper to install?', 'They overlap heavily — both typically run $45–$100 per square foot installed in Orange County. Builder-grade granite is often the cheapest slab option, while designer quartz lines cost more; fabrication and install cost about the same for either.'],
       ['What are prefabricated countertops, and how much do they save?', 'Prefab countertops are slabs pre-cut to standard depths with the front edge already finished, so you skip most custom fabrication. For layouts that fit standard sizes, prefab granite or quartz can bring installed cost down toward $40–$60 per square foot.'],
       ['Does countertop replacement include removing the old counters?', 'Tear-out is usually a separate line item — typically $300–$800 for a standard kitchen, more for tile-over-mortar tops. Plumbing disconnect and reconnect for the sink and disposal is often itemized separately as well; we spell out both in every estimate.'],
@@ -352,16 +352,16 @@ const GUIDES = [
   },
   {
     slug: 'kitchen-remodel-cost-anaheim-orange-county',
-    title: 'Kitchen Remodel Cost in Anaheim & Orange County (2026)',
+    title: 'Kitchen Remodel Cost in Anaheim & Orange County (2027)',
     h1: 'How Much Does a Kitchen Remodel Cost in Anaheim & Orange County?',
-    meta_title: 'Kitchen Remodel Cost in Anaheim & Orange County (2026) | Roma Flooring Designs',
-    meta_description: 'What a kitchen remodel costs in Anaheim and Orange County in 2026 — full breakdown by component, budget vs. custom tiers, cost by kitchen size, permits, and timeline. Free estimates.',
-    intro_html: `<p><strong>A kitchen remodel in Anaheim and Orange County typically costs $30,000–$80,000 in 2026</strong>, with most mid-range projects landing around <strong>$40,000–$65,000</strong>. A cosmetic refresh — new counters, backsplash, flooring, and paint on the existing layout — can come in at $15,000–$30,000, while a custom kitchen with moved walls, new cabinetry, and premium stone can run well past $100,000.</p>
+    meta_title: 'Kitchen Remodel Cost in Anaheim & Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What a kitchen remodel costs in Anaheim and Orange County in 2027 — full breakdown by component, budget vs. custom tiers, cost by kitchen size, permits, and timeline. Free estimates.',
+    intro_html: `<p><strong>A kitchen remodel in Anaheim and Orange County typically costs $30,000–$80,000 in 2027</strong>, with most mid-range projects landing around <strong>$40,000–$65,000</strong>. A cosmetic refresh — new counters, backsplash, flooring, and paint on the existing layout — can come in at $15,000–$30,000, while a custom kitchen with moved walls, new cabinetry, and premium stone can run well past $100,000.</p>
 <p>The spread is wide because a kitchen is really six or seven projects sharing one room — cabinets, counters, flooring, tile, plumbing, electrical, and appliances. Below is how each piece prices in the local market, what permits to expect, and where the budget levers are. For an exact figure, <a href="/installation">request a free estimate</a> — we design, supply, and install with one licensed crew.</p>`,
     content_html: `
 <h2>Kitchen remodel cost by tier</h2>
 <table>
-  <caption>Typical kitchen remodel cost — Anaheim &amp; Orange County, 2026</caption>
+  <caption>Typical kitchen remodel cost — Anaheim &amp; Orange County, 2027</caption>
   <thead><tr><th>Tier</th><th>Typical cost</th><th>What it includes</th></tr></thead>
   <tbody>
     <tr><td>Refresh / cosmetic</td><td>$15,000–$30,000</td><td>Same layout: new countertops and backsplash, flooring, paint, hardware, faucet; cabinets kept or refaced.</td></tr>
@@ -373,7 +373,7 @@ const GUIDES = [
 <h2>Cost breakdown by component</h2>
 <p>Here's roughly how the budget splits on a typical mid-range Orange County kitchen:</p>
 <table>
-  <caption>Component cost ranges — mid-range kitchen, 2026</caption>
+  <caption>Component cost ranges — mid-range kitchen, 2027</caption>
   <thead><tr><th>Component</th><th>Typical cost</th></tr></thead>
   <tbody>
     <tr><td>Cabinets</td><td>$10,000–$25,000</td></tr>
@@ -394,7 +394,7 @@ const GUIDES = [
 
 <h2>Cost by kitchen size</h2>
 <table>
-  <caption>Estimated remodel cost by kitchen size — Orange County, 2026</caption>
+  <caption>Estimated remodel cost by kitchen size — Orange County, 2027</caption>
   <thead><tr><th>Kitchen</th><th>Approx. size</th><th>Standard finishes</th><th>Premium finishes</th></tr></thead>
   <tbody>
     <tr><td>Galley / condo</td><td>~70–100 sq ft</td><td>$25,000–$40,000</td><td>$45,000–$70,000</td></tr>
@@ -432,9 +432,9 @@ const GUIDES = [
 <h2>How long does a kitchen remodel take?</h2>
 <p>A mid-range kitchen typically takes <strong>4–8 weeks of active construction</strong> once materials are on hand: demo, rough plumbing/electrical, inspection, cabinets, counter template, then a 1–2 week counter fabrication window while tile and paint proceed, and finally appliances and finish work. Custom or structural projects run 8–12+ weeks. The quiet schedule driver is lead time — cabinets and special-order slabs are ordered weeks before demo starts, which is why good projects feel fast: the waiting happens before the kitchen is torn up. Plan on a temporary kitchen setup either way; we give you a firm timeline with your quote.</p>
 `,
-    footer_html: `<p><em>Figures are typical Anaheim / Orange County market ranges for 2026 and are for planning only — they are not a quote, and permit requirements and fees are set by your city and can change. Always confirm permit needs with the City of Anaheim Building Division (or your local building department) before starting. For exact pricing on your kitchen, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    footer_html: `<p><em>Figures are typical Anaheim / Orange County market ranges for 2027 and are for planning only — they are not a quote, and permit requirements and fees are set by your city and can change. Always confirm permit needs with the City of Anaheim Building Division (or your local building department) before starting. For exact pricing on your kitchen, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
     faq: [
-      ['How much does a kitchen remodel cost in Anaheim?', 'In 2026, a kitchen remodel in Anaheim and Orange County typically costs $30,000–$80,000, with most mid-range projects around $40,000–$65,000. A cosmetic refresh on the existing layout can run $15,000–$30,000, while custom kitchens with structural changes can exceed $100,000.'],
+      ['How much does a kitchen remodel cost in Anaheim?', 'In 2027, a kitchen remodel in Anaheim and Orange County typically costs $30,000–$80,000, with most mid-range projects around $40,000–$65,000. A cosmetic refresh on the existing layout can run $15,000–$30,000, while custom kitchens with structural changes can exceed $100,000.'],
       ['What is the most expensive part of a kitchen remodel?', 'Cabinets — typically 25–40% of the total budget — followed by appliances and countertops. Among decisions, moving plumbing or gas lines and removing load-bearing walls are the biggest cost multipliers.'],
       ['Can I remodel a kitchen for $25,000–$30,000 in Orange County?', 'Yes, if you keep the existing layout and cabinets (or reface them) and put the budget into new countertops, backsplash, flooring, paint, and hardware. A full gut with new cabinetry at that price point requires very careful selections.'],
       ['Do I need a permit to remodel a kitchen in Anaheim?', 'Usually yes when the project touches plumbing, gas, electrical, or walls — which most full remodels do. Counter, backsplash, and flooring swaps on the existing layout are typically cosmetic and exempt. Confirm with the City of Anaheim Building Division; your contractor normally pulls permits for you.'],
