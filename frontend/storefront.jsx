@@ -112,7 +112,7 @@
     // Keep SERVICE_AREAS / INSTALL_FAQ identical to backend/services/seoRenderer.js so the
     // JS-rendered page and the crawler-prerendered page carry the same content + schema.
     const SERVICE_AREAS = [
-      { county: 'Orange County', cities: ['Anaheim','Fullerton','Irvine','Orange','Tustin','Santa Ana','Yorba Linda','Placentia','Brea','Buena Park','Huntington Beach','Costa Mesa','Newport Beach','Mission Viejo','Lake Forest','Laguna Hills'] },
+      { county: 'Orange County', cities: ['Anaheim','Fullerton','Irvine','Orange','Tustin','Santa Ana','Yorba Linda','Placentia','Brea','Buena Park','Huntington Beach','Costa Mesa','Newport Beach','Mission Viejo','Lake Forest','Laguna Hills','Garden Grove','Westminster','Fountain Valley','Cypress','La Habra','Laguna Niguel','Aliso Viejo','Rancho Santa Margarita','San Clemente','San Juan Capistrano','Dana Point','Laguna Beach'] },
       { county: 'Los Angeles County', cities: ['Long Beach','Cerritos','Lakewood','La Mirada','Whittier','Norwalk','Downey','Diamond Bar','West Covina','Pomona'] },
       { county: 'Riverside County', cities: ['Corona','Riverside','Eastvale','Norco','Jurupa Valley','Moreno Valley'] },
     ];
