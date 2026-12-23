@@ -1116,8 +1116,8 @@ function renderInstallationPage() {
     <ul>
       <li><a href="/guides/flooring-installation-cost-orange-county">Flooring installation cost in Orange County</a> — every material, side by side</li>
       <li><a href="/guides/whole-house-flooring-cost-orange-county">Whole-house flooring replacement cost</a> — by home size, with stairs and timelines</li>
-      <li><a href="/guides/lvp-installation-cost-orange-county">LVP (vinyl plank) installation cost</a></li>
-      <li><a href="/guides/tile-installation-cost-orange-county">Tile installation cost</a></li>
+      <li><a href="/guides/lvp-installation-cost-orange-county">LVP (vinyl plank) installation cost</a> &middot; <a href="/guides/laminate-installation-cost-orange-county">Laminate installation cost</a></li>
+      <li><a href="/guides/tile-installation-cost-orange-county">Tile installation cost</a> &middot; <a href="/guides/carpet-installation-cost-orange-county">Carpet installation cost</a></li>
       <li><a href="/guides/cost-to-install-hardwood-floors-orange-county">Hardwood installation cost</a></li>
       <li><a href="/guides/countertop-installation-cost-orange-county">Countertop installation cost</a></li>
       <li><a href="/guides/kitchen-remodel-cost-anaheim-orange-county">Kitchen remodel cost</a> &middot; <a href="/guides/bathroom-remodel-cost-anaheim-orange-county">Bathroom remodel cost</a></li>
@@ -1355,8 +1355,59 @@ function renderCabinetsPage() {
   return { title, description, canonicalUrl, ogImage: SITE_URL + '/uploads/og-default.jpg', jsonLd: cabinetsJsonLd(), bodyContent };
 }
 
+// B2B / property-management flooring — the commercial RFP intent page. Gets the
+// same HomeAndConstructionBusiness + Service + FAQPage treatment as /installation
+// so AI assistants and local search can cite it for "flooring vendor for property
+// managers" queries. FAQ claims mirror the body copy — don't promise terms
+// (net-30 etc.) that sales hasn't standardized.
+const PM_FAQ = [
+  ['Do you work with property managers in Orange County?', 'Yes. Roma Flooring Designs serves property managers across Anaheim, Orange County, and neighboring Los Angeles and Riverside counties — unit turns, common areas, and full-property refreshes, with material and installation from one vendor.'],
+  ['Can you handle flooring for an entire property or portfolio?', 'Yes. We handle single units through multi-building projects, holding the same spec, material lot, and finish across every unit so the property stays consistent as it turns.'],
+  ['Do you provide certificates of insurance?', 'Yes. We are a licensed California contractor (CSLB #830966), bonded and insured, and provide certificates of insurance — including additional-insured certificates — on request, with our license number on every quote.'],
+  ['How fast can you turn a unit?', 'Flooring for a typical unit turn — LVP or carpet through a 1–2 bedroom unit — is usually installed in 1–3 days once material is on hand. We stock-check before quoting so make-ready schedules hold.'],
+  ['Do you offer volume pricing for property managers?', 'Yes — ask about volume pricing and a dedicated account contact as your door count grows. One written quote covers material and labor, so there is no separate supplier and installer markup.'],
+  ['What flooring do you recommend for rental units?', 'Waterproof luxury vinyl plank is the standard for unit turns — durable, tenant-proof, and fast to install — with carpet in bedrooms where budgets call for it and porcelain tile in baths and common areas. We quote flat per-floorplan pricing on request.'],
+];
+
+function renderPropertyManagersPage() {
+  const title = 'Flooring for Property Managers in Anaheim & Orange County | Roma Flooring Designs';
+  const description = 'One vendor for unit turns, common areas and full-property refreshes — materials and installation from Roma Flooring Designs. Licensed, bonded & insured, CSLB #830966. Request a free on-site measure. Call (714) 999-0009.';
+  const canonicalUrl = SITE_URL + '/property-managers';
+  const faqHtml = PM_FAQ.map(([q, a]) => `<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`).join('');
+  const jsonLd = { '@context': 'https://schema.org', '@graph': [
+    installationBusinessNode(),
+    { '@type': 'Service', name: 'Property Management Flooring — Unit Turns & Common Areas',
+      serviceType: 'Multi-unit flooring supply and installation',
+      provider: { '@id': BUSINESS_ID },
+      areaServed: SERVICE_AREAS.map(a => ({ '@type': 'AdministrativeArea', name: a.county })),
+      audience: { '@type': 'BusinessAudience', name: 'Property managers, HOAs, and multi-unit owners' },
+      url: canonicalUrl },
+    { '@type': 'FAQPage', mainEntity: PM_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Property Managers', item: canonicalUrl } ] }
+  ]};
+  const bodyContent = `
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li>Property Managers</li></ol></nav>
+    <h1>Flooring for Property Managers in Anaheim &amp; Orange County</h1>
+    <p>Roma Flooring Designs is one vendor for unit turns, common areas, and full-property refreshes across Anaheim and all of Orange County. We supply the material and install it with our own crew, so property managers get one written quote and one company accountable for the finished floor &mdash; no coordinating a separate supplier and installer between tenants. Licensed, bonded, and insured, CSLB #830966.</p>
+    <h2>What we take on</h2>
+    <p>Unit turns, common areas (lobbies, hallways, leasing offices, and amenity spaces), kitchens and baths (countertops, tile, stone, and cabinets), and multi-unit projects across a single building or a whole portfolio &mdash; held to the same spec and finish in every unit.</p>
+    <h2>How it works</h2>
+    <p>We measure the unit or property and send one written quote covering material and labor, you pick the material from our Anaheim showroom, and our own crew schedules and completes the installation.</p>
+    <h2>Why managers call Roma</h2>
+    <p>One vendor for material and labor, crews that keep turns on schedule, a full Anaheim showroom behind every job, and the paperwork your owners expect &mdash; license on every quote and additional-insured certificates on request. Ask about a dedicated account contact and volume pricing as your door count grows.</p>
+    <h2>Budgeting a property refresh?</h2>
+    <p>Our local cost guides cover typical Orange County pricing: <a href="/guides/whole-house-flooring-cost-orange-county">whole-home flooring replacement</a>, <a href="/guides/lvp-installation-cost-orange-county">LVP installation</a>, <a href="/guides/flooring-installation-cost-orange-county">all materials compared</a>.</p>
+    <h2>Frequently Asked Questions</h2>
+    ${faqHtml}
+    <p><a href="/property-managers">Request a free on-site measure</a> &middot; <a href="/shop">Shop flooring</a> &middot; <a href="/installation">Flooring installation</a> &middot; <a href="/cabinets">Cabinets</a>. Call (714) 999-0009.</p>`;
+  return { title, description, canonicalUrl, ogImage: SITE_URL + '/uploads/og-default.jpg', jsonLd, bodyContent };
+}
+
 function renderStaticPage(page) {
   if (page === 'installation') return renderInstallationPage();
+  if (page === 'property-managers') return renderPropertyManagersPage();
   if (page === 'custom-accessories') return renderCustomAccessoriesPage();
   if (page === 'custom-area-rugs') return renderCustomAreaRugsPage();
   if (page === 'cabinets') return renderCabinetsPage();
@@ -1372,17 +1423,6 @@ function renderStaticPage(page) {
       description: 'Join the Roma Flooring Designs trade program for exclusive contractor and designer pricing, dedicated support, and streamlined bulk ordering in Anaheim, CA.',
       path: '/trade',
       body: `<h1>Trade Program</h1><p>Roma Flooring Designs offers a professional trade program with exclusive pricing, dedicated support, and streamlined ordering for contractors, designers, and architects.</p><p><a href="/trade">Learn More &amp; Apply</a></p>`
-    },
-    'property-managers': {
-      title: 'Flooring for Property Managers in Anaheim & Orange County | Roma Flooring Designs',
-      description: 'One vendor for unit turns, common areas and full-property refreshes — materials and installation from Roma Flooring Designs. Licensed, bonded & insured, CSLB #830966. Request a free on-site measure. Call (714) 999-0009.',
-      path: '/property-managers',
-      body: `<h1>Flooring for Property Managers in Anaheim &amp; Orange County</h1>
-<p>Roma Flooring Designs is one vendor for unit turns, common areas, and full-property refreshes across Anaheim and all of Orange County. We supply the material and install it with our own crew, so property managers get one written quote and one company accountable for the finished floor &mdash; no coordinating a separate supplier and installer between tenants. Licensed, bonded, and insured, CSLB #830966.</p>
-<h2>What we take on</h2><p>Unit turns, common areas (lobbies, hallways, leasing offices, and amenity spaces), kitchens and baths (countertops, tile, stone, and cabinets), and multi-unit projects across a single building or a whole portfolio &mdash; held to the same spec and finish in every unit.</p>
-<h2>How it works</h2><p>We measure the unit or property and send one written quote covering material and labor, you pick the material from our Anaheim showroom, and our own crew schedules and completes the installation.</p>
-<h2>Why managers call Roma</h2><p>One vendor for material and labor, crews that keep turns on schedule, a full Anaheim showroom behind every job, and the paperwork your owners expect &mdash; license on every quote and additional-insured certificates on request. Ask about a dedicated account contact and volume pricing as your door count grows.</p>
-<p><a href="/property-managers">Request a free on-site measure</a> &middot; <a href="/shop">Shop flooring</a> &middot; <a href="/installation">Flooring installation</a> &middot; <a href="/cabinets">Cabinets</a>. Call (714) 999-0009.</p>`
     },
     privacy: {
       title: 'Privacy Policy | Roma Flooring Designs',

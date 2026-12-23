@@ -42,7 +42,7 @@ const GUIDES = [
   </tbody>
 </table>
 <div class="guide-callout"><p><strong>Rule of thumb:</strong> click-together floors (LVP, laminate) are the cheapest to install because they go down fast; nail- and glue-down hardwood costs more in labor; and tile costs the most because it's skilled masonry work built up in layers on site.</p></div>
-<p>For the deep dive on each material, see our dedicated guides: <a href="/guides/lvp-installation-cost-orange-county">LVP installation cost</a>, <a href="/guides/cost-to-install-hardwood-floors-orange-county">hardwood installation cost</a>, and <a href="/guides/tile-installation-cost-orange-county">tile installation cost</a>.</p>
+<p>For the deep dive on each material, see our dedicated guides: <a href="/guides/lvp-installation-cost-orange-county">LVP installation cost</a>, <a href="/guides/laminate-installation-cost-orange-county">laminate installation cost</a>, <a href="/guides/cost-to-install-hardwood-floors-orange-county">hardwood installation cost</a>, <a href="/guides/tile-installation-cost-orange-county">tile installation cost</a>, and <a href="/guides/carpet-installation-cost-orange-county">carpet installation cost</a>.</p>
 
 <h2>Labor vs. material: where the money goes</h2>
 <p>On budget-friendly floors, labor and material split roughly evenly. As the material gets more premium, the slab or plank takes a bigger share — but tile is the exception: even with inexpensive porcelain, the setter's labor is usually the largest line on the bid. Orange County labor rates reflect Southern California's cost of living and the licensed, insured crews that quality work (and your manufacturer's warranty) requires.</p>
@@ -251,6 +251,142 @@ const GUIDES = [
       ['Does LVP installation require a permit?', 'No — a like-for-like flooring swap is cosmetic work in Orange County cities and does not require a permit. Permits only come into play if the project expands into wall, plumbing, or electrical changes.'],
     ],
     related: ['lvp-plank', 'laminate'],
+  },
+  {
+    slug: 'carpet-installation-cost-orange-county',
+    title: 'Carpet Installation Cost in Orange County (2027)',
+    h1: 'How Much Does Carpet Installation Cost in Orange County?',
+    meta_title: 'Carpet Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What carpet installation costs in Orange County in 2027 — carpet, pad, and labor per square foot, bedrooms vs. whole home, stairs, and what moves the bid. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, installed carpet typically runs $4–$9 per square foot in 2027</strong> — roughly $2–$6/sq ft for the carpet and pad plus $1.50–$3/sq ft for professional labor. A 200-square-foot bedroom usually lands between <strong>$800 and $1,800</strong>, and carpeting three bedrooms and a hallway (~700 sq ft) between <strong>$2,800 and $6,300</strong>. That makes carpet the least expensive professionally installed floor — and the fastest.</p>
+<p>Carpet is also the one flooring still commonly quoted <strong>per square yard</strong> (1 sq yd = 9 sq ft), so a "$40/yard installed" bid is about $4.45/sq ft — worth converting before comparing quotes. Below is how the local market prices carpet, pad, and labor. For an exact figure, <a href="/installation">request a free in-home estimate</a>.</p>`,
+    content_html: `
+<h2>Carpet cost breakdown (per square foot, installed)</h2>
+<table>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
+  <thead><tr><th>Component</th><th>Budget</th><th>Mid-range</th><th>Premium</th></tr></thead>
+  <tbody>
+    <tr><td>Carpet (material)</td><td>$1.50–$2.50</td><td>$2.50–$4</td><td>$4–$7+</td></tr>
+    <tr><td>Pad / cushion</td><td>$0.50–$0.75</td><td>$0.75–$1</td><td>$1–$1.50</td></tr>
+    <tr><td>Installation labor</td><td>$1.50–$2</td><td>$2–$2.50</td><td>$2.50–$3</td></tr>
+    <tr><td>Old carpet removal &amp; disposal</td><td colspan="3">$0.50–$1 (the cheapest tear-out in flooring)</td></tr>
+  </tbody>
+</table>
+<div class="guide-callout"><p><strong>Rule of thumb:</strong> quality mid-range carpet with a good pad lands around <strong>$5–$7 per square foot installed</strong> in Orange County. The pad is the cheapest upgrade on the bid — a better pad makes a mid-range carpet feel premium and last longer.</p></div>
+<p>Choosing the carpet itself — fiber, pile, face weight — is its own decision; our <a href="/guides/carpet-buying-guide">carpet buying guide</a> covers it in detail.</p>
+
+<h2>What drives carpet installation cost up or down</h2>
+<ul>
+  <li><strong>Fiber and face weight:</strong> builder-grade polyester is the value floor; heavier nylon and wool run multiples of it.</li>
+  <li><strong>Pad upgrade:</strong> thicker rebond or memory-foam pad adds $0.25–$0.75/sq ft and is usually worth it in bedrooms and stairs.</li>
+  <li><strong>Stairs:</strong> carpeted stairs are the economical stair option — typically $20–$50 per step installed depending on wrap style (waterfall vs. fully wrapped bullnose).</li>
+  <li><strong>Seams and layout:</strong> rooms wider than the 12-ft roll need seams placed and matched; patterned carpet needs extra material for pattern match.</li>
+  <li><strong>Furniture:</strong> crews move and reset furniture for a modest per-room charge — carpet is usually installed with furniture shuffled room to room, so homes stay livable.</li>
+</ul>
+
+<h2>Real project examples</h2>
+<table>
+  <caption>Estimated installed cost by project — Orange County, 2027</caption>
+  <thead><tr><th>Project</th><th>Area</th><th>Mid-range carpet</th><th>Premium carpet</th></tr></thead>
+  <tbody>
+    <tr><td>Bedroom</td><td>~200 sq ft</td><td>$1,000–$1,400</td><td>$1,400–$1,800</td></tr>
+    <tr><td>3 bedrooms + hall</td><td>~700 sq ft</td><td>$3,500–$4,900</td><td>$4,900–$6,300</td></tr>
+    <tr><td>Upstairs + staircase</td><td>~900 sq ft + 13 steps</td><td>$4,800–$6,800</td><td>$6,800–$9,000</td></tr>
+    <tr><td>Whole home</td><td>~2,000 sq ft</td><td>$8,000–$13,000</td><td>$13,000–$18,000</td></tr>
+  </tbody>
+</table>
+<p>Ranges include carpet, pad, and labor with typical prep; tear-out and furniture moving are usually small separate line items. Mixing carpet bedrooms with hard-surface living areas? See our <a href="/guides/whole-house-flooring-cost-orange-county">whole-house flooring cost guide</a> and <a href="/guides/flooring-installation-cost-orange-county">all-materials cost comparison</a>.</p>
+
+<h2>How long does carpet installation take?</h2>
+<p>Carpet is the fastest floor there is: a bedroom takes <strong>a couple of hours</strong>, and a typical whole-home carpet job wraps in <strong>one to two days</strong> including tear-out. You can walk on it immediately. No permit is required — flooring replacement is cosmetic work in Orange County cities.</p>
+
+<h2>How to save without cutting corners</h2>
+<ul>
+  <li><strong>Put the upgrade in the pad,</strong> not the carpet — it's the cheapest line on the bid and does the most for feel and wear.</li>
+  <li><strong>Use carpet where it wins</strong> — bedrooms and stairs — and waterproof <a href="/guides/lvp-installation-cost-orange-county">LVP</a> or tile in living areas and wet rooms.</li>
+  <li><strong>Do all the carpet rooms at once</strong> — one crew mobilization and one roll order beats room-by-room.</li>
+  <li><strong>Convert per-yard quotes to per-foot</strong> (divide by 9) before comparing bids, and confirm pad and tear-out are itemized.</li>
+</ul>
+<p>Ready to feel the options? <a href="/shop?category=broadloom-carpet">Browse broadloom carpet</a> or visit our Anaheim showroom at 1440 S. State College Blvd #6M.</p>
+`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on the carpet and pad you choose and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    faq: [
+      ['How much does carpet installation cost per square foot in Orange County?', 'In 2027, installed carpet in Orange County typically runs $4–$9 per square foot — carpet and pad at $2–$6 plus $1.50–$3 for professional labor. Quality mid-range carpet with a good pad usually lands around $5–$7 per square foot all-in.'],
+      ['How much does it cost to carpet a bedroom?', 'A typical 200 sq ft bedroom costs about $800–$1,800 installed in Orange County depending on the carpet grade — most mid-range jobs land near $1,000–$1,400 including pad and labor.'],
+      ['How much does it cost to carpet a whole house?', 'Carpeting a 2,000 sq ft home throughout typically runs $8,000–$18,000 installed in Orange County. Most homes mix carpet bedrooms with hard-surface living areas, which changes the blend — a free in-home measure gives you the exact number.'],
+      ['Does carpet installation include the pad and removing old carpet?', 'Pad is normally included in the quoted price; tear-out of old carpet is usually a small separate line at about $0.50–$1 per square foot — the cheapest removal in flooring. A good estimate itemizes both.'],
+      ['How long does carpet installation take?', 'A bedroom takes a couple of hours and a whole home usually one to two days including tear-out. Carpet can be walked on immediately, and crews typically move furniture room to room so the home stays livable.'],
+    ],
+    related: ['broadloom-carpet'],
+  },
+  {
+    slug: 'laminate-installation-cost-orange-county',
+    title: 'Laminate Flooring Installation Cost in Orange County (2027)',
+    h1: 'How Much Does Laminate Flooring Installation Cost in Orange County?',
+    meta_title: 'Laminate Flooring Installation Cost in Orange County (2027) | Roma Flooring Designs',
+    meta_description: 'What laminate flooring installation costs in Orange County in 2027 — material and labor per square foot, laminate vs. LVP, whole-home pricing, and what moves the bid. Free local estimates.',
+    intro_html: `<p><strong>In Orange County, installed laminate flooring typically runs $4.50–$10 per square foot in 2027</strong> — roughly $2–$6/sq ft for the plank plus $2–$5/sq ft for professional labor. A 1,000-square-foot main floor usually lands between <strong>$4,500 and $8,500</strong>, and a whole 2,000-square-foot home between <strong>$9,000 and $18,000</strong>. With luxury vinyl, that makes laminate one of the two least expensive ways to get a professionally installed wood-look floor.</p>
+<p>Laminate installs exactly like click-together LVP — a floating floor over a pad — so the labor side of the bid is nearly identical. The decision between them is about the material, not the install cost. Below is how laminate prices in the local market and when it beats vinyl plank. For an exact figure, <a href="/installation">request a free, no-obligation estimate</a>.</p>`,
+    content_html: `
+<h2>Laminate cost breakdown (per square foot, installed)</h2>
+<table>
+  <caption>Typical installed cost per square foot — Orange County, 2027</caption>
+  <thead><tr><th>Component</th><th>Budget</th><th>Mid-range</th><th>Premium</th></tr></thead>
+  <tbody>
+    <tr><td>Laminate (plank)</td><td>$2–$3</td><td>$3–$4.50</td><td>$4.50–$6+</td></tr>
+    <tr><td>Underlayment / moisture barrier</td><td>$0.25–$0.50</td><td>$0.50–$0.75</td><td>$0.75–$1</td></tr>
+    <tr><td>Installation labor</td><td>$2–$3</td><td>$3–$4</td><td>$4–$5</td></tr>
+    <tr><td>Subfloor prep / leveling</td><td>$0–$1</td><td>$1–$2</td><td>$2–$4</td></tr>
+    <tr><td>Old floor removal &amp; disposal</td><td>$1–$2 (carpet/vinyl)</td><td>$2–$4 (old tile)</td><td>$4–$5 (mortar-bed tile)</td></tr>
+  </tbody>
+</table>
+<div class="guide-callout"><p><strong>Rule of thumb:</strong> quality 12mm laminate over a reasonably flat slab budgets about <strong>$5–$8 per square foot all-in</strong> in Orange County. On SoCal concrete slabs, a moisture barrier under the pad is non-negotiable — laminate's wood core is the part water can hurt.</p></div>
+
+<h2>Laminate vs. LVP: same install, different material</h2>
+<p>Both are floating click floors with nearly identical labor, so the choice comes down to the plank. <strong>Laminate</strong> wins on scratch resistance and underfoot feel — its dense fiberboard core feels more like wood and its wear layer shrugs off dogs and dragged chairs better than most vinyl. <strong>LVP</strong> wins on water: it's fully waterproof, while even "water-resistant" laminate has a wood-based core with limits on standing water. The Orange County pattern: laminate in bedrooms and living areas, <a href="/guides/lvp-installation-cost-orange-county">LVP</a> or tile where water lives. Our <a href="/guides/lvp-vs-laminate">LVP vs. laminate comparison</a> goes deeper.</p>
+
+<h2>What drives laminate installation cost up or down</h2>
+<ul>
+  <li><strong>Plank quality:</strong> thickness (8–12mm), AC abrasion rating (AC3–AC5), and embossed-in-register texture separate a $2 plank from a $6 one.</li>
+  <li><strong>Slab flatness:</strong> like all floating floors, laminate telegraphs dips — self-leveling underlayment is the most common surprise line on SoCal concrete.</li>
+  <li><strong>What's coming out:</strong> carpet is cheap to remove; glued vinyl or old tile is not.</li>
+  <li><strong>Stairs:</strong> laminate stairs are finish carpentry with flush nosings — typically $50–$150 per step installed.</li>
+  <li><strong>Trim:</strong> transitions, quarter round, or new baseboards around the perimeter are often worth bundling into the job.</li>
+</ul>
+
+<h2>Real project examples</h2>
+<table>
+  <caption>Estimated installed cost by project size — Orange County, 2027</caption>
+  <thead><tr><th>Project</th><th>Area</th><th>Standard laminate</th><th>Premium laminate</th></tr></thead>
+  <tbody>
+    <tr><td>Bedroom</td><td>~200 sq ft</td><td>$900–$1,400</td><td>$1,400–$2,000</td></tr>
+    <tr><td>Main floor</td><td>~1,000 sq ft</td><td>$4,500–$6,500</td><td>$6,500–$8,500</td></tr>
+    <tr><td>Whole home</td><td>~2,000 sq ft</td><td>$9,000–$13,000</td><td>$13,000–$18,000</td></tr>
+  </tbody>
+</table>
+<p>Ranges assume typical prep over a sound, reasonably flat slab; tear-out, stairs, and leveling are additional. Comparing across materials? See the <a href="/guides/flooring-installation-cost-orange-county">all-materials cost comparison</a> and the <a href="/guides/whole-house-flooring-cost-orange-county">whole-house flooring cost guide</a>.</p>
+
+<h2>How long does laminate installation take — and do you need a permit?</h2>
+<p>Same as LVP: a 1,000-square-foot main floor takes <strong>1–3 days</strong> including tear-out and prep, a whole home <strong>3–5 days</strong>, and you can walk on it the same day. No permit — a like-for-like flooring swap is cosmetic work in Orange County cities.</p>
+
+<h2>How to save without cutting corners</h2>
+<ul>
+  <li><strong>Buy the AC rating, not the brand name:</strong> an AC4 plank in a standard look outwears an AC3 plank in a designer look.</li>
+  <li><strong>Never skip the moisture barrier on concrete</strong> — it's under a dollar per square foot and protects the whole floor.</li>
+  <li><strong>Do adjacent rooms at once</strong> — one mobilization beats repeat visits.</li>
+  <li><strong>Order 10% overage from one lot</strong> — see <a href="/guides/how-to-measure-a-room-for-flooring">how to measure a room for flooring</a>.</li>
+</ul>
+<p>Ready to compare planks? <a href="/shop?category=laminate">Browse laminate flooring</a> or visit our Anaheim showroom at 1440 S. State College Blvd #6M.</p>
+`,
+    footer_html: `<p><em>Figures are typical Orange County market ranges for 2027 and are provided for planning only — they are not a quote. Actual cost depends on the plank you choose, slab condition, and site specifics. For exact pricing, <a href="/installation">request a free estimate</a> or call (714) 999-0009. Roma Flooring Designs is licensed, bonded, and insured (CA Lic #830966).</em></p>`,
+    faq: [
+      ['How much does laminate flooring installation cost per square foot in Orange County?', 'In 2027, installed laminate in Orange County typically runs $4.50–$10 per square foot — about $2–$6 for the plank plus $2–$5 for professional labor. Quality 12mm laminate over a flat slab usually lands at $5–$8 all-in.'],
+      ['Is laminate cheaper to install than LVP?', 'Slightly, on average — the planks can cost a bit less and the labor is nearly identical since both are floating click floors. The real difference is the material: LVP is fully waterproof, while laminate wins on scratch resistance and a more wood-like feel.'],
+      ['How much does it cost to install laminate in a 1,000 sq ft house?', 'A 1,000 sq ft laminate installation in Orange County typically costs $4,500–$8,500 depending on plank quality and prep. Tear-out of the old floor is usually an additional $1–$4 per square foot depending on what is coming out.'],
+      ['Does laminate need underlayment on concrete?', 'Yes — on SoCal concrete slabs laminate needs a pad with a moisture barrier (or a separate vapor barrier), because its fiberboard core is wood-based. It is under a dollar per square foot and protects the entire floor.'],
+      ['How long does laminate installation take?', 'About 1–3 days for a 1,000 sq ft main floor and 3–5 days for a whole home, including tear-out and prep. It is a floating floor, so you can walk on it the same day, and no permit is required for a flooring swap.'],
+    ],
+    related: ['laminate', 'lvp-plank'],
   },
 ];
 
