@@ -37266,7 +37266,7 @@ app.get('/api/sitemap.xml', async (req, res) => {
     xml += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
 
     // Static pages
-    const staticPages = ['/', '/shop', '/collections', '/brands', '/trade', '/installation', '/property-managers', '/custom-accessories', '/custom-area-rugs', '/cabinets', '/guides', '/privacy', '/terms'];
+    const staticPages = ['/', '/shop', '/collections', '/brands', '/trade', '/installation', '/property-managers', '/commercial-flooring', '/custom-accessories', '/custom-area-rugs', '/cabinets', '/guides', '/privacy', '/terms'];
 
     // Brand landing pages — public brand universe (COALESCE brand/vendor), excludes hidden.
     const brandsResult = await pool.query(`

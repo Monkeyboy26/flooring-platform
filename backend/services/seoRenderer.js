@@ -101,6 +101,7 @@ function parsePath(reqPath, query) {
   if (path === '/custom-area-rugs') return { type: 'static', page: 'custom-area-rugs' };
   if (path === '/cabinets') return { type: 'static', page: 'cabinets' };
   if (path === '/property-managers') return { type: 'static', page: 'property-managers' };
+  if (path === '/commercial-flooring') return { type: 'static', page: 'commercial-flooring' };
   if (path === '/privacy') return { type: 'static', page: 'privacy' };
   if (path === '/terms') return { type: 'static', page: 'terms' };
   if (path === '/sms-opt-in') return { type: 'static', page: 'sms-opt-in' };
@@ -1405,9 +1406,66 @@ function renderPropertyManagersPage() {
   return { title, description, canonicalUrl, ogImage: SITE_URL + '/uploads/og-default.jpg', jsonLd, bodyContent };
 }
 
+// GC-facing subcontractor page — targets "commercial flooring subcontractor /
+// flooring sub orange county" (how GCs search when their usual subs are busy)
+// plus AI-assistant queries. Keep claims to what sales actually offers: licensed/
+// bonded/insured, COI/additional-insured, supply+install, plan takeoffs. Do NOT
+// claim union affiliation, prevailing-wage/DIR registration, or bonding capacity.
+const GC_FAQ = [
+  ['Do you bid flooring scopes from plans?', 'Yes. Send plans and the finish schedule with your bid date to sales@romaflooringdesigns.com and we return a written proposal covering material and labor. Plan-room links are fine — include the project name and bid date.'],
+  ['What flooring scopes do you cover?', 'Tile and stone (Div. 09 30 00), resilient/LVT and sheet vinyl (09 65 00), wood flooring and laminate (09 64 00), and carpet (09 68 00) — plus countertops and cabinetry as adjacent scopes. Supply and install, or install-only.'],
+  ['Are you licensed, bonded, and insured?', 'Yes. Roma Flooring Designs is a licensed, bonded, and insured California contractor (CSLB #830966). Certificates of insurance, including additional-insured certificates, are available on request for your project files.'],
+  ['Do you supply the material as well as install it?', 'Yes — we are also a flooring distributor with an Anaheim showroom and direct vendor accounts, so one scope letter covers material at supplier pricing plus installation by our own crews, with submittal-ready product data.'],
+  ['What markets do you work in?', 'Tenant improvements, multifamily and unit renovation, retail and restaurant, office, and hospitality — new construction and renovation across Orange County and neighboring Los Angeles and Riverside counties.'],
+  ['How do we add Roma to our bid list?', 'Email sales@romaflooringdesigns.com or submit the bid-invitation form on this page and we will send our trade information for your subcontractor list. Send invitations to bid to the same address.'],
+];
+
+function renderCommercialFlooringPage() {
+  const title = 'Commercial Flooring Subcontractor in Anaheim & Orange County | Roma Flooring Designs';
+  const description = 'Flooring subcontractor for general contractors — tile, resilient/LVT, wood and carpet scopes, supplied and installed. Licensed, bonded & insured, CSLB #830966. Send plans for a written proposal. Call (714) 999-0009.';
+  const canonicalUrl = SITE_URL + '/commercial-flooring';
+  const faqHtml = GC_FAQ.map(([q, a]) => `<h3>${escapeHtml(q)}</h3><p>${escapeHtml(a)}</p>`).join('');
+  const jsonLd = { '@context': 'https://schema.org', '@graph': [
+    installationBusinessNode(),
+    { '@type': 'Service', name: 'Commercial Flooring Subcontracting',
+      serviceType: 'Flooring supply and installation for general contractors',
+      provider: { '@id': BUSINESS_ID },
+      areaServed: SERVICE_AREAS.map(a => ({ '@type': 'AdministrativeArea', name: a.county })),
+      audience: { '@type': 'BusinessAudience', name: 'General contractors and builders' },
+      hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Flooring scopes',
+        itemListElement: ['Tile & stone (09 30 00)','Resilient & LVT (09 65 00)','Wood flooring (09 64 00)','Carpet (09 68 00)'].map(s => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s } })) },
+      url: canonicalUrl },
+    { '@type': 'FAQPage', mainEntity: GC_FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Commercial Flooring', item: canonicalUrl } ] }
+  ]};
+  const bodyContent = `
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li>Commercial Flooring</li></ol></nav>
+    <h1>Commercial Flooring Subcontractor in Anaheim &amp; Orange County</h1>
+    <p>Roma Flooring Designs bids and installs flooring scopes for general contractors across Orange County and neighboring Los Angeles and Riverside counties. We are the flooring sub that is also the supplier — a flooring distributor with an Anaheim showroom and direct vendor accounts, installing with our own crews — so one scope letter covers material and labor with one company accountable for the finished floor. Licensed, bonded, and insured, CSLB #830966.</p>
+    <h2>Scopes we bid</h2>
+    <ul>
+      <li><strong>Tile &amp; stone (Div. 09 30 00):</strong> floor and wall tile, large-format porcelain, and natural stone, mortar-set by our own crews.</li>
+      <li><strong>Resilient &amp; LVT (Div. 09 65 00):</strong> click and glue-down LVT/LVP and sheet vinyl for multifamily, retail, and office.</li>
+      <li><strong>Wood flooring (Div. 09 64 00):</strong> engineered and solid hardwood — nail, glue, or floating — plus laminate systems.</li>
+      <li><strong>Carpet (Div. 09 68 00):</strong> stretch-in and direct-glue broadloom for units, corridors, and offices.</li>
+      <li><strong>Adjacent scopes:</strong> countertops and cabinetry, supplied and installed.</li>
+    </ul>
+    <h2>Markets</h2>
+    <p>Tenant improvements, multifamily and unit renovation, retail and restaurant, office, and hospitality — new construction and renovation.</p>
+    <h2>How to get our number</h2>
+    <p>Email plans and the finish schedule to <a href="mailto:sales@romaflooringdesigns.com">sales@romaflooringdesigns.com</a> with your bid date, or call (714) 999-0009. We return a written proposal — takeoff, material, and labor in one scoped number — before your date. Submittal-ready product data and COIs, including additional-insured certificates, are available on request.</p>
+    <h2>Frequently Asked Questions</h2>
+    ${faqHtml}
+    <p><a href="/commercial-flooring">Invite us to bid</a> &middot; <a href="/property-managers">Property managers</a> &middot; <a href="/installation">Residential installation</a> &middot; <a href="/shop">Browse products</a>. Call (714) 999-0009.</p>`;
+  return { title, description, canonicalUrl, ogImage: SITE_URL + '/uploads/og-default.jpg', jsonLd, bodyContent };
+}
+
 function renderStaticPage(page) {
   if (page === 'installation') return renderInstallationPage();
   if (page === 'property-managers') return renderPropertyManagersPage();
+  if (page === 'commercial-flooring') return renderCommercialFlooringPage();
   if (page === 'custom-accessories') return renderCustomAccessoriesPage();
   if (page === 'custom-area-rugs') return renderCustomAreaRugsPage();
   if (page === 'cabinets') return renderCabinetsPage();

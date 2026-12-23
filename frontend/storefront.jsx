@@ -3232,6 +3232,191 @@
       );
     }
 
+    // GC bid-invitation form — reuses the installation-inquiries endpoint
+    // (no new backend route); bid-specific fields are folded into the message.
+    function GCBidForm() {
+      const [f, setF] = useState({ name: '', company: '', email: '', phone: '', project: '', scope: 'Multiple scopes', bidDate: '', notes: '' });
+      const [submitted, setSubmitted] = useState(false);
+      const [error, setError] = useState('');
+      const [saving, setSaving] = useState(false);
+      const set = (k) => (e) => setF(p => ({ ...p, [k]: k === 'phone' ? formatPhone(e.target.value) : e.target.value }));
+
+      const handleSubmit = async (e) => {
+        e.preventDefault();
+        setError('');
+        if (f.name.trim().split(/\s+/).length < 2) { setError('Please enter a first and last name.'); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.email.trim())) { setError('Please enter a valid email address.'); return; }
+        if (String(f.phone).replace(/\D/g, '').length < 10) { setError('Please enter a 10-digit phone number.'); return; }
+        setSaving(true);
+        const message = [
+          'GC bid invitation.',
+          'Scope: ' + f.scope,
+          f.project ? 'Project: ' + f.project : null,
+          f.bidDate ? 'Bid due: ' + f.bidDate : null,
+          f.notes ? 'Notes: ' + f.notes : null,
+        ].filter(Boolean).join('\n');
+        try {
+          const body = { customer_name: f.name, customer_email: f.email, phone: f.phone, company_name: f.company, zip_code: '', estimated_sqft: null, message, source: 'gc-bid-invite', attribution: getOrderAttribution(), session_id: getSessionId() };
+          const res = await fetch(API + '/api/installation-inquiries', {
+            method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
+          });
+          const data = await res.json();
+          if (data.error) { setError(data.error); setSaving(false); return; }
+          setSubmitted(true);
+          try { if (window.gtag) window.gtag('event', 'generate_lead', { lead_source: 'gc_bid_invite' }); } catch (e) {}
+        } catch (e) { setError('Unable to submit. Please try again.'); setSaving(false); }
+      };
+
+      if (submitted) return (
+        <div className="install-form-success">
+          <div className="install-form-success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3>Invitation received</h3>
+          <p>Thanks — we'll review the project and get back to you ahead of your bid date. Email plans anytime at sales@romaflooringdesigns.com.</p>
+        </div>
+      );
+
+      return (
+        <form className="install-form" onSubmit={handleSubmit}>
+          <div className="install-form-row">
+            <label>Your name<input type="text" value={f.name} onChange={set('name')} placeholder="First and last name" required /></label>
+            <label>Company<input type="text" value={f.company} onChange={set('company')} placeholder="GC / builder" required /></label>
+          </div>
+          <div className="install-form-row">
+            <label>Email<input type="email" value={f.email} onChange={set('email')} required /></label>
+            <label>Phone<input type="tel" value={f.phone} onChange={set('phone')} placeholder="(714) 555-0123" required /></label>
+          </div>
+          <div className="install-form-row">
+            <label>Project name / location<input type="text" value={f.project} onChange={set('project')} placeholder="e.g. TI — Main St, Irvine" /></label>
+            <label>Bid due date<input type="text" value={f.bidDate} onChange={set('bidDate')} placeholder="e.g. Jan 15" /></label>
+          </div>
+          <label>Flooring scope
+            <select value={f.scope} onChange={set('scope')}>
+              <option>Multiple scopes</option>
+              <option>Tile &amp; stone</option>
+              <option>Resilient / LVT / sheet vinyl</option>
+              <option>Wood flooring</option>
+              <option>Carpet</option>
+              <option>Countertops / casework</option>
+            </select>
+          </label>
+          <label>Notes / plan link<textarea rows="3" value={f.notes} onChange={set('notes')} placeholder="Scope notes, plan room link, or anything else we should know" /></label>
+          {error && <div className="install-form-error">{error}</div>}
+          <button className="btn btn-gold" type="submit" disabled={saving}>{saving ? 'Sending…' : 'Invite Us to Bid'}</button>
+        </form>
+      );
+    }
+
+    function CommercialPage() {
+      const scopes = [
+        ['Tile & stone', 'Floor and wall tile, large-format porcelain, and natural stone — mortar-set by our own crews (Div. 09 30 00).'],
+        ['Resilient & LVT', 'Click and glue-down LVT/LVP and sheet vinyl for multifamily, retail, and office (Div. 09 65 00).'],
+        ['Wood & laminate', 'Engineered and solid hardwood, nail, glue, or floating, plus laminate systems (Div. 09 64 00).'],
+        ['Carpet', 'Stretch-in and direct-glue broadloom for units, corridors, and offices (Div. 09 68 00).'],
+      ];
+      const steps = [
+        ['1', 'Send the ITB', 'Email plans and the finish schedule to sales@romaflooringdesigns.com with your bid date — or use the form below.'],
+        ['2', 'We return a written proposal', 'Takeoff, material, and labor in one scoped number from one company — no supplier and installer to reconcile.'],
+        ['3', 'We supply and install', 'Material through our own distribution, installed by our own crews, with submittal-ready product data on request.'],
+      ];
+      const builtFor = [
+        ['Supplier pricing on material', 'We are a flooring distributor with our own showroom and direct vendor accounts — the material line in our number is hard to beat.'],
+        ['One sub for supply + install', 'Material and labor in one scope letter, one point of accountability for the finished floor.'],
+        ['Paperwork, ready', 'CSLB #830966 on every proposal; COIs and additional-insured certificates on request; submittals and product data provided.'],
+        ['Local and reachable', 'Anaheim showroom and warehouse — same-county response for walk-throughs, samples, and punch lists.'],
+      ];
+      const gcFaq = [
+        ['Do you bid from plans?', 'Yes. Send plans and the finish schedule with your bid date and we return a written proposal covering material and labor. Plan-room links are fine — note the project and bid date.'],
+        ['What scopes do you cover?', 'Tile and stone (09 30 00), resilient/LVT and sheet vinyl (09 65 00), wood flooring and laminate (09 64 00), and carpet (09 68 00), plus countertops and cabinetry as adjacent scopes.'],
+        ['Are you licensed and insured?', 'Yes — Roma Flooring Designs is a licensed, bonded, and insured California contractor, CSLB #830966. Certificates of insurance, including additional-insured, are available on request.'],
+        ['Do you supply the material too?', 'Yes — that is the point. We are also a flooring distributor with direct vendor accounts, so one scope letter covers material at supplier pricing plus installation by our own crews, with submittal-ready product data.'],
+        ['What markets do you work in?', 'Tenant improvements, multifamily and unit renovation, retail and restaurant, office, and hospitality — new construction and renovation across Orange County and neighboring LA and Riverside counties.'],
+        ['How do we add you to our bid list?', 'Email sales@romaflooringdesigns.com or submit the form on this page and we will send our trade information for your sub list — then send ITBs to the same address.'],
+      ];
+      return (
+        <div className="pm-page">
+          <section className="pm-hero">
+            <div className="pm-hero-inner">
+              <div className="pm-hero-copy">
+                <div className="pm-eyebrow">For general contractors</div>
+                <h1 className="pm-h1">The flooring sub that <em>is</em> the supplier.</h1>
+                <p className="pm-hero-sub"><strong>27 years of flooring experience.</strong> Roma bids flooring scopes with material at distributor pricing and installs with our own crews — one scope letter, one number, one company accountable for the finished floor.</p>
+                <div className="pm-hero-cta">
+                  <a href="#gc-bid" className="btn btn-dark" onClick={(e) => { const t = document.getElementById('gc-bid'); if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); history.replaceState(history.state, '', '#gc-bid'); } }}>Invite us to bid</a>
+                  <a href="tel:+17149990009" className="pm-link">or call (714) 999-0009</a>
+                </div>
+                <div className="pm-hero-cred"><span><b>Licensed</b> · <b>Bonded</b> · <b>Insured</b></span><span className="pm-cslb">CSLB #830966</span></div>
+              </div>
+              <div className="pm-hero-photo" role="img" aria-label="Commercial space with newly installed flooring" style={{ backgroundImage: "url('/uploads/mannington-sheet/js71500-lifestyle-2.webp')" }} />
+            </div>
+          </section>
+
+          <section className="pm-stats">
+            <div className="pm-stats-inner">
+              <div className="pm-stat"><h3>27 years</h3><div className="pm-stat-k">Flooring experience</div></div>
+              <div className="pm-stat"><h3>Licensed</h3><div className="pm-stat-k">CSLB #830966</div></div>
+              <div className="pm-stat"><h3>Supply + install</h3><div className="pm-stat-k">One scope letter</div></div>
+              <div className="pm-stat"><h3>Insured</h3><div className="pm-stat-k">COI / AI on request</div></div>
+            </div>
+          </section>
+
+          <section className="pm-band pm-band--cream">
+            <div className="pm-band-inner">
+              <div className="pm-eyebrow">Scopes we bid</div>
+              <h2 className="pm-h2">Division 09 flooring, <em>supplied and installed</em>.</h2>
+              <div className="pm-cols4">
+                {scopes.map(([t, d]) => <div className="pm-col" key={t}><h4>{t}</h4><p>{d}</p></div>)}
+              </div>
+            </div>
+          </section>
+
+          <section className="pm-band pm-band--paper">
+            <div className="pm-band-inner">
+              <div className="pm-eyebrow">How to get our number</div>
+              <h2 className="pm-h2">Send the ITB. Get <em>one</em> scoped proposal.</h2>
+              <div className="pm-steps">
+                {steps.map(([n, t, d]) => <div className="pm-step" key={n}><div className="pm-step-num">{n}</div><h4>{t}</h4><p>{d}</p></div>)}
+              </div>
+            </div>
+          </section>
+
+          <section className="pm-strip">
+            <div className="pm-strip-inner">
+              <div className="pm-eyebrow pm-strip-eyebrow">Built for your bid list</div>
+              <div className="pm-strip-grid">
+                {builtFor.map(([t, d]) => <div className="pm-strip-item" key={t}><b>{t}</b><span>{d}</span></div>)}
+              </div>
+            </div>
+          </section>
+
+          <section className="pm-faq">
+            <div className="install-faq-section">
+              <h2>General contractor questions</h2>
+              <InstallFAQ items={gcFaq} />
+            </div>
+          </section>
+
+          <section className="pm-band pm-band--paper" id="gc-bid">
+            <div className="pm-band-inner pm-quote">
+              <div className="pm-quote-info">
+                <div className="pm-eyebrow">Invite us to bid</div>
+                <h2 className="pm-h2">Add Roma to your <em>bid list</em>.</h2>
+                <p className="pm-lead-sub">Send the project and bid date and we'll return a written proposal — or email plans straight to the bid desk. Either way, you'll hear back before your date.</p>
+                <div className="pm-quote-contact">
+                  <a className="pm-tel-lg" href="tel:+17149990009">(714) 999-0009</a>
+                  <a href="mailto:sales@romaflooringdesigns.com">sales@romaflooringdesigns.com</a>
+                  <div className="pm-addr">1440 S State College Blvd Ste 6M, Anaheim, CA 92806</div>
+                  <div className="pm-addr">Serving Orange County and neighboring LA and Riverside counties.</div>
+                </div>
+              </div>
+              <div className="pm-quote-card"><GCBidForm /></div>
+            </div>
+          </section>
+        </div>
+      );
+    }
+
     function CabinetsPage({ onRequestQuote }) {
       const theme = { ink: '#1c1917', paper: '#ece5d8', accent: '#a87935', muted: '#8a7e6b' };
       return (
@@ -4023,6 +4208,12 @@
         window.scrollTo(0, 0);
       };
 
+      const goCommercial = () => {
+        setView('commercial-flooring');
+        history.pushState({ view: 'commercial-flooring' }, '', '/commercial-flooring');
+        window.scrollTo(0, 0);
+      };
+
       const [comingSoonTitle, setComingSoonTitle] = useState('');
       const [newsletterEmail, setNewsletterEmail] = useState('');
       const [newsletterSubmitted, setNewsletterSubmitted] = useState(false);
@@ -4141,6 +4332,10 @@
         }
         if (path === '/property-managers') {
           goPropertyManagers();
+          return;
+        }
+        if (path === '/commercial-flooring') {
+          goCommercial();
           return;
         }
         if (path === '/terms' || path === '/privacy' || path === '/accessibility' || path === '/returns' || path === '/about') {
@@ -4761,6 +4956,8 @@
           setView('cabinets');
         } else if (path === '/property-managers') {
           setView('property-managers');
+        } else if (path === '/commercial-flooring') {
+          setView('commercial-flooring');
         } else if (path === '/terms') {
           setView('terms');
         } else if (path === '/privacy') {
@@ -4951,6 +5148,7 @@
         'custom-area-rugs': { title: 'Custom Area Rugs & Runners in Anaheim & Orange County | Roma Flooring Designs', description: 'Custom area rugs & runners in Anaheim & Orange County — cut and bound to any size and shape from wool, nylon & natural-fiber carpet, with serged, bound, or leather edges. Made to order. Call (714) 999-0009.', url: SITE_URL + '/custom-area-rugs', image: SITE_URL + '/uploads/og-default.jpg' },
           cabinets: { title: 'Custom Kitchen & Bath Cabinets in Anaheim & Orange County | Roma Flooring Designs', description: 'Custom kitchen & bath cabinets in Anaheim & Orange County — American-built face-frame and Italian-engineered frameless lines, designed in-house and installed by our crew. Visit our showroom. Call (714) 999-0009.', url: SITE_URL + '/cabinets', image: SITE_URL + '/uploads/og-default.jpg' },
           'property-managers': { title: 'Flooring for Property Managers in Anaheim & Orange County | Roma Flooring Designs', description: 'One vendor for unit turnovers, common areas and full-property refreshes — materials and installation from Roma Flooring Designs. Licensed, bonded & insured, CSLB #830966. Request a free on-site measure. Call (714) 999-0009.', url: SITE_URL + '/property-managers', image: SITE_URL + '/uploads/og-default.jpg' },
+          'commercial-flooring': { title: 'Commercial Flooring Subcontractor in Anaheim & Orange County | Roma Flooring Designs', description: 'Flooring subcontractor for GCs — tile, resilient/LVT, wood and carpet scopes, supplied and installed. Licensed, bonded & insured, CSLB #830966. Send plans for a written proposal. Call (714) 999-0009.', url: SITE_URL + '/commercial-flooring', image: SITE_URL + '/uploads/og-default.jpg' },
         };
 
         // Dynamic SEO for filtered browse views
@@ -5380,6 +5578,10 @@
 
           {view === 'property-managers' && (
             <PropertyManagersPage />
+          )}
+
+          {view === 'commercial-flooring' && (
+            <CommercialPage />
           )}
 
           {view === 'about' && (
